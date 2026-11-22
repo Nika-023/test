@@ -1,0 +1,183 @@
+TITLE: Asking Questions
+LEVEL: A1
+GOAL: Ask yes/no questions with just your voice · every question word · polite questions to strangers
+
+## Yes/no questions: just change your voice
+
+Italian has no "do/does" and no word-order change. **Same sentence, rising tone at the end.**
+
+[[Parli inglese.]] (You speak English.) → [[Parli inglese?]] (Do you speak English?)
+[[C'è un bagno.]] → [[C'è un bagno?]]
+
+> 🔊 This is something to *hear*: put both versions of the sentences above into Google Translate and compare the melody.
+
+If you name the subject, it often goes to the **end**: [[È aperto il museo?]] · [[Arriva quando, il treno?]]
+
+## Question words
+
+| Word | Meaning | Example |
+|---|---|---|
+| **chi** | who | [[Chi è?]] · [[Chi paga?]] |
+| **che cosa / cosa / che** | what | [[Cosa fai?]] · [[Che cos'è?]] |
+| **che** + noun | what / which | [[Che ore sono?]] · [[Che treno prendi?]] |
+| **quale / quali** | which (one/ones) | [[Quale preferisci?]] · [[Quali sono i tuoi?]] |
+| **dove** | where | [[Dov'è la stazione?]] |
+| **quando** | when | [[Quando parti?]] |
+| **come** | how; what … like | [[Come ti chiami?]] · [[Com'è Roma?]] |
+| **perché** | why / because | [[Perché ridi?]] – [[Perché sei buffo.]] |
+| **quanto / quanta** | how much | [[Quanto costa?]] · [[Quanta acqua?]] |
+| **quanti / quante** | how many | [[Quanti anni hai?]] · [[Quante persone?]] |
+| **come mai** | how come | [[Come mai sei qui?]] |
+| **da dove** | where from | [[Di dove sei?]] / [[Da dove vieni?]] |
+
+- *dove è → dov'è*, *come è → com'è*, *cosa è → cos'è* (elision).
+- **Prepositions go first**, never at the end: [[Con chi esci?]] (Who are you going out with?) · [[Di chi è?]] (Whose is it?) · [[A che ora?]] (At what time?) · [[Per quanto tempo?]] (For how long?)
+- **quale** loses its *-e* before *è*: [[Qual è il tuo nome?]] (no apostrophe!)
+
+## Asking strangers politely
+
+Use **Lei** (formal "you", verb in the 3rd person) with strangers, shop staff, older people:
+
+| Informal (tu) | Formal (Lei) |
+|---|---|
+| [[Scusa, sai dov'è…?]] | [[Scusi, sa dov'è…?]] |
+| [[Puoi ripetere?]] | [[Può ripetere?]] |
+| [[Di dove sei?]] | [[Di dov'è?]] |
+
+Polite openers: [[Scusi…]] (excuse me) · [[Mi scusi, una domanda…]] · [[Senta, scusi…]] (to get attention) · [[Per caso…]] (by any chance…) · [[Sa se…?]] (Do you know if…?)
+
+## Tag questions
+
+Add these at the end to check or invite agreement:
+[[…, no?]] · [[…, vero?]] · [[…, giusto?]] (right?) · [[…, va bene?]] (OK?)
+[[Domani è chiuso, vero?]] · [[Ci vediamo alle otto, va bene?]]
+
+@@ examples
+Scusi, dov'è la stazione? | Excuse me, where's the station?
+Quanto costa questo? | How much is this?
+A che ora parte il treno per Bologna? | What time does the train to Bologna leave?
+Di dove sei? – Sono inglese, di Londra. | Where are you from? – I'm English, from London.
+Come ti chiami? – Mi chiamo Anna. | What's your name? – My name's Anna.
+Che cos'è questo? | What's this?
+Con chi vai al concerto? | Who are you going to the concert with?
+Qual è il tuo numero? | What's your number?
+Quanti giorni rimani? | How many days are you staying?
+Come mai non mangi? | How come you're not eating?
+Perché non vieni con noi? | Why don't you come with us?
+Sa se c'è una farmacia aperta? | Do you know if there's a pharmacy open?
+Di chi è questa borsa? | Whose bag is this?
+È libero questo posto? | Is this seat free?
+
+@@ native
+- [[Cosa?]] / [[Come?]] = "What? / Pardon?" [[Come, scusi?]] is the polite way. **Don't say *Che?*** to strangers; it's rude-ish.
+- [[Che c'è?]] = "What's wrong? / What's up?" (when someone looks upset or calls you).
+- [[Quanto viene?]] / [[Quant'è?]] = "How much is it (in total)?" Used at the till more than *quanto costa*.
+- [[Ma dai?]] / [[Davvero?]] / [[Sul serio?]] = "Really?"
+- [[E allora?]] = "So what?" · [[E quindi?]] = "And so?"
+- [[Posso?]] = "May I?" (pointing at a chair, a sample, a door). Works for everything.
+- Italians often answer a question with a question: [[Perché?]] = "Why do you ask?"
+- [[Che ne dici?]] / [[Che ne pensi?]] = "What do you think (of it)?"
+
+@@ ex Question words | Fill in the question word.
+1. ___ costa il biglietto? => Quanto
+2. ___ ti chiami? => Come
+3. ___ la fermata dell'autobus? => Dov'è
+4. ___ parte il treno? => Quando / A che ora
+5. ___ è quel ragazzo? => Chi
+6. ___ fratelli hai? => Quanti
+7. ___ non vieni? => Perché / Come mai
+8. ___ è il tuo indirizzo? => Qual
+9. Di ___ sei? => dove
+10. Con ___ abiti? => chi
+
+@@ ex Make the question | Write the question that gets this answer. Use *tu*.
+1. Mi chiamo Luca. => Come ti chiami?
+2. Sono di Torino. => Di dove sei?
+3. Ho ventisei anni. => Quanti anni hai?
+4. Abito in via Garibaldi. => Dove abiti?
+5. Parto domani. => Quando parti?
+6. Costa dieci euro. => Quanto costa?
+7. Vado al cinema con Marta. => Con chi vai al cinema?
+8. Faccio l'ingegnere. => Che lavoro fai?
+
+@@ ex Translate | Use *Lei* with strangers, *tu* with friends.
+1. Excuse me, where's the toilet? (formal) => Scusi, dov'è il bagno?
+2. How much is it? => Quanto costa? / Quant'è?
+3. What time does the museum open? => A che ora apre il museo?
+4. Do you speak English? (formal) => Parla inglese?
+5. Is this seat free? => È libero questo posto?
+6. Whose is this phone? => Di chi è questo telefono?
+7. Why don't you come? (inf.) => Perché non vieni?
+8. How come you're here? (inf.) => Come mai sei qui?
+9. Which one do you prefer? (inf.) => Quale preferisci?
+10. Do you know if the bank is open? (formal) => Sa se la banca è aperta?
+11. Pardon? (polite) => Come, scusi?
+12. The shop is closed tomorrow, right? => Il negozio è chiuso domani, vero?
+13. What's this? => Che cos'è questo?
+14. How many people are there? => Quante persone ci sono?
+15. What do you think? => Che ne pensi? / Che ne dici?
+
+@@ mission
+- Ask 3 different strangers a question with **Scusi, …?** (directions, time, *È libero?*).
+- At a till, ask [[Quant'è?]] instead of looking at the screen.
+- When someone says something you didn't catch, say [[Come, scusi?]] instead of *What?*
+- Ask a local where they're from ([[Di dov'è?]] / [[Di dove sei?]]) and one follow-up question (*Com'è…? Ti piace…?*).
+- Record yourself saying 5 yes/no questions. Check with 🔊 that your voice goes **up** at the end.
+
+@@ vocab
+v A1 | chiamarsi | to be called | mi chiamo, ti chiami…
+v A1 | costare | to cost | (ess.)
+v A1 | ridere | to laugh |
+v A2 | chiedere | to ask |
+v A2 | rispondere | to answer |
+n A1 | la domanda | question |
+n A1 | la risposta | answer |
+n A1 | la stazione | (train) station |
+n A1 | il treno | train |
+n A1 | l'autobus (m) | bus | invariable
+n A1 | la fermata | stop (bus, tram) |
+n A1 | il biglietto | ticket |
+n A1 | il bagno | toilet; bathroom |
+n A1 | il museo | museum |
+n A1 | la banca | bank |
+n A1 | il posto | seat; place; job |
+n A1 | il nome | name |
+n A1 | il numero | number |
+n A1 | l'indirizzo (m) | address |
+n A1 | il telefono | phone |
+n A1 | la borsa | bag |
+n A1 | l'acqua (f) | water |
+n A1 | il fratello / la sorella | brother / sister |
+n A2 | il concerto | concert |
+n A2 | il cinema | cinema | invariable: i cinema
+adj A1 | inglese | English |
+adj A1 | italiano | Italian |
+adj A2 | buffo | funny (odd-funny) |
+adj A2 | giusto | right, correct; fair |
+fn A1 | chi | who |
+fn A1 | che / cosa / che cosa | what |
+fn A1 | quale | which | qual è (no apostrophe)
+fn A1 | dove | where |
+fn A1 | quando | when |
+fn A1 | come | how; like |
+fn A1 | perché | why; because |
+fn A1 | quanto | how much | quanti/quante = how many
+fn A1 | di chi | whose |
+fn A2 | come mai | how come |
+fn A2 | se | if, whether |
+ph A1 | Scusi… / Scusa… | Excuse me… | form. / inf.
+ph A1 | Quanto costa? | How much does it cost? |
+ph A1 | Quant'è? | How much is it (total)? |
+ph A1 | Come ti chiami? | What's your name? | form. Come si chiama?
+ph A1 | Di dove sei? | Where are you from? | form. Di dov'è?
+ph A1 | Che ore sono? | What time is it? |
+ph A1 | Come, scusi? | Pardon? |
+ph A1 | Posso? | May I? |
+ph A1 | …, vero? / …, no? | …, right? |
+ph A1 | Davvero? | Really? |
+ph A2 | Che c'è? | What's wrong? / What's up? |
+ph A2 | Ma dai? / Sul serio? | Really? / Seriously? |
+ph A2 | Per caso… | By any chance… |
+ph A2 | Senta, scusi… | Excuse me… (getting attention, form.) | inf. Senti, scusa
+ph A2 | E allora? | So what? |
+ph B1 | Che ne pensi? / Che ne dici? | What do you think (of it)? |

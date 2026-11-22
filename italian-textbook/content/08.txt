@@ -1,0 +1,235 @@
+TITLE: Survival Kit
+LEVEL: A1
+GOAL: Bar, restaurant, shop, market, pharmacy, transport · big numbers & prices · the phrases you'll use every single day
+
+## Big numbers and prices
+
+| | | | |
+|---|---|---|---|
+| 100 cento | 101 centouno | 200 duecento | 500 cinquecento |
+| 1.000 mille | 2.000 duemila | 10.000 diecimila | 1.000.000 un milione |
+
+- **mille → mila** in plural: [[duemila]], [[tremila]]. Numbers are written as one word: [[milleottocentocinquanta]] (1850).
+- Italy uses a **dot for thousands, comma for decimals**: 1.250,50 € = [[milleduecentocinquanta euro e cinquanta]].
+- **Prices**: [[tre euro e cinquanta]] or [[tre e cinquanta]] (3,50 €). *Euro* never changes: [[un euro]], [[dieci euro]].
+- **Years**: [[nel duemilaventisei]] (in 2026) · [[nel millenovecentonovanta]] (in 1990).
+- **Ordinals**: primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo. They agree: [[la prima volta]] (the first time), [[il terzo piano]] (the third floor).
+
+## At the bar (café)
+
+| You say | Meaning |
+|---|---|
+| [[Un caffè, per favore.]] | An espresso (*caffè* = espresso by default) |
+| [[Un caffè macchiato]] · [[un cappuccino]] · [[un caffè americano]] · [[un caffè decaffeinato / un deca]] | espresso with a drop of milk · cappuccino · long coffee · decaf |
+| [[Un cornetto alla crema / vuoto / integrale]] | custard / plain / wholemeal croissant |
+| [[Un bicchiere d'acqua, per favore.]] | A glass of water (usually free with coffee) |
+| [[Al banco o al tavolo?]] | At the counter or at a table? (table = more expensive) |
+| [[Pago alla cassa?]] | Do I pay at the till? (often you pay first, then order with the receipt) |
+
+## At the restaurant
+
+| You say | Meaning |
+|---|---|
+| [[Un tavolo per due, per favore.]] / [[Avete un tavolo per quattro?]] | A table for 2 / do you have a table for 4? |
+| [[Ho prenotato a nome Smith.]] | I booked under the name Smith |
+| [[Posso vedere il menù?]] | Can I see the menu? |
+| [[Cosa ci consiglia?]] | What do you recommend? |
+| [[Per me…]] / [[Prendo…]] | For me… / I'll have… |
+| [[Acqua naturale o frizzante?]] | Still or sparkling water? |
+| [[Sono allergico/allergica a…]] | I'm allergic to… |
+| [[Il conto, per favore.]] / [[Ci porta il conto?]] | The bill, please |
+| [[Possiamo pagare separatamente?]] / [[Facciamo alla romana?]] | Can we pay separately? / Shall we split it? |
+
+Menu order: **antipasto** (starter) → **primo** (pasta, risotto, soup) → **secondo** (meat/fish) + **contorno** (side dish) → **dolce** → **caffè**. Nobody expects you to order all of them. **Coperto** = cover charge (normal, not a scam).
+
+## Shops, market, supermarket
+
+| You say | Meaning |
+|---|---|
+| [[Buongiorno!]] (on entering), [[Arrivederci!]] / [[Buona giornata!]] (leaving) | Always greet in small shops; it's expected |
+| [[Sto solo guardando, grazie.]] | I'm just looking |
+| [[Quanto costa?]] / [[Quanto costano?]] | How much is it / are they? |
+| [[Un etto di prosciutto]] · [[due etti di formaggio]] · [[mezzo chilo di pomodori]] | 100g ham · 200g cheese · half a kilo tomatoes |
+| [[Altro?]] – [[Basta così, grazie.]] / [[Nient'altro.]] | Anything else? – That's all, thanks |
+| [[Avete…?]] / [[C'è…?]] | Do you have…? |
+| [[Posso provarlo?]] / [[Che taglia?]] / [[Avete una taglia più grande?]] | Can I try it on? / What size? / Bigger size? |
+| [[Mi serve una busta?]] → [[Vuole la busta?]] | Bag? (bags cost a few cents) |
+| [[Posso pagare con il bancomat / con la carta / in contanti?]] | Pay by debit card / card / cash? |
+| [[Lo scontrino]] | The receipt (keep it!) |
+
+At the supermarket: fruit and vegetables must be **weighed and labelled by you** (use the gloves). At the deli counter, take a number: [[Chi è l'ultimo?]] / [[Tocca a me?]] = Who's last? / Is it my turn?
+
+## Pharmacy & health
+
+| You say | Meaning |
+|---|---|
+| [[Ho mal di testa / di gola / di pancia.]] | I have a headache / sore throat / stomach ache |
+| [[Ho la febbre / il raffreddore / la tosse.]] | I have a fever / cold / cough |
+| [[Avete qualcosa per…?]] | Do you have something for…? |
+| [[Serve la ricetta?]] | Do I need a prescription? |
+| [[Devo andare al pronto soccorso.]] | I need to go to A&E / the ER |
+| [[Chiamate un'ambulanza!]] / **112** | Call an ambulance! / emergency number |
+
+## Transport
+
+| You say | Meaning |
+|---|---|
+| [[Un biglietto per Roma, solo andata / andata e ritorno.]] | A ticket to Rome, one way / return |
+| [[Da che binario parte?]] | Which platform does it leave from? |
+| [[Il treno è in ritardo.]] / [[soppresso]] | The train is late / cancelled |
+| [[Devo convalidare il biglietto?]] | Do I have to validate the ticket? (yes, on regional trains & buses) |
+| [[Questo autobus va in centro?]] | Does this bus go to the centre? |
+| [[Scende alla prossima?]] | Are you getting off at the next one? (in a crowded bus) |
+| [[Dove si comprano i biglietti?]] | Where do you buy tickets? (often at a *tabaccheria*) |
+
+@@ examples
+Buongiorno! Un caffè e un cornetto alla crema, per favore. | Good morning! An espresso and a custard croissant, please.
+Quant'è? – Due e quaranta. | How much is it? – Two forty.
+Avete un tavolo per tre? | Do you have a table for three?
+Per me gli spaghetti alle vongole e un'acqua frizzante. | Spaghetti with clams and a sparkling water for me.
+Cosa ci consiglia come secondo? | What do you recommend as a main course?
+Sono allergica alla frutta secca. | I'm allergic to nuts. (woman speaking)
+Il conto, per favore. Possiamo pagare separatamente? | The bill, please. Can we pay separately?
+Due etti di prosciutto crudo, per favore. – Altro? – Basta così. | 200g of cured ham, please. – Anything else? – That's all.
+Avete questa maglietta in una taglia più piccola? | Do you have this T-shirt in a smaller size?
+Ho mal di gola. Avete qualcosa? | I have a sore throat. Do you have something?
+Un biglietto per Pisa, andata e ritorno. | A return ticket to Pisa.
+Da che binario parte il treno per Verona? | Which platform does the Verona train leave from?
+Scusi, scende alla prossima? | Excuse me, are you getting off at the next stop?
+Abito al terzo piano. | I live on the third floor.
+
+@@ native
+- [[Buongiorno]] until around early afternoon, then [[Buonasera]]. [[Salve]] = neutral hello when unsure. [[Ciao]] only with people you'd use *tu* with.
+- [[Prego]] has many uses: you're welcome · go ahead · come in · "yes?/what can I get you?" (a shop assistant looking at you).
+- [[Ecco a lei.]] = "Here you are." (when handing something over). Very frequent.
+- [[Tenga pure il resto.]] = Keep the change. Tipping isn't expected; rounding up is fine.
+- [[Mi fa…?]] = "Can you do me…?" casual ordering: [[Mi fa un caffè?]]
+- At the deli: [[Lo vuole affettato sottile?]] = Do you want it sliced thin? → [[Sì, sottile, grazie.]]
+- Don't order a cappuccino after lunch if you want to blend in. Nobody will stop you, though.
+- [[Buon appetito!]] before eating · [[Salute!]] / [[Cin cin!]] cheers · [[Salute!]] also after a sneeze.
+
+@@ ex Numbers & prices | Write in words.
+1. 3,50 € => tre euro e cinquanta
+2. 250 => duecentocinquanta
+3. 1.000 => mille
+4. 2.500 => duemilacinquecento
+5. 12,90 € => dodici euro e novanta
+6. 1990 (year) => millenovecentonovanta
+7. 2026 (year) => duemilaventisei
+8. the 3rd floor => il terzo piano
+
+@@ ex What do you say? | Write the Italian phrase for the situation.
+1. You walk into a small shop in the morning. => Buongiorno!
+2. You want the bill. => Il conto, per favore.
+3. The assistant asks *Altro?* You've got everything. => Basta così, grazie. / Nient'altro, grazie.
+4. You want 200 g of cheese. => Due etti di formaggio, per favore.
+5. You want to know which platform. => Da che binario parte?
+6. You're browsing in a clothes shop. => Sto solo guardando, grazie.
+7. You want a return ticket to Siena. => Un biglietto per Siena, andata e ritorno.
+8. You need to get past someone to get off the bus. => Scusi, scende alla prossima?
+9. You ask the waiter for a recommendation. => Cosa ci consiglia?
+10. You have a sore throat (pharmacy). => Ho mal di gola. Avete qualcosa?
+
+@@ ex Translate | Write in Italian.
+1. An espresso and a glass of water, please. => Un caffè e un bicchiere d'acqua, per favore.
+2. A table for two, please. => Un tavolo per due, per favore.
+3. I booked under the name Brown. => Ho prenotato a nome Brown.
+4. I'll have the risotto. => Prendo il risotto. / Per me il risotto.
+5. Still water, please. => Acqua naturale, per favore.
+6. I'm allergic to fish. => Sono allergico/allergica al pesce.
+7. How much are they? => Quanto costano?
+8. Can I try it on? => Posso provarlo?
+9. Can I pay in cash? => Posso pagare in contanti?
+10. I have a headache. => Ho mal di testa.
+11. Do I need a prescription? => Serve la ricetta?
+12. The train is late. => Il treno è in ritardo.
+13. Does this bus go to the station? => Questo autobus va alla stazione?
+14. Here you are. => Ecco a lei. / Ecco.
+15. Have a nice day! => Buona giornata!
+
+@@ mission
+- Have a **whole** bar order in Italian: greet → order → ask *Quant'è?* → pay → *Grazie, buona giornata!* No English at all.
+- Buy something at a deli counter by weight (*un etto / due etti di…*).
+- In a restaurant, ask [[Cosa ci consiglia?]] and order what they say.
+- Buy a bus ticket at a *tabaccheria* and validate it.
+- Read the menu of a restaurant you walk past and translate the *primi* in your head.
+
+@@ vocab
+v A1 | consigliare | to recommend, to advise |
+v A1 | provare | to try; to try on |
+v A1 | portare | to bring; to carry; to wear |
+v A1 | costare | to cost | (ess.)
+v A2 | convalidare | to validate (ticket) |
+v A2 | pesare | to weigh |
+v A2 | chiamare | to call |
+n A1 | il caffè | espresso; coffee; café |
+n A1 | il cappuccino | cappuccino |
+n A1 | il bicchiere | glass (for drinking) |
+n A1 | la tazza | cup |
+n A1 | il menù | menu | invariable
+n A1 | l'antipasto (m) | starter |
+n A1 | il primo | first course (pasta etc.) |
+n A1 | il secondo | main course (meat/fish) |
+n A1 | il contorno | side dish |
+n A1 | il pane | bread |
+n A1 | il formaggio | cheese |
+n A1 | il prosciutto | ham | crudo = cured, cotto = cooked
+n A1 | la frutta | fruit (in general) |
+n A1 | la verdura | vegetables (in general) |
+n A1 | il latte | milk |
+n A1 | lo zucchero | sugar |
+n A1 | il sale | salt |
+n A1 | la cassa | till, checkout |
+n A1 | i contanti | cash |
+n A1 | lo scontrino | receipt |
+n A1 | la busta | bag; envelope |
+n A1 | la taglia | size (clothes) |
+n A1 | la maglietta | T-shirt |
+n A1 | i pantaloni | trousers | always plural
+n A1 | le scarpe | shoes |
+n A1 | il chilo / l'etto (m) | kilo / 100 grams |
+n A1 | il binario | platform, track |
+n A1 | l'andata (f) / il ritorno | outward / return trip |
+n A1 | il piano | floor (storey) |
+n A1 | la volta | time (occasion) | la prima volta
+n A2 | il coperto | cover charge |
+n A2 | il banco / il bancone | counter (bar) |
+n A2 | la ricetta | prescription; recipe |
+n A2 | la febbre | fever |
+n A2 | il raffreddore | cold (illness) |
+n A2 | la tosse | cough |
+n A2 | il pronto soccorso | A&E, emergency room |
+n A2 | il ritardo | delay | in ritardo = late
+n A2 | la tabaccheria / il tabacchi | tobacconist (tickets, stamps) |
+n A2 | il resto | change (money); the rest |
+n A2 | la frutta secca | nuts, dried fruit |
+n B1 | le vongole | clams |
+adj A1 | frizzante / naturale | sparkling / still |
+adj A1 | allergico | allergic | allergica (f)
+adj A2 | integrale | wholemeal |
+adj A2 | sottile | thin (slice) |
+adj A2 | soppresso | cancelled (train) |
+num A1 | cento · duecento · mille | 100 · 200 · 1,000 |
+num A1 | duemila · un milione | 2,000 · 1,000,000 | mila in plural
+num A1 | l'euro (m) | euro | invariable
+num A1 | secondo · terzo · quarto · quinto | 2nd · 3rd · 4th · 5th |
+num A2 | sesto · settimo · ottavo · nono · decimo | 6th · 7th · 8th · 9th · 10th |
+ph A1 | Buongiorno / Buonasera | Good morning / Good evening |
+ph A1 | Arrivederci! | Goodbye! | form. ArrivederLa
+ph A1 | Salve! | Hello (neutral) |
+ph A1 | Buona giornata! / Buona serata! | Have a nice day / evening! |
+ph A1 | Ecco a lei. | Here you are. |
+ph A1 | Il conto, per favore. | The bill, please. |
+ph A1 | Basta così. | That's all. |
+ph A1 | Altro? | Anything else? |
+ph A1 | solo andata / andata e ritorno | one way / return |
+ph A1 | Buon appetito! | Enjoy your meal! |
+ph A1 | Salute! / Cin cin! | Cheers! (Salute! also = bless you) |
+ph A2 | Sto solo guardando. | I'm just looking. |
+ph A2 | Tocca a me? | Is it my turn? |
+ph A2 | Chi è l'ultimo? | Who's last (in the queue)? |
+ph A2 | Ho mal di… | I have a … ache |
+ph A2 | a nome… | under the name… |
+ph A2 | fare alla romana | to split the bill |
+ph A2 | Tenga il resto. | Keep the change. |
+ph A2 | Scende alla prossima? | Are you getting off at the next stop? |

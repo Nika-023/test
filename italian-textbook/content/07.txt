@@ -1,0 +1,191 @@
+TITLE: Likes and Possessions
+LEVEL: A1
+GOAL: mi piace / mi piacciono · say what you like and don't · my, your, his, her… (and when there's no article)
+
+## *Piacere*: "it pleases me"
+
+Italian doesn't say "I like pizza". It says **"pizza pleases me"**. So the **thing** you like is the subject, and the verb agrees with *it*, not with you:
+
+| | one thing / a verb | several things |
+|---|---|---|
+| to me | **mi piace** la pizza | **mi piacciono** i dolci |
+| to you (tu) | **ti piace** | **ti piacciono** |
+| to him | **gli piace** | **gli piacciono** |
+| to her / you (Lei) | **le piace** | **le piacciono** |
+| to us | **ci piace** | **ci piacciono** |
+| to you all | **vi piace** | **vi piacciono** |
+| to them | **gli piace** | **gli piacciono** |
+
+- **+ verb → always singular**: [[Mi piace viaggiare.]] · [[Ci piace mangiare fuori.]]
+- **Negative**: [[Non mi piace il pesce.]] · [[Non mi piacciono i film dell'orrore.]]
+- **With a name**: use **a**: [[A Marco piace il calcio.]] · [[A mia madre piacciono i fiori.]]
+- **Stressed forms** (for contrast/answers): [[A me piace, a te no.]] · [[Anche a me!]] · [[Neanche a me.]] · [[A me sì.]] · [[A me no.]]
+
+> ⚠ **Me too** with *piacere* is **Anche a me**, not *anch'io*. Since *piacere* means "it pleases me", you have to say "to me too".
+
+**Same pattern:** [[mi manca]] / [[mi mancano]] (I miss) · [[mi serve]] (I need) · [[mi interessa]] (I'm interested in) · [[mi fa male]] (it hurts me) · [[mi va]] (I feel like it) · [[mi dispiace]] (I'm sorry)
+
+[[Mi manca la mia famiglia.]] (I miss my family.) · [[Mi fa male la testa.]] (My head hurts.) · [[Mi fanno male i piedi.]] (My feet hurt.)
+
+## Possessives: my, your, his…
+
+They **agree with the thing owned**, not the owner, and normally **take an article**:
+
+| | m. sing. | f. sing. | m. pl. | f. pl. |
+|---|---|---|---|---|
+| my | il mio | la mia | i miei | le mie |
+| your (tu) | il tuo | la tua | i tuoi | le tue |
+| his / her / your (Lei) | il suo | la sua | i suoi | le sue |
+| our | il nostro | la nostra | i nostri | le nostre |
+| your (voi) | il vostro | la vostra | i vostri | le vostre |
+| their | il loro | la loro | i loro | le loro |
+
+- **suo/sua** = his **and** her. It agrees with the object: [[la sua macchina]] = his car *or* her car.
+- **Family, singular → no article**: [[mia madre]] · [[mio padre]] · [[mio fratello]] · [[sua sorella]] · [[tuo marito]]. But the article comes back when the noun is **plural** ([[i miei fratelli]]), **modified** ([[il mio fratello piccolo]]), a **pet form** ([[la mia mamma]], [[il mio papà]]) or with **loro** ([[la loro figlia]]).
+- **After essere**, the article is optional: [[È mio.]] / [[È il mio.]] = It's mine.
+- Fixed expressions without article: [[a casa mia]] (at my place) · [[colpa mia]] (my fault) · [[Mamma mia!]]
+- **i miei** alone = my parents: [[Vado dai miei a Natale.]]
+
+@@ examples
+Mi piace molto questa città. | I really like this city.
+Non mi piacciono i film doppiati. | I don't like dubbed films.
+Ti piace cucinare? | Do you like cooking?
+A Luca piace il calcio, a me no. | Luca likes football, I don't.
+– Mi piace il mare. – Anche a me! | "I like the sea." "Me too!"
+Le piace l'Italia, signora? | Do you like Italy, madam?
+Mi manca la mia famiglia. | I miss my family.
+Mi fa male la schiena. | My back hurts.
+Mia sorella abita a Londra. | My sister lives in London.
+I miei genitori vengono a trovarmi ad agosto. | My parents are coming to visit me in August.
+È tua questa giacca? | Is this jacket yours?
+Marco e la sua ragazza vivono insieme. | Marco and his girlfriend live together.
+Questi sono i nostri amici italiani. | These are our Italian friends.
+Venite a casa mia stasera? | Are you (all) coming to my place tonight?
+
+@@ native
+- [[Mi va.]] / [[Ti va di…?]] = "I feel like it / Do you feel like…?" [[Ti va un gelato?]] = Fancy an ice cream? Super common invitation.
+- [[Mi dispiace.]] = I'm sorry (sad about something). For bumping into someone: [[Scusi!]]
+- [[Ci mancherebbe!]] = "Of course! Don't mention it!"
+- [[Non mi piace per niente.]] = I don't like it at all. [[Mi piace un sacco!]] = I like it a lot! (informal)
+- [[Mi raccomando!]] = "Please make sure! / Don't forget!" Parents say it constantly.
+- [[Ti trovi bene qui?]] = "Do you like it here / are you settling in?" Answer [[Mi trovo benissimo!]]
+- [[Mamma mia!]]: yes, Italians really say it, for surprise, shock, or too much of something.
+- Italians call friends **ragazzi** (guys) at any age: [[Ciao ragazzi!]]
+
+@@ ex Piace or piacciono? | Fill in *piace* or *piacciono*.
+1. Mi ___ la pasta. => piace
+2. Ti ___ i gatti? => piacciono
+3. Non ci ___ viaggiare in aereo. => piace
+4. A Giulia ___ le scarpe rosse. => piacciono
+5. Gli ___ questo ristorante. => piace
+6. Vi ___ i miei amici? => piacciono
+7. Non mi ___ alzarmi presto. => piace
+8. A mio padre non ___ i telefoni. => piacciono
+
+@@ ex Pronoun | Write the correct pronoun (*mi, ti, gli, le, ci, vi*).
+1. (to me) ___ piace il caffè. => Mi
+2. (to her) ___ piacciono i fiori. => Le
+3. (to him) ___ piace il calcio. => Gli
+4. (to us) ___ piace questa città. => Ci
+5. (to you, formal) ___ piace l'Italia, signore? => Le
+6. (to them) ___ piace la musica. => Gli
+7. (to you all) ___ piace la pizza? => Vi
+8. (to you, inf.) ___ manca casa? => Ti
+
+@@ ex Possessives | Write the possessive with or without the article.
+1. ___ madre è medico. (my) => Mia
+2. ___ amici sono simpatici. (my) => I miei
+3. Dov'è ___ borsa? (your, tu) => la tua
+4. ___ fratelli abitano a Napoli. (his) => I suoi
+5. ___ figlia ha dieci anni. (their) => La loro
+6. È ___ casa. (our) => la nostra
+7. ___ padre è italiano. (her) => Suo
+8. Sono ___ chiavi? (your, voi) => le vostre
+
+@@ ex Translate | Write in Italian.
+1. I like Italian coffee. => Mi piace il caffè italiano.
+2. I don't like tomatoes. => Non mi piacciono i pomodori.
+3. Do you like dancing? (inf.) => Ti piace ballare?
+4. "I like it." "Me too!" => – Mi piace. – Anche a me!
+5. Marco likes cats, I don't. => A Marco piacciono i gatti, a me no.
+6. I miss my friends. => Mi mancano i miei amici.
+7. My head hurts. => Mi fa male la testa.
+8. My brother lives in Turin. => Mio fratello abita a Torino.
+9. Is this your bag? (inf.) => È tua questa borsa? / È la tua borsa?
+10. Her husband is very nice. => Suo marito è molto simpatico.
+11. Do you fancy a coffee? (inf.) => Ti va un caffè?
+12. I'm sorry. => Mi dispiace.
+13. Our apartment is small. => Il nostro appartamento è piccolo.
+14. Come to my place! (inf.) => Vieni a casa mia!
+15. Do you like it here? (inf.) => Ti trovi bene qui?
+
+@@ mission
+- Ask an Italian [[Ti piace…?]] / [[Le piace…?]] about something local (the city, the food, the football team).
+- Invite someone with [[Ti va di…?]] (*prendere un caffè, fare due passi*).
+- When someone says *Mi piace…* and you agree, answer [[Anche a me!]], not *Anch'io*.
+- Tell someone about 3 members of your family using *mio/mia* (without the article!).
+- In a restaurant, tell the waiter what you liked: [[Mi è piaciuto molto]] (that's the past, Chapter 9, but learn it as a chunk).
+
+@@ vocab
+v A1 | piacere | to be pleasing (to like) | mi piace / mi piacciono
+v A1 | viaggiare | to travel |
+v A1 | ballare | to dance |
+v A1 | vivere | to live | (ess. or avere)
+v A2 | mancare | to be missing (to miss) | mi manchi = I miss you
+v A2 | interessare | to interest | mi interessa
+v A2 | dispiacere | to be sorry | mi dispiace
+v A2 | andare (a qn) | to feel like | mi va, ti va?
+v A2 | trovarsi | to find oneself; to get on (somewhere) | mi trovo bene
+v A2 | trovare (qn) | to visit (someone) | venire a trovare
+v B1 | raccomandarsi | to urge | Mi raccomando!
+n A1 | la famiglia | family |
+n A1 | la madre / la mamma | mother / mum |
+n A1 | il padre / il papà | father / dad |
+n A1 | i genitori | parents |
+n A1 | il marito | husband |
+n A1 | la moglie | wife | pl. le mogli
+n A1 | il figlio / la figlia | son / daughter |
+n A1 | il/la nonno, -a | grandfather / grandmother |
+n A1 | lo zio / la zia | uncle / aunt |
+n A1 | il cugino / la cugina | cousin |
+n A1 | l'amico (m) / l'amica (f) | friend | pl. amici, amiche
+n A1 | il film | film | invariable
+n A1 | la musica | music |
+n A1 | il calcio | football (soccer) |
+n A1 | il gelato | ice cream |
+n A1 | il dolce | dessert; sweet | i dolci
+n A1 | la pasta | pasta; pastry |
+n A1 | il pomodoro | tomato |
+n A1 | il fiore | flower |
+n A1 | la città | city, town | invariable
+n A1 | l'appartamento (m) | apartment |
+n A1 | la testa | head |
+n A1 | il piede | foot |
+n A1 | la mano | hand | f.! pl. le mani
+n A2 | la schiena | back (body) |
+n A2 | la pancia | belly, stomach |
+n A2 | il dente | tooth |
+n A2 | la gola | throat |
+n A2 | la giacca | jacket |
+n A2 | l'aereo (m) | plane |
+n A2 | il fidanzato / la fidanzata | boyfriend / girlfriend (serious) |
+n A2 | il Natale | Christmas |
+adj A2 | doppiato | dubbed |
+fn A1 | mio / tuo / suo | my / your / his, her |
+fn A1 | nostro / vostro / loro | our / your (pl.) / their |
+fn A1 | mi / ti / gli / le / ci / vi | to me / you / him / her / us / you all |
+fn A1 | a me / a te | to me / to you (stressed) |
+ph A1 | Mi piace / Non mi piace | I like / I don't like (one thing) |
+ph A1 | Anche a me. / Neanche a me. | Me too. / Me neither. (with piacere) |
+ph A1 | Mi dispiace. | I'm sorry. |
+ph A1 | Mamma mia! | Wow! / Oh my! |
+ph A1 | a casa mia | at my place |
+ph A2 | Ti va (di)…? | Do you feel like…? |
+ph A2 | Mi fa male… | My … hurts. |
+ph A2 | Mi manchi. | I miss you. |
+ph A2 | un sacco | a lot (informal) |
+ph A2 | Mi trovo bene. | I like it here, I'm settling in well. |
+ph A2 | i miei | my parents |
+ph B1 | Mi raccomando! | Please make sure! Don't forget! |
+ph B1 | Ci mancherebbe! | Of course! Don't mention it! |
+ph B1 | colpa mia | my fault |

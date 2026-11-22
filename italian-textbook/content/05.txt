@@ -1,0 +1,185 @@
+TITLE: Can, Want, Must
+LEVEL: A1
+GOAL: potere, volere, dovere, sapere + infinitive · ask permission · say what you can't do · "I'd like"
+
+## The three modal verbs
+
+| | **potere** (can, may) | **volere** (want) | **dovere** (must, have to) |
+|---|---|---|---|
+| io | posso | voglio | devo |
+| tu | puoi | vuoi | devi |
+| lui / lei / Lei | può | vuole | deve |
+| noi | possiamo | vogliamo | dobbiamo |
+| voi | potete | volete | dovete |
+| loro | possono | vogliono | devono |
+
+**Modal + infinitive, nothing in between** (no "to"):
+[[Posso pagare con la carta?]] · [[Voglio vedere il Colosseo.]] · [[Devo andare.]]
+
+Negative: **non** before the modal: [[Non posso venire.]] · [[Non devi preoccuparti.]] (You don't have to worry.)
+
+## *Potere* vs *sapere*: two kinds of "can"
+
+| | Meaning | Example |
+|---|---|---|
+| **potere** | can = be able / allowed (circumstances) | [[Oggi non posso nuotare, piove.]] |
+| **sapere** + inf. | can = **know how to** (skill) | [[Non so nuotare.]] (I can't swim) |
+| **riuscire a** + inf. | can = **manage to** (with effort) | [[Non riesco a dormire.]] |
+
+*riuscire*: riesco, riesci, riesce, riusciamo, riuscite, riescono.
+
+## *Voglio* vs *vorrei*
+
+**Voglio** (I want) is direct, fine among friends or for strong wishes, but **too blunt for ordering**. When asking for things, use **vorrei** (I would like):
+
+[[Vorrei un caffè, per favore.]] · [[Vorrei prenotare un tavolo per due.]]
+
+Also polite: [[Posso avere il conto?]] · [[Mi può aiutare?]] · [[Potrebbe…?]] (Could you…? → Chapter 18)
+
+## Other ways to say "must / need"
+
+| Structure | Meaning | Example |
+|---|---|---|
+| **bisogna** + inf. | one must / it's necessary (impersonal) | [[Bisogna prenotare.]] |
+| **avere bisogno di** + noun/inf. | to need | [[Ho bisogno di aiuto.]] |
+| **serve / servono** + noun | (it) is needed | [[Serve il passaporto?]] · [[Servono due foto.]] |
+| **ci vuole / ci vogliono** + time/thing | it takes | [[Ci vuole un'ora.]] · [[Ci vogliono tre uova.]] |
+| **non c'è bisogno di** | there's no need to | [[Non c'è bisogno di pagare.]] |
+
+## Asking permission & rules
+
+| | |
+|---|---|
+| [[Posso…?]] | Can I…? |
+| [[Si può…?]] | Is it allowed to…? (in general) |
+| [[Non si può.]] | It's not allowed. |
+| [[È vietato fumare.]] | Smoking is forbidden. (on signs) |
+| [[Vietato l'ingresso]] | No entry. |
+
+[[Si può entrare con il cane?]] · [[Qui non si può parcheggiare.]]
+
+@@ examples
+Posso pagare con la carta? | Can I pay by card?
+Vorrei due biglietti per Firenze. | I'd like two tickets to Florence.
+Devo cambiare treno a Bologna? | Do I have to change trains in Bologna?
+Non posso venire stasera, devo lavorare. | I can't come tonight, I have to work.
+Sai guidare? | Can you drive?
+Non riesco a trovare l'albergo. | I can't find the hotel.
+Mi può aiutare, per favore? | Can you help me, please? (formal)
+Vuoi venire con noi? | Do you want to come with us?
+Bisogna prenotare? | Do you need to book?
+Quanto tempo ci vuole per arrivare a Siena? | How long does it take to get to Siena?
+Mi serve una presa per il telefono. | I need a socket for my phone.
+Possiamo sederci qui? | Can we sit here?
+Qui non si può fumare. | You can't smoke here.
+Non devi pagare, offro io. | You don't have to pay, it's on me.
+
+@@ native
+- [[Si può?]] = "May I come in? / Is it OK?" (knocking, peeking into a shop).
+- [[Non ce la faccio!]] = "I can't manage / I can't make it / I can't take it!" One of the most useful phrases there is. [[Ce la fai?]] = Can you manage?
+- [[Devo scappare!]] = "I have to run!" (to leave quickly).
+- [[Non c'è bisogno.]] = "No need." [[Non si sa mai.]] = "You never know."
+- [[Mi serve…]] is how people really say "I need…" in shops: [[Mi serve un caricabatterie.]]
+- [[Vuoi?]] (holding out food) = "Want some?" Reply: [[Volentieri!]] (gladly) or [[No, grazie.]]
+- [[Come vuoi.]] / [[Come vuole.]] = "As you like." [[Quando vuoi.]] = "Whenever you want."
+- Ordering: Italians often just say [[Per me un…]] = "For me a…". It's polite *and* natural.
+
+@@ ex Modals | Write the correct form.
+1. Io non ___ venire. (potere) => posso
+2. Tu ___ un caffè? (volere) => vuoi
+3. Noi ___ partire alle otto. (dovere) => dobbiamo
+4. Loro non ___ parcheggiare qui. (potere) => possono
+5. Lei ___ prenotare? (volere) => vuole
+6. Voi ___ pagare adesso. (dovere) => dovete
+7. ___ aiutarmi? (tu, potere) => Puoi
+8. Loro ___ andare al mare. (volere) => vogliono
+9. Io non ___ a dormire. (riuscire) => riesco
+10. Lui ___ lavorare domani. (dovere) => deve
+
+@@ ex Which "can"? | Choose *potere, sapere* or *riuscire a* (present tense).
+1. Non ___ cucinare, sono negato. (io) => so
+2. Non ___ uscire stasera, sono stanco. (io) => posso
+3. Mio figlio ___ già leggere. => sa
+4. Non ___ a trovare le chiavi. (io) => riesco
+5. Scusi, ___ chiudere la finestra? (Lei) => può
+6. ___ parlare inglese? (tu) => Sai
+
+@@ ex Translate | Use *vorrei / posso* to sound polite.
+1. I'd like a table for two, please. => Vorrei un tavolo per due, per favore.
+2. Can I pay by card? => Posso pagare con la carta?
+3. I can't swim. => Non so nuotare.
+4. I have to go! => Devo andare! / Devo scappare!
+5. Can you help me? (formal) => Mi può aiutare? / Può aiutarmi?
+6. Do I need to book? => Bisogna prenotare? / Devo prenotare?
+7. I can't sleep. => Non riesco a dormire.
+8. It takes two hours. => Ci vogliono due ore.
+9. You can't smoke here. => Qui non si può fumare.
+10. Do you want to come with us? (inf.) => Vuoi venire con noi?
+11. I need help. => Ho bisogno di aiuto.
+12. I need a charger. => Mi serve un caricabatterie.
+13. I can't make it! => Non ce la faccio!
+14. There's no need. => Non c'è bisogno.
+15. Can we sit here? => Possiamo sederci qui?
+
+@@ mission
+- Order everything this week with **Vorrei…** or **Per me…**, never *Voglio*.
+- Ask [[Posso pagare con la carta?]] before paying somewhere small.
+- Ask a shop or a pharmacy for something using [[Mi serve…]]
+- At a station or bus stop, ask [[Quanto tempo ci vuole per arrivare a…?]]
+- Make a list out loud: 3 things you **must** do this week, 3 things you **want** to do, 2 things you **can't** do (yet).
+
+@@ vocab
+v A1 | potere | can, to be able, may | irr.: posso, puoi, può…
+v A1 | dovere | must, to have to | irr.: devo, devi, deve…
+v A1 | guidare | to drive |
+v A1 | nuotare | to swim |
+v A1 | aiutare | to help |
+v A1 | cambiare | to change |
+v A1 | trovare | to find |
+v A1 | entrare | to enter, to go in | (ess.)
+v A1 | cucinare | to cook |
+v A2 | riuscire a | to manage to, can | irr. (ess.): riesco
+v A2 | servire | to be needed; to serve | mi serve / mi servono
+v A2 | parcheggiare | to park |
+v A2 | sedersi | to sit down | mi siedo, ti siedi…
+v A2 | preoccuparsi | to worry |
+v A2 | scappare | to run off, to escape |
+n A1 | la carta (di credito) | (credit) card |
+n A1 | il tavolo | table |
+n A1 | il conto | bill, check |
+n A1 | l'albergo (m) / l'hotel (m) | hotel |
+n A1 | l'aiuto (m) | help |
+n A1 | il mare | sea; seaside |
+n A1 | le chiavi | keys | sing. la chiave
+n A1 | la finestra | window |
+n A1 | la porta | door |
+n A1 | l'ora (f) | hour |
+n A1 | il cane | dog |
+n A1 | il gatto | cat |
+n A1 | il figlio / la figlia | son / daughter |
+n A2 | il passaporto | passport |
+n A2 | la presa | (electric) socket |
+n A2 | il caricabatterie | charger | invariable
+n A2 | l'ingresso (m) | entrance; entry |
+n A2 | l'uovo (m) | egg | pl. le uova (irregular!)
+adj A2 | vietato | forbidden |
+adj B1 | negato | hopeless (at something) | sono negato per…
+adv A1 | già | already |
+adv A2 | volentieri | gladly |
+fn A1 | per | for; in order to |
+fn A1 | con | with |
+ph A1 | Vorrei… | I would like… |
+ph A1 | Per me… | For me… (ordering) |
+ph A1 | Posso avere…? | Can I have…? |
+ph A1 | per favore / per piacere | please |
+ph A1 | Devo andare. | I have to go. |
+ph A2 | bisogna | it's necessary, one must |
+ph A2 | ci vuole / ci vogliono | it takes (time, things) |
+ph A2 | Si può? | May I? Is it allowed? |
+ph A2 | Non si può. | It's not allowed. |
+ph A2 | Non ce la faccio! | I can't manage / take it! |
+ph A2 | Ce la fai? | Can you manage? |
+ph A2 | Non c'è bisogno. | No need. |
+ph A2 | Come vuoi. | As you like. | form. Come vuole.
+ph A2 | Offro io. | It's on me. |
+ph B1 | Non si sa mai. | You never know. |

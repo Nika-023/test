@@ -1,0 +1,268 @@
+TITLE: Describing Things
+LEVEL: A1
+GOAL: Describe people, places and things · say what there is · count to 100
+
+## Adjectives agree with the noun
+
+An adjective changes its ending to match the noun's **gender** (m/f) and **number** (sing/pl). There are two families:
+
+| Family | m. sing. | f. sing. | m. pl. | f. pl. |
+|---|---|---|---|---|
+| **-o** adjectives | piccol**o** | piccol**a** | piccol**i** | piccol**e** |
+| **-e** adjectives | grand**e** | grand**e** | grand**i** | grand**i** |
+
+[[un ragazzo alto]] · [[una ragazza alta]] · [[due ragazzi alti]] · [[due ragazze alte]]
+[[un libro interessante]] · [[una storia interessante]] · [[due libri interessanti]]
+
+- **Mixed group** (men + women) → masculine plural: [[Marco e Giulia sono stanchi.]]
+- Adjectives in **-co / -go** usually add **h** in the plural to keep the hard sound: *stanco → stanchi, stanche*; *lungo → lunghi, lunghe*. Exception to learn: *simpatico → simpatici* (m. pl.), but *simpatiche* (f. pl.).
+- Some colours **never change**: *blu, rosa, viola* → [[le scarpe blu]], [[i pantaloni rosa]].
+
+## Where the adjective goes
+
+**Default: after the noun.** Always after for colours, nationalities and shapes: [[una macchina rossa]], [[un vino italiano]], [[un tavolo rotondo]].
+
+A small group of very common adjectives usually goes **before** the noun: *bello, buono, brutto, grande, piccolo, nuovo, vecchio, giovane, bravo, lungo, primo, ultimo*.
+[[una bella giornata]] · [[un buon amico]] · [[una piccola casa]] · [[il primo giorno]]
+
+> Position can change meaning: [[un grande uomo]] = a great man · [[un uomo grande]] = a big man. [[un vecchio amico]] = an old (long-time) friend · [[un amico vecchio]] = an elderly friend.
+
+## *Buono* and *bello* before a noun
+
+Before a noun, **buono** behaves like *un/uno/una*, and **bello** (and **quello**) behaves like *il/lo/l'/i/gli*:
+
+| Article it copies | buono | bello | quello |
+|---|---|---|---|
+| un / il (most m. nouns) | **buon** caffè | **bel** ragazzo | **quel** bar |
+| uno / lo (s+consonant, z) | **buono** studente | **bello** zaino | **quello** studente |
+| l' (m. vowel) | **buon** amico | **bell'**albero | **quell'**albergo |
+| una / la | **buona** pizza | **bella** casa | **quella** casa |
+| un' / l' (f. vowel) | **buon'**idea | **bell'**idea | **quell'**idea |
+| i (m. pl.) | **buoni** amici | **bei** ragazzi | **quei** ragazzi |
+| gli (m. pl.) | **buoni** studenti | **begli** occhi | **quegli** occhi |
+| le (f. pl.) | **buone** pizze | **belle** case | **quelle** case |
+
+After the verb (or after the noun) they are normal: [[Il caffè è buono.]] [[Quello è bello.]]
+
+## Questo and quello
+
+- **questo / questa / questi / queste** = this / these. Normal *-o* adjective. [[Questo è mio fratello.]] [[Queste scarpe sono nuove.]]
+- **quello** = that, follows the table above before a noun. Alone (as a pronoun) it is regular: *quello, quella, quelli, quelle*. [[Quello lì, per favore.]] = That one there, please.
+
+## *C'è* / *ci sono* (there is / there are)
+
+| | Positive | Negative | Question |
+|---|---|---|---|
+| singular | **c'è** un bar | **non c'è** un bar | **c'è** un bar? |
+| plural | **ci sono** due bar | **non ci sono** bar | **ci sono** bar? |
+
+- **c'è** (there is) ≠ **è** (it is): [[C'è un problema.]] = There's a problem. · [[È un problema.]] = It's a problem.
+- **ecco** = here is / there is (pointing at something): [[Ecco il treno!]] [[Eccomi!]] (here I am).
+- *La gente* (people) is **singular** → [[C'è molta gente.]]
+
+## *Molto, tanto, troppo, poco*
+
+| Use | Changes? | Example |
+|---|---|---|
+| before an **adjective** (= very / too / not very) | **never** changes | [[Lei è molto bella.]] [[Sono troppo cari.]] |
+| before a **noun** (= a lot of / too many / little) | **agrees** with the noun | [[molti turisti]], [[molta gente]], [[troppe persone]], [[poco tempo]] |
+
+## Numbers 0–100
+
+| | | | | | |
+|---|---|---|---|---|---|
+| 0 zero | 1 uno | 2 due | 3 tre | 4 quattro | 5 cinque |
+| 6 sei | 7 sette | 8 otto | 9 nove | 10 dieci | 11 undici |
+| 12 dodici | 13 tredici | 14 quattordici | 15 quindici | 16 sedici | 17 diciassette |
+| 18 diciotto | 19 diciannove | 20 venti | 30 trenta | 40 quaranta | 50 cinquanta |
+| 60 sessanta | 70 settanta | 80 ottanta | 90 novanta | 100 cento | |
+
+Build the rest by sticking them together: *venti + due = ventidue*. Two rules:
+
+1. Before **uno** and **otto** the tens **drop their last vowel**: [[ventuno]], [[ventotto]], [[trentuno]], [[quarantotto]].
+2. A final **tre** takes an accent: [[ventitré]], [[trentatré]].
+
+**Age uses avere:** [[Quanti anni hai?]] → [[Ho trentadue anni.]] (never *sono 32*)
+
+@@ examples
+La camera è piccola ma molto carina. | The room is small but very nice.
+C'è un supermercato qui vicino? | Is there a supermarket near here?
+In centro ci sono tanti negozi. | There are lots of shops in the centre.
+Oggi c'è troppa gente in spiaggia. | There are too many people on the beach today.
+Questo vino è buonissimo! | This wine is really good!
+Quel ristorante è caro ma buono. | That restaurant is expensive but good.
+I miei amici sono simpatici. | My friends are nice.
+Le strade sono strette e antiche. | The streets are narrow and old.
+Non ci sono problemi. | There are no problems.
+È una bella giornata. | It's a beautiful day.
+Mia sorella ha ventotto anni. | My sister is 28.
+Vorrei quella rossa, per favore. | I'd like that red one, please.
+Ecco il mio numero: tre, quattro, sette… | Here's my number: three, four, seven…
+L'appartamento è nuovo e pulito. | The apartment is new and clean.
+
+@@ native
+- [[Che bello!]] / [[Che carino!]] / [[Che buono!]]: Italians react to almost everything with *che + adjective*. Negative: [[Che schifo!]] (gross!), [[Che noia!]] (how boring!).
+- **carino** (cute, nice, pretty) is used far more than *bello* in casual speech, for people, places, gestures: [[È stato molto carino.]] = That was really sweet of you.
+- **-issimo** is everywhere: [[bellissimo]], [[buonissimo]], [[carissimo]], [[stanchissimo]]. Using it makes you sound natural.
+- **Diminutives** (-ino, -etto) make things small or softer: [[un attimino]] (just a sec), [[un caffettino]], [[una casetta]], [[un pochino]].
+- [[Non c'è problema.]] / [[Nessun problema.]] / [[Tranquillo!]] (don't worry). And for "no worries / it's fine": [[Figurati!]] (inf.) / [[Si figuri!]] (form.).
+- [[Ecco!]] alone = "Exactly! / There you go!" Very common.
+- Phone numbers are often read in pairs: *34 56 78* → [[trentaquattro, cinquantasei, settantotto]].
+
+@@ ex Agreement | Write the correct form of the adjective in brackets.
+1. La pizza è ___ (buono). => buona
+2. I ragazzi sono ___ (stanco). => stanchi
+3. Le case sono ___ (grande). => grandi
+4. Gli studenti sono ___ (simpatico). => simpatici
+5. Le ragazze sono ___ (simpatico). => simpatiche
+6. Ho due borse ___ (rosso). => rosse
+7. Mi piacciono le scarpe ___ (blu). => blu
+8. Marco e Anna sono ___ (contento). => contenti
+9. Le strade sono ___ (lungo). => lunghe
+10. Questa camera è ___ (pulito). => pulita
+
+@@ ex Bello, buono, quello | Write the correct form before the noun.
+1. un ___ amico (buono) => buon
+2. una ___ idea (buono) => buon'
+3. un ___ ragazzo (bello) => bel
+4. dei ___ occhi (bello) => begli
+5. ___ ristorante (quello) => quel
+6. ___ albergo (quello) => quell'
+7. ___ scarpe (quello) => quelle
+8. dei ___ ragazzi (bello) => bei
+
+@@ ex C'è or ci sono? | Fill in. Watch out for *la gente*.
+1. ___ un bancomat qui vicino? => C'è
+2. Non ___ treni dopo mezzanotte. => ci sono
+3. ___ molta gente oggi. => C'è
+4. In centro ___ tanti negozi. => ci sono
+5. Scusi, ___ Marco? => c'è
+6. Non ___ niente in frigo. => c'è
+7. Quante persone ___? => ci sono
+8. ___ un problema con la carta. => C'è
+
+@@ ex Numbers | Write the number in words, then 🔊 check the pronunciation.
+1. 21 => ventuno
+2. 28 => ventotto
+3. 33 => trentatré
+4. 45 => quarantacinque
+5. 67 => sessantasette
+6. 78 => settantotto
+7. 91 => novantuno
+8. 14 => quattordici
+9. 17 => diciassette
+10. 100 => cento
+
+@@ ex Translate | Write in Italian. Then say it out loud.
+1. The room is small but very nice. => La camera è piccola ma molto carina.
+2. Is there a pharmacy near here? => C'è una farmacia qui vicino?
+3. There are a lot of tourists today. => Ci sono molti (tanti) turisti oggi.
+4. The shoes are blue. => Le scarpe sono blu.
+5. My brother is tall and thin. => Mio fratello è alto e magro.
+6. This coffee is too hot. => Questo caffè è troppo caldo.
+7. That restaurant is expensive. => Quel ristorante è caro.
+8. It's a beautiful day! => È una bella giornata!
+9. There's no problem. => Non c'è problema.
+10. I'm 34 years old. => Ho trentaquattro anni.
+11. The girls are very friendly. => Le ragazze sono molto simpatiche.
+12. Here's the bus! => Ecco l'autobus!
+13. There isn't much time. => Non c'è molto tempo.
+14. Those boys are Italian. => Quei ragazzi sono italiani.
+15. How beautiful! => Che bello!
+
+@@ mission
+- Ask a stranger: [[Scusi, c'è un bancomat qui vicino?]] Understand at least one word of the answer (*a destra, a sinistra, dritto*).
+- At a bakery or bar, point and order with *quello/quella*: [[Quello lì, per favore.]] / [[Quella piccola, per favore.]]
+- Walk through a supermarket and read 15 prices out loud (just the euros for now).
+- Describe your room or apartment out loud in 5 sentences: size, colour, clean/dirty, what there is (*c'è / ci sono*).
+- React to 3 things today with *Che + adjective* (*Che bello! Che caldo! Che buono!*).
+
+@@ vocab
+adj A1 | grande | big, great | before noun = great
+adj A1 | piccolo | small |
+adj A1 | alto | tall, high |
+adj A1 | basso | short (height), low |
+adj A1 | lungo | long | pl. lunghi, lunghe
+adj A1 | corto | short (length) |
+adj A1 | bello | beautiful, nice | bel, bell', bei, begli…
+adj A1 | brutto | ugly, bad |
+adj A1 | buono | good, tasty | buon before noun
+adj A1 | cattivo | bad, nasty | food: bad-tasting
+adj A1 | nuovo | new |
+adj A1 | vecchio | old | people & things
+adj A1 | giovane | young |
+adj A1 | caro | expensive; dear |
+adj A1 | economico | cheap |
+adj A1 | caldo | hot, warm |
+adj A1 | freddo | cold |
+adj A1 | facile | easy |
+adj A1 | difficile | difficult |
+adj A1 | simpatico | nice, friendly | pl. simpatici, simpatiche
+adj A1 | gentile | kind, polite |
+adj A1 | carino | cute, pretty, nice |
+adj A1 | stanco | tired | pl. stanchi
+adj A1 | contento | happy, pleased |
+adj A1 | aperto | open |
+adj A1 | chiuso | closed |
+adj A1 | pulito | clean |
+adj A1 | sporco | dirty | pl. sporchi
+adj A1 | vicino | near, close |
+adj A1 | lontano | far |
+adj A1 | libero | free, available | seat/time; not "no cost"
+adj A1 | occupato | busy, taken |
+adj A1 | rosso | red |
+adj A1 | giallo | yellow |
+adj A1 | verde | green |
+adj A1 | blu | (dark) blue | never changes
+adj A1 | azzurro | light blue, sky blue |
+adj A1 | nero | black |
+adj A1 | bianco | white | pl. bianchi
+adj A1 | grigio | grey |
+adj A1 | rosa | pink | never changes
+adj A1 | marrone | brown |
+adj A2 | magro | thin, slim |
+adj A2 | antipatico | unpleasant (person) |
+adj A2 | pieno | full |
+adj A2 | vuoto | empty |
+adj A2 | stretto | narrow, tight |
+adj A2 | largo | wide, loose | false friend: not "large"
+adj A2 | antico | ancient, old | pl. antichi
+adj A2 | gratis | free (no cost) | never changes
+n A1 | la giornata | the day (its duration) | bella giornata
+n A1 | la gente | people | singular!
+n A1 | la persona | person |
+n A1 | il ragazzo / la ragazza | boy / girl; boyfriend / girlfriend |
+n A1 | la camera | room, bedroom | camera singola/doppia
+n A1 | il negozio | shop |
+n A1 | la farmacia | pharmacy |
+n A1 | il bancomat | ATM; debit card | invariable
+n A1 | la strada | road, street |
+n A1 | la piazza | square |
+n A1 | il problema | problem | masculine! pl. i problemi
+n A1 | l'anno (m) | year |
+n A1 | l'occhio (m) | eye | pl. gli occhi
+n A2 | i capelli | hair (on head) | always plural
+n A2 | la spiaggia | beach |
+adv A1 | molto | very; a lot |
+adv A1 | troppo | too; too much |
+adv A1 | poco | not very; little |
+adv A1 | abbastanza | quite; enough |
+adv A1 | qui / qua | here |
+adv A1 | lì / là | there |
+fn A1 | questo | this |
+fn A1 | quello | that | quel, quello, quell'…
+fn A1 | c'è / ci sono | there is / there are |
+fn A1 | ecco | here is / there is (pointing) | eccomi = here I am
+fn A1 | tanto | a lot of, so much | agrees before nouns
+num A1 | undici · dodici · tredici | 11 · 12 · 13 |
+num A1 | quattordici · quindici · sedici | 14 · 15 · 16 |
+num A1 | diciassette · diciotto · diciannove | 17 · 18 · 19 |
+num A1 | venti · trenta · quaranta | 20 · 30 · 40 |
+num A1 | cinquanta · sessanta · settanta | 50 · 60 · 70 |
+num A1 | ottanta · novanta · cento | 80 · 90 · 100 |
+ph A1 | Che bello! | How nice! |
+ph A1 | Che schifo! | Gross! |
+ph A1 | Non c'è problema. | No problem. |
+ph A1 | Quanti anni hai? | How old are you? | form. Quanti anni ha?
+ph A1 | Figurati! / Si figuri! | Don't mention it! No worries! | inf. / form.
+ph A2 | un attimino | just a second |

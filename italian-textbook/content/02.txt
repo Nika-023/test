@@ -1,0 +1,215 @@
+TITLE: Saying No
+LEVEL: A1
+GOAL: Negate anything · never, nothing, nobody, not anymore, not yet · short answers like "me neither"
+
+## *Non* goes before the verb
+
+Put **non** directly in front of the verb. That's it.
+
+[[Non parlo tedesco.]] · [[Non sono italiano.]] · [[Non ho tempo.]]
+
+If there's a small pronoun (*lo, mi, ci, ne…*) in front of the verb, **non goes before the pronoun**:
+
+[[Non lo so.]] · [[Non mi piace.]] · [[Non ci vado.]] · [[Non ne ho.]]
+
+- **no** = the answer "no" (stands alone) · **non** = "not" (always with a verb). [[No, non ho fame.]]
+
+## Double negatives are required
+
+English says "I don't see *anything*". Italian says "I don't see *nothing*". The double negative is **correct and obligatory**.
+
+| Structure | Meaning | Example |
+|---|---|---|
+| non … **niente** / **nulla** | nothing, not anything | [[Non vedo niente.]] |
+| non … **nessuno** | nobody, not anybody | [[Non c'è nessuno.]] |
+| non … **mai** | never | [[Non bevo mai caffè la sera.]] |
+| non … **più** | not anymore, no more | [[Non fumo più.]] |
+| non … **ancora** | not yet | [[Il negozio non è ancora aperto.]] |
+| non … **neanche** / **nemmeno** | not even; neither | [[Non lo so neanche io.]] |
+| non … **né** … **né** | neither … nor | [[Non bevo né vino né birra.]] |
+| non … **affatto** / **per niente** | not at all | [[Non è affatto vero.]] |
+| non … **nessun/nessuna** + noun | no (noun), not any | [[Non ho nessuna idea.]] |
+
+**When the negative word comes first, drop *non*:**
+[[Nessuno lo sa.]] (Nobody knows) · [[Niente è gratis.]] · [[Mai!]] (Never!) · [[Neanche lui.]] (Not him either)
+
+## *Nessuno* + noun
+
+Before a noun, *nessuno* behaves like *un/uno/una* and is **always singular**:
+[[nessun problema]] · [[nessuno studente]] · [[nessuna idea]] · [[nessun'altra persona]]
+
+## Short answers
+
+| You hear… | Agree | Disagree |
+|---|---|---|
+| *Sono stanco.* (positive) | [[Anch'io.]] Me too. | [[Io no.]] Not me. |
+| *Non ho fame.* (negative) | [[Neanch'io.]] Me neither. | [[Io sì.]] I am / I do. |
+
+Other everyday answers: [[Credo di sì.]] / [[Credo di no.]] (I think so / not) · [[Spero di sì.]] / [[Spero di no.]] · [[Certo!]] · [[Per niente.]] (not at all) · [[Assolutamente no.]] · [[Forse.]] (maybe)
+
+## *Avere* expressions (where English uses "to be")
+
+These come up constantly, especially in the negative:
+
+| Italian | English |
+|---|---|
+| avere **fame** / **sete** | to be hungry / thirsty |
+| avere **sonno** | to be sleepy |
+| avere **caldo** / **freddo** | to be (feel) hot / cold |
+| avere **fretta** | to be in a hurry |
+| avere **paura** (di) | to be afraid (of) |
+| avere **ragione** / **torto** | to be right / wrong |
+| avere **bisogno di** | to need |
+| avere **voglia di** | to feel like (doing) |
+
+[[Non ho fame, ma ho sete.]] · [[Hai ragione.]] · [[Non ho voglia di uscire.]] · [[Ho bisogno di un bagno.]]
+
+@@ examples
+Non lo so. | I don't know.
+Non capisco. Può ripetere? | I don't understand. Can you repeat?
+Non c'è nessuno in ufficio. | There's nobody in the office.
+Non mangio mai carne. | I never eat meat.
+Non abito più a Milano. | I don't live in Milan anymore.
+Non è ancora pronto. | It's not ready yet.
+Nessuno parla inglese qui. | Nobody speaks English here.
+Non voglio niente, grazie. | I don't want anything, thanks.
+Non ho né tempo né soldi. | I have neither time nor money.
+– Non ho fame. – Neanch'io. | "I'm not hungry." "Me neither."
+– Sono stanchissimo. – Io no! | "I'm exhausted." "Not me!"
+Non ho voglia di cucinare stasera. | I don't feel like cooking tonight.
+Non è affatto caro. | It's not expensive at all.
+Hai ragione, non è facile. | You're right, it's not easy.
+
+@@ native
+- [[Boh.]] = "Dunno." (with a shrug). Probably the most-used word in Italy after *ciao*.
+- **mica** strengthens a negative: [[Non è mica facile!]] (It's not exactly easy!). Alone: [[Mica male!]] = Not bad at all!
+- **manco** = informal *neanche*: [[Manco per sogno!]] = Not in your dreams! / No way!
+- [[Macché!]] = "No way! / Not at all!" (contradicting someone). [[Ma no!]] = "Really? / Come on!" (surprise).
+- [[Non fa niente.]] = It doesn't matter. · [[Di niente.]] / [[Prego.]] = You're welcome.
+- [[Non vedo l'ora!]] = I can't wait! (lit. "I don't see the hour") · [[Non ne posso più!]] = I can't take it anymore!
+- [[No, grazie, sono a posto.]] = No thanks, I'm fine/all set. Use it when offered more food or help.
+- Italians often say *no* at the end to check: [[È buono, no?]] = It's good, isn't it?
+
+@@ ex Make it negative | Rewrite each sentence in the negative. Use *non + niente / nessuno / mai / più* where needed.
+1. Parlo tedesco. => Non parlo tedesco.
+2. Ho fame. => Non ho fame.
+3. Lo so. => Non lo so.
+4. C'è qualcuno. => Non c'è nessuno.
+5. Vedo qualcosa. => Non vedo niente.
+6. Bevo sempre caffè la sera. => Non bevo mai caffè la sera.
+7. Fumo ancora. => Non fumo più.
+8. Mi piace il pesce. => Non mi piace il pesce.
+
+@@ ex Choose the word | Fill in with *niente, nessuno, nessuna, mai, più, ancora, neanche*.
+1. Non c'è ___ in casa: sono tutti fuori. => nessuno
+2. Grazie, non voglio ___, sono a posto. => niente
+3. Non mangio ___ carne: sono vegetariano. => mai
+4. Non lavoro ___ lì: adesso lavoro a Roma. => più
+5. Il negozio non è ___ aperto: apre alle dieci. => ancora
+6. Io non lo so, e ___ lui. => neanche
+7. Non ho ___ idea. => nessuna
+8. ___ parla inglese qui. => Nessuno
+
+@@ ex Short answers | Answer as told in brackets.
+1. Sono stanco. (you are too) => Anch'io.
+2. Non ho fame. (you aren't either) => Neanch'io.
+3. Parlo inglese. (you don't) => Io no.
+4. Non sono di qui. (you are) => Io sì.
+5. Piove domani? (you think not) => Credo di no.
+6. Hai capito? (you hope so) => Spero di sì.
+
+@@ ex Translate | Write in Italian. Then say it out loud.
+1. I don't speak German. => Non parlo tedesco.
+2. There's nobody here. => Non c'è nessuno qui.
+3. I never drink coffee in the evening. => Non bevo mai caffè la sera.
+4. I don't know. => Non lo so.
+5. I don't want anything, thanks. => Non voglio niente, grazie.
+6. I don't smoke anymore. => Non fumo più.
+7. Me neither. => Neanch'io.
+8. It's not exactly easy! => Non è mica facile!
+9. Nobody knows. => Nessuno lo sa.
+10. I'm not hungry but I'm thirsty. => Non ho fame, ma ho sete.
+11. There's no problem. => Non c'è nessun problema.
+12. I'm not Italian, but I live here. => Non sono italiano/italiana, ma abito qui.
+13. The shop isn't open yet. => Il negozio non è ancora aperto.
+14. I drink neither wine nor beer. => Non bevo né vino né birra.
+15. I can't wait! => Non vedo l'ora!
+16. You're right. => Hai ragione. (form. Ha ragione.)
+17. I don't feel like going out. => Non ho voglia di uscire.
+
+@@ mission
+- When offered something you don't want, say [[No, grazie, sono a posto.]]
+- Reply to someone with [[Anch'io]] or [[Neanch'io]] at least twice this week.
+- When you don't understand, don't switch to English: say [[Scusi, non capisco. Può ripetere più piano?]]
+- Listen for **boh** and **mica** on the street, TV or in a café. Write down one sentence you hear with *mica*.
+- Tell someone (or yourself in the mirror) 5 things you *never* do and 3 you *don't do anymore*.
+
+@@ vocab
+v A1 | parlare | to speak, to talk |
+v A1 | capire | to understand | capisco (-isc- verb)
+v A1 | sapere | to know (facts, how to) | irr.: so, sai, sa…
+v A1 | volere | to want | irr.: voglio, vuoi, vuole…
+v A1 | bere | to drink | irr.: bevo, bevi, beve…
+v A1 | mangiare | to eat |
+v A1 | abitare | to live (reside) |
+v A1 | lavorare | to work |
+v A1 | vedere | to see |
+v A2 | fumare | to smoke |
+v A2 | ripetere | to repeat |
+n A1 | la fame | hunger | avere fame
+n A1 | la sete | thirst | avere sete
+n A1 | il tempo | time; weather |
+n A1 | i soldi | money | always plural
+n A1 | l'idea (f) | idea |
+n A1 | il lavoro | work, job |
+n A1 | la carne | meat |
+n A1 | il pesce | fish |
+n A1 | il vino | wine |
+n A1 | la birra | beer |
+n A1 | la sera | evening |
+n A1 | la mattina | morning |
+n A2 | il sonno | sleepiness, sleep | avere sonno
+n A2 | la fretta | hurry | avere fretta
+n A2 | la paura | fear | avere paura di
+n A2 | la ragione | reason; being right | avere ragione
+n A2 | il torto | wrong | avere torto
+n A2 | il bisogno | need | avere bisogno di
+n A2 | la voglia | desire, urge | avere voglia di
+adj A1 | pronto | ready | on phone: Pronto? = Hello?
+adj A2 | vero | true |
+adj A2 | vegetariano | vegetarian |
+adv A1 | sempre | always |
+adv A1 | mai | never; ever (in questions) |
+adv A1 | più | more; (non…più) anymore |
+adv A1 | ancora | still; again; (non…ancora) yet |
+adv A1 | anche | also, too |
+adv A1 | forse | maybe |
+adv A1 | adesso / ora | now |
+adv A2 | spesso | often |
+adv A2 | piano | slowly; quietly | più piano = slower
+adv B1 | affatto | (non…affatto) not at all |
+fn A1 | non | not |
+fn A1 | niente / nulla | nothing, anything |
+fn A1 | nessuno | nobody; no (+ noun) | nessun, nessuna
+fn A1 | qualcosa | something |
+fn A1 | qualcuno | someone |
+fn A1 | ma | but |
+fn A2 | neanche / nemmeno | not even; neither |
+fn A2 | né … né | neither … nor |
+fn B1 | anzi | on the contrary; actually |
+ph A1 | Non lo so. | I don't know. |
+ph A1 | Anch'io. / Neanch'io. | Me too. / Me neither. |
+ph A1 | Io sì. / Io no. | I do. / I don't. |
+ph A1 | Non capisco. | I don't understand. |
+ph A1 | Può ripetere? | Can you repeat? (form.) | inf. Puoi ripetere?
+ph A1 | Di niente. / Prego. | You're welcome. |
+ph A1 | Credo di sì / di no. | I think so / not. |
+ph A1 | Boh. | Dunno. |
+ph A2 | Non fa niente. | It doesn't matter. |
+ph A2 | Sono a posto. | I'm fine / all set. |
+ph A2 | Non vedo l'ora! | I can't wait! |
+ph A2 | Mica male! | Not bad at all! |
+ph A2 | Macché! | No way! Not at all! |
+ph A2 | Per niente. | Not at all. |
+ph B1 | Non ne posso più! | I can't take it anymore! |
+ph B1 | Manco per sogno! | No way! Not in your dreams! | informal

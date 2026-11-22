@@ -1,0 +1,216 @@
+TITLE: The Present Tense
+LEVEL: A1
+GOAL: Conjugate any regular verb · the 12 irregular verbs you'll use every hour · present for the near future
+
+## Three verb families
+
+Every infinitive ends in **-are**, **-ere** or **-ire**. Remove the ending, add the present-tense endings:
+
+| | parl**are** (speak) | prend**ere** (take) | dorm**ire** (sleep) | fin**ire** (finish) |
+|---|---|---|---|---|
+| io | parl**o** | prend**o** | dorm**o** | fin**isco** |
+| tu | parl**i** | prend**i** | dorm**i** | fin**isci** |
+| lui / lei / Lei | parl**a** | prend**e** | dorm**e** | fin**isce** |
+| noi | parl**iamo** | prend**iamo** | dorm**iamo** | fin**iamo** |
+| voi | parl**ate** | prend**ete** | dorm**ite** | fin**ite** |
+| loro | parl**ano** | prend**ono** | dorm**ono** | fin**iscono** |
+
+- **io, noi** are the same in all families: **-o**, **-iamo**.
+- Many **-ire** verbs add **-isc-** (except in *noi* and *voi*): *capire → capisco, finire → finisco, preferire → preferisco, pulire → pulisco, spedire → spedisco*. Common verbs **without -isc-**: *dormire, partire, aprire, sentire, offrire, seguire*.
+- **Stress:** *loro* forms are stressed on the third-to-last syllable: [[PARlano]], [[PRENdono]], [[DORmono]]. Not *parLAno*.
+- **Spelling:** verbs in **-care/-gare** add **h** before *i*: *cercare → cerchi, cerchiamo*; *pagare → paghi, paghiamo*. Verbs in **-iare** don't double the *i*: *mangiare → mangi, mangiamo*.
+
+## The irregular verbs you need now
+
+| | essere | avere | fare | andare | venire | stare |
+|---|---|---|---|---|---|---|
+| io | sono | ho | faccio | vado | vengo | sto |
+| tu | sei | hai | fai | vai | vieni | stai |
+| lui/lei | è | ha | fa | va | viene | sta |
+| noi | siamo | abbiamo | facciamo | andiamo | veniamo | stiamo |
+| voi | siete | avete | fate | andate | venite | state |
+| loro | sono | hanno | fanno | vanno | vengono | stanno |
+
+| | dire | dare | uscire | bere | sapere | rimanere |
+|---|---|---|---|---|---|---|
+| io | dico | do | esco | bevo | so | rimango |
+| tu | dici | dai | esci | bevi | sai | rimani |
+| lui/lei | dice | dà | esce | beve | sa | rimane |
+| noi | diciamo | diamo | usciamo | beviamo | sappiamo | rimaniamo |
+| voi | dite | date | uscite | bevete | sapete | rimanete |
+| loro | dicono | danno | escono | bevono | sanno | rimangono |
+
+*Potere, volere, dovere* come in Chapter 5. Same pattern as *venire / rimanere*: **tenere** (tengo, tieni…), **scegliere** (scelgo, scegli…), **salire** (salgo, sali…).
+
+## What the present tense covers
+
+| Use | Example |
+|---|---|
+| now | [[Che fai?]] (What are you doing?) |
+| habits | [[La mattina bevo un cappuccino.]] |
+| **near future**: very common | [[Domani vado a Firenze.]] (I'm going to Florence tomorrow) |
+| since / for (still true) | [[Abito qui da due mesi.]] (I've been living here for 2 months) |
+
+> **da + time + present** = "have been doing for". English uses a perfect tense, Italian uses the present: [[Studio italiano da tre settimane.]]
+
+## *Fare*: the verb that does everything
+
+| | | | |
+|---|---|---|---|
+| fare colazione | have breakfast | fare la spesa | do the grocery shopping |
+| fare una doccia | take a shower | fare due passi | go for a short walk |
+| fare una foto | take a photo | fare la fila / la coda | queue |
+| fare benzina | get petrol | fare caldo / freddo | be hot / cold (weather) |
+| fare attenzione | pay attention | fare un giro | go for a ride / wander |
+
+[[Fa caldo oggi!]] · [[Facciamo un giro in centro?]]
+
+@@ examples
+Che lavoro fai? | What do you do (for work)?
+Lavoro in un ufficio, ma oggi lavoro da casa. | I work in an office, but today I'm working from home.
+Domani parto per Napoli. | I'm leaving for Naples tomorrow.
+Abito qui da un mese. | I've been living here for a month.
+La sera usciamo con gli amici. | In the evening we go out with friends.
+I negozi aprono alle nove e chiudono alle sette. | Shops open at nine and close at seven.
+Non capisco quando parlano veloce. | I don't understand when they speak fast.
+Preferisco il tè al caffè. | I prefer tea to coffee.
+Che fai stasera? – Rimango a casa. | What are you doing tonight? – I'm staying home.
+Vengo anch'io! | I'm coming too!
+Il sabato facciamo la spesa al mercato. | On Saturdays we do the shopping at the market.
+Dove vai? – Vado in centro. | Where are you going? – I'm going downtown.
+Come stai? – Sto bene, grazie. | How are you? – I'm fine, thanks.
+Ti do il mio numero. | I'll give you my number.
+
+@@ native
+- **Subject pronouns are dropped**: the ending already says who. [[Parlo italiano]], not *Io parlo italiano*. Add *io/tu* only for contrast: [[Io pago, tu ordini.]]
+- [[Che fai?]] / [[Che fate?]]: everyday "What are you up to?" Answer: [[Niente di speciale.]]
+- [[Come va?]] is even more common than *Come stai?* Answers: [[Bene!]], [[Tutto bene.]], [[Non c'è male.]], [[Così così.]], [[Insomma…]] (meh, not great).
+- Present for future is **normal**, not lazy: [[Ci vediamo domani.]] = See you tomorrow.
+- [[Dai!]] (from *dare*) = "Come on!" Used for encouraging, persuading, disbelief. You'll hear it 50 times a day.
+- [[Faccio io!]] = "I'll do it / I've got it (the bill)". [[Fai pure.]] = Go ahead.
+- [[Ci sto!]] = "I'm in!" (accepting a plan).
+
+@@ ex Regular verbs | Write the present tense.
+1. io ___ (parlare) => parlo
+2. noi ___ (prendere) => prendiamo
+3. loro ___ (dormire) => dormono
+4. tu ___ (capire) => capisci
+5. lei ___ (finire) => finisce
+6. voi ___ (aprire) => aprite
+7. loro ___ (preferire) => preferiscono
+8. tu ___ (cercare) => cerchi
+9. noi ___ (pagare) => paghiamo
+10. tu ___ (mangiare) => mangi
+
+@@ ex Irregular verbs | Write the present tense.
+1. io ___ (fare) => faccio
+2. loro ___ (andare) => vanno
+3. tu ___ (venire) => vieni
+4. noi ___ (uscire) => usciamo
+5. lui ___ (dire) => dice
+6. loro ___ (dare) => danno
+7. io ___ (bere) => bevo
+8. voi ___ (sapere) => sapete
+9. io ___ (rimanere) => rimango
+10. loro ___ (stare) => stanno
+11. tu ___ (uscire) => esci
+12. noi ___ (fare) => facciamo
+
+@@ ex Translate | Write in Italian. Drop the subject pronoun unless it's needed for contrast.
+1. What do you do for work? => Che lavoro fai?
+2. I'm going to Rome tomorrow. => Domani vado a Roma.
+3. I've been living here for two weeks. => Abito qui da due settimane.
+4. We're staying at home tonight. => Stasera rimaniamo a casa.
+5. They don't understand English. => Non capiscono l'inglese.
+6. Shops close at eight. => I negozi chiudono alle otto.
+7. I prefer wine to beer. => Preferisco il vino alla birra.
+8. Are you coming too? => Vieni anche tu?
+9. It's cold today. => Oggi fa freddo.
+10. I always have breakfast at the bar. => Faccio sempre colazione al bar.
+11. What are you doing? – Nothing special. => Che fai? – Niente di speciale.
+12. I'll pay, you order. => Io pago, tu ordini.
+13. How's it going? – All good. => Come va? – Tutto bene.
+14. They go out every evening. => Escono ogni sera. / Escono tutte le sere.
+15. I've been studying Italian for a month. => Studio italiano da un mese.
+
+@@ mission
+- Order breakfast the Italian way: [[Un cappuccino e un cornetto, per favore.]] Then say [[Faccio colazione qui]] to yourself and notice that you just used *fare*.
+- Answer *Come va?* with something other than *bene*: try [[Non c'è male]] or [[Insomma…]].
+- Ask a local [[Da quanto tempo abiti qui?]] and answer the same question yourself (*Abito qui da…*).
+- Narrate your morning out loud in the present: *Mi sveglio… faccio la doccia… prendo il caffè… esco…*
+- Read the opening hours on 3 shop doors and say them aloud: *Apre alle…, chiude alle…*
+
+@@ vocab
+v A1 | essere | to be | irr. (ess.)
+v A1 | avere | to have | irr.
+v A1 | fare | to do, to make | irr.: faccio, fai, fa…
+v A1 | andare | to go | irr. (ess.): vado, vai, va…
+v A1 | venire | to come | irr. (ess.): vengo, vieni…
+v A1 | stare | to stay; to be (health) | irr. (ess.): sto, stai…
+v A1 | dire | to say, to tell | irr.: dico, dici…
+v A1 | dare | to give | irr.: do, dai, dà…
+v A1 | uscire | to go out | irr. (ess.): esco, esci…
+v A1 | prendere | to take; to have (food/drink) |
+v A1 | dormire | to sleep |
+v A1 | finire | to finish | finisco
+v A1 | aprire | to open |
+v A1 | chiudere | to close |
+v A1 | partire | to leave, to depart | (ess.)
+v A1 | arrivare | to arrive | (ess.)
+v A1 | pagare | to pay | paghi, paghiamo
+v A1 | cercare | to look for | cerchi, cerchiamo
+v A1 | comprare | to buy |
+v A1 | studiare | to study |
+v A1 | scrivere | to write |
+v A1 | leggere | to read |
+v A1 | ordinare | to order |
+v A1 | aspettare | to wait (for) | no "for": aspetto il bus
+v A1 | prenotare | to book, to reserve |
+v A2 | preferire | to prefer | preferisco
+v A2 | rimanere | to stay, to remain | irr. (ess.): rimango
+v A2 | sentire | to hear; to feel |
+v A2 | pulire | to clean | pulisco
+v A2 | spedire | to send (post) | spedisco
+v A2 | tenere | to keep, to hold | irr.: tengo, tieni
+v A2 | scegliere | to choose | irr.: scelgo, scegli
+v A2 | salire | to go up, to get on | irr. (ess.): salgo
+v A2 | scendere | to go down, to get off | (ess.)
+v A2 | offrire | to offer; to treat (pay for) |
+v A2 | seguire | to follow |
+v A2 | mettere | to put |
+v A2 | tornare | to return, to come back | (ess.)
+n A1 | la colazione | breakfast |
+n A1 | il pranzo | lunch |
+n A1 | la cena | dinner |
+n A1 | il cornetto | croissant | north: la brioche
+n A1 | l'ufficio (m) | office |
+n A1 | la spesa | grocery shopping | fare la spesa
+n A1 | il mercato | market |
+n A1 | la doccia | shower |
+n A1 | la settimana | week |
+n A1 | il mese | month |
+n A1 | il giorno | day |
+n A2 | la fila / la coda | queue, line | fare la fila
+n A2 | il giro | tour, ride, wander | fare un giro
+n A2 | la benzina | petrol, gas |
+adv A1 | bene | well |
+adv A1 | male | badly |
+adv A1 | domani | tomorrow |
+adv A1 | oggi | today |
+adv A1 | stasera | tonight, this evening |
+adv A1 | veloce | fast |
+adv A1 | insieme | together |
+fn A1 | da (+ time) | for / since | abito qui da un mese
+fn A1 | ogni | every | never changes: ogni giorno
+ph A1 | Che fai? | What are you doing? / What's up? |
+ph A1 | Come va? | How's it going? |
+ph A1 | Tutto bene. | All good. |
+ph A1 | Così così. | So-so. |
+ph A1 | Ci vediamo! | See you! |
+ph A1 | Dai! | Come on! |
+ph A1 | Fa caldo / freddo. | It's hot / cold (weather). |
+ph A2 | Non c'è male. | Not bad. |
+ph A2 | Niente di speciale. | Nothing special. |
+ph A2 | Faccio io! | I'll do it / I'll get it (bill). |
+ph A2 | Ci sto! | I'm in! |
+ph A2 | Insomma… | Meh, so-so; in short |

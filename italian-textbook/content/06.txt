@@ -1,0 +1,238 @@
+TITLE: Where and When
+LEVEL: A1
+GOAL: Prepositions of place (a, in, da, di…) · articles merged with prepositions · time, days, months, dates
+
+## Prepositions + article = one word
+
+When *di, a, da, in, su* are followed by *il, la, lo…*, they merge:
+
+| | il | lo | l' | la | i | gli | le |
+|---|---|---|---|---|---|---|---|
+| **di** (of) | del | dello | dell' | della | dei | degli | delle |
+| **a** (to, at) | al | allo | all' | alla | ai | agli | alle |
+| **da** (from, at) | dal | dallo | dall' | dalla | dai | dagli | dalle |
+| **in** (in) | nel | nello | nell' | nella | nei | negli | nelle |
+| **su** (on) | sul | sullo | sull' | sulla | sui | sugli | sulle |
+
+*con, per, tra/fra* don't merge: [[con il]] / [[per la]].
+
+[[il biglietto del treno]] · [[Vado al bar.]] · [[Le chiavi sono nella borsa.]] · [[Il libro è sul tavolo.]]
+
+## Going & being somewhere: which preposition?
+
+These are **fixed habits**, learn them as chunks:
+
+| Use | Rule | Examples |
+|---|---|---|
+| **a** | cities, towns | [[a Roma]] · [[a Napoli]] · [[Abito a Bologna.]] |
+| **a** (no article) | a few fixed places | [[a casa]] · [[a scuola]] · [[a letto]] · [[a teatro]] · [[a piedi]] (on foot) |
+| **al / alla…** (a + article) | most "places you go to" | [[al bar]] · [[al mare]] · [[al cinema]] · [[al ristorante]] · [[alla stazione]] · [[all'aeroporto]] · [[al supermercato]] |
+| **in** | countries, regions | [[in Italia]] · [[in Toscana]] · [[in Inghilterra]] |
+| **in** (no article) | shops/places ending in *-ia/-eria*, rooms, transport, a few others | [[in farmacia]] · [[in pizzeria]] · [[in banca]] · [[in centro]] · [[in ufficio]] · [[in cucina]] · [[in montagna]] · [[in vacanza]] · [[in treno]] · [[in macchina]] · [[in bici]] |
+| **in** + street | addresses | [[in via Roma]] · [[in piazza Navona]] |
+| **da** + person | at / to someone's place or business | [[da Marco]] · [[da me]] · [[dal medico]] · [[dal parrucchiere]] |
+| **da** | from (movement) | [[Il treno arriva da Milano.]] |
+| **di** + city | origin with *essere* | [[Sono di Milano.]] (but *vengo da Milano*) |
+
+## Position words
+
+| | | | |
+|---|---|---|---|
+| [[sopra]] | on top, above | [[sotto]] | under |
+| [[davanti a]] | in front of | [[dietro]] | behind |
+| [[accanto a]] | next to | [[di fronte a]] | opposite |
+| [[vicino a]] | near | [[lontano da]] | far from |
+| [[dentro]] | inside | [[fuori]] | outside |
+| [[a destra]] | on the right | [[a sinistra]] | on the left |
+| [[dritto]] | straight on | [[in fondo]] | at the end / bottom |
+
+[[La farmacia è accanto alla banca.]] · [[Il bagno è in fondo a destra.]]
+
+## Telling the time
+
+| | |
+|---|---|
+| [[Che ore sono?]] / [[Che ora è?]] | What time is it? |
+| [[Sono le tre.]] | It's 3:00 (*sono le* + plural number) |
+| [[È l'una.]] · [[È mezzogiorno.]] · [[È mezzanotte.]] | It's 1:00 · noon · midnight (singular!) |
+| [[Sono le tre e un quarto.]] | 3:15 |
+| [[Sono le tre e mezza.]] | 3:30 |
+| [[Sono le quattro meno un quarto.]] | 3:45 (four minus a quarter) |
+| [[Sono le quattro meno dieci.]] | 3:50 |
+| [[A che ora…?]] → [[alle otto]] · [[all'una]] · [[a mezzogiorno]] | At what time? → at 8 · at 1 · at noon |
+| [[dalle nove alle tredici]] | from 9 to 1 pm (opening hours) |
+
+Timetables and official times use the 24-hour clock: [[alle diciotto e trenta]] (18:30).
+
+## Days, months, dates
+
+- **Days** (no capital letters): [[lunedì]], [[martedì]], [[mercoledì]], [[giovedì]], [[venerdì]], [[sabato]], [[domenica]].
+- **lunedì** = this (coming) Monday · **il lunedì** = every Monday: [[Il lunedì il museo è chiuso.]]
+- **Months** (no capitals): [[gennaio]], [[febbraio]], [[marzo]], [[aprile]], [[maggio]], [[giugno]], [[luglio]], [[agosto]], [[settembre]], [[ottobre]], [[novembre]], [[dicembre]]. *in* or *a* + month: [[in agosto]] / [[ad agosto]].
+- **Dates**: *il* + number + month: [[il tre maggio]] · [[il ventuno giugno]]. The 1st = [[il primo]]: [[il primo gennaio]].
+- **Parts of the day**: [[di mattina]], [[di pomeriggio]], [[di sera]], [[di notte]].
+- **tra / fra** + time = in (future): [[tra dieci minuti]] · **fa** = ago: [[due giorni fa]].
+
+@@ examples
+Il bagno è in fondo a destra. | The toilet is at the end on the right.
+Stasera ceniamo da Marco. | Tonight we're having dinner at Marco's.
+Domani vado dal medico alle nove. | Tomorrow I'm going to the doctor at nine.
+Le chiavi sono sul tavolo della cucina. | The keys are on the kitchen table.
+Andiamo al mare in macchina o in treno? | Shall we go to the beach by car or by train?
+Abito in via Dante, vicino alla stazione. | I live on Via Dante, near the station.
+Il museo è aperto dalle nove alle sette. | The museum is open from nine to seven.
+Il treno parte alle diciotto e quindici. | The train leaves at 18:15.
+Il sabato vado al mercato. | On Saturdays I go to the market.
+Parto il dodici agosto. | I'm leaving on the 12th of August.
+Arrivo tra cinque minuti. | I'll be there in five minutes.
+Sono di Londra, ma abito a Roma da un mese. | I'm from London, but I've lived in Rome for a month.
+La fermata è di fronte alla farmacia. | The stop is opposite the pharmacy.
+Vado a casa a piedi. | I'm walking home.
+
+@@ native
+- [[Arrivo!]] / [[Sto arrivando!]] = "Coming! / On my way!" (Often said by someone who hasn't left yet.)
+- [[Fra poco]] / [[tra un attimo]] = soon, in a moment. [[Subito!]] = right away (a waiter saying *subito* might mean 10 minutes).
+- **verso** = around (time): [[verso le otto]]. [[alle otto in punto]] = at 8 sharp.
+- Goodbyes with *a*: [[A domani!]] · [[A dopo!]] (see you later) · [[A presto!]] (see you soon) · [[A lunedì!]]
+- [[da me]] / [[da te]] / [[da noi]] = at my/your/our place. *Da noi* can also mean "in our country / where we're from".
+- Shops often close midday: [[chiuso per pausa pranzo]]. [[orario continuato]] = open all day, no lunch break.
+- [[il fine settimana]] / [[il weekend]]: both are used.
+- [[Ci vediamo in piazza]]: the piazza is the default meeting point everywhere.
+
+@@ ex Merge it | Write the preposition + article as one word.
+1. Vado ___ bar. (a + il) => al
+2. Il biglietto ___ treno. (di + il) => del
+3. Le chiavi sono ___ borsa. (in + la) => nella
+4. Il libro è ___ tavolo. (su + il) => sul
+5. Torno ___ ufficio alle sei. (da + l') => dall'
+6. Telefono ___ amici. (a + gli) => agli
+7. Il treno parte ___ otto. (a + le) => alle
+8. Ci sono molti turisti ___ negozi. (in + i) => nei
+9. Il gatto è ___ sedia. (su + la) => sulla
+10. La porta ___ albergo è chiusa. (di + l') => dell'
+
+@@ ex Which preposition? | Fill in with *a, in, da, di* or a merged form.
+1. Vado ___ Roma domani. => a
+2. Abito ___ Italia da due mesi. => in
+3. Sono ___ Londra. => di
+4. Oggi vado ___ medico. => dal
+5. Devo andare ___ farmacia. => in
+6. Torno ___ casa a piedi. => a
+7. Stasera ceniamo ___ Marco. => da
+8. Domenica andiamo ___ mare. => al
+9. Vado a Firenze ___ treno. => in
+10. Ci vediamo ___ stazione. => alla
+
+@@ ex What time is it? | Write the time in words.
+1. 3:00 => Sono le tre.
+2. 1:00 => È l'una.
+3. 8:15 => Sono le otto e un quarto.
+4. 9:30 => Sono le nove e mezza.
+5. 6:45 => Sono le sette meno un quarto.
+6. 12:00 (noon) => È mezzogiorno.
+7. 10:50 => Sono le undici meno dieci.
+8. 18:20 (train timetable) => Sono le diciotto e venti.
+
+@@ ex Translate | Write in Italian.
+1. The toilet is at the end on the left. => Il bagno è in fondo a sinistra.
+2. I'm going to the pharmacy. => Vado in farmacia.
+3. We're having dinner at Giulia's tonight. => Stasera ceniamo da Giulia.
+4. I live in Italy, in Milan. => Abito in Italia, a Milano.
+5. The bank is next to the supermarket. => La banca è accanto al supermercato.
+6. The shop is closed on Mondays. => Il lunedì il negozio è chiuso.
+7. I'm leaving on the 1st of June. => Parto il primo giugno.
+8. What time does the train leave? – At 7:40. => A che ora parte il treno? – Alle sette e quaranta.
+9. I'll be there in ten minutes. => Arrivo tra dieci minuti.
+10. See you tomorrow! => A domani!
+11. The museum is open from 9 to 1. => Il museo è aperto dalle nove all'una.
+12. Let's meet in the square around eight. => Ci vediamo in piazza verso le otto.
+13. I'm going home on foot. => Vado a casa a piedi.
+14. The keys are under the bed. => Le chiavi sono sotto il letto.
+15. I'm from Manchester but I live in Bologna. => Sono di Manchester, ma abito a Bologna.
+
+@@ mission
+- Ask for and follow directions to somewhere using [[Scusi, dov'è…?]] Listen for *a destra, a sinistra, dritto, in fondo*.
+- Photograph 3 shop opening-hour signs. Read them aloud: *Aperto dalle… alle…*
+- Ask someone [[Scusi, che ore sono?]] and understand the answer.
+- Buy a train or bus ticket asking [[A che ora parte il prossimo treno per…?]]
+- Before sleeping, say out loud where you're going tomorrow and when: *Domani alle nove vado al…, poi in…, poi da…*
+
+@@ vocab
+v A1 | cenare | to have dinner |
+v A1 | pranzare | to have lunch |
+v A1 | telefonare (a) | to phone (someone) |
+v A2 | girare | to turn |
+v A2 | attraversare | to cross |
+n A1 | la casa | house, home |
+n A1 | la scuola | school |
+n A1 | il letto | bed |
+n A1 | la cucina | kitchen; cuisine |
+n A1 | il ristorante | restaurant |
+n A1 | il supermercato | supermarket |
+n A1 | l'aeroporto (m) | airport |
+n A1 | il centro | town centre | in centro
+n A1 | la via | street | in via…
+n A1 | la macchina | car |
+n A1 | la bici(cletta) | bike |
+n A1 | il medico / il dottore | doctor |
+n A1 | la sedia | chair |
+n A1 | il libro | book |
+n A1 | l'ora (f) | hour; time (clock) |
+n A1 | il minuto | minute |
+n A1 | il quarto | quarter |
+n A1 | mezzogiorno / mezzanotte | noon / midnight |
+n A1 | il pomeriggio | afternoon |
+n A1 | la notte | night |
+n A1 | il fine settimana | weekend |
+n A1 | la vacanza | holiday, vacation | in vacanza
+n A2 | la montagna | mountains | in montagna
+n A2 | il parrucchiere | hairdresser |
+n A2 | il teatro | theatre |
+n A2 | l'orario (m) | timetable; opening hours |
+n A2 | la pausa | break |
+num A1 | lunedì · martedì · mercoledì | Monday · Tuesday · Wednesday | il lunedì = every Monday
+num A1 | giovedì · venerdì | Thursday · Friday |
+num A1 | sabato · domenica | Saturday · Sunday | la domenica (f)
+num A1 | gennaio · febbraio · marzo | January · February · March |
+num A1 | aprile · maggio · giugno | April · May · June |
+num A1 | luglio · agosto · settembre | July · August · September |
+num A1 | ottobre · novembre · dicembre | October · November · December |
+num A1 | primo | first | il primo maggio
+num A2 | la primavera · l'estate (f) | spring · summer |
+num A2 | l'autunno (m) · l'inverno (m) | autumn · winter |
+adv A1 | ieri | yesterday |
+adv A1 | dopodomani | the day after tomorrow |
+adv A1 | presto | early; soon |
+adv A1 | tardi | late |
+adv A1 | subito | right away |
+adv A1 | dopo | after, later |
+adv A1 | prima | before, first |
+adv A1 | poi | then |
+adv A1 | dritto | straight on |
+adv A1 | dentro / fuori | inside / outside |
+fn A1 | a | to, at, in (cities) |
+fn A1 | in | in, to (countries, shops…) |
+fn A1 | da | from; at someone's place |
+fn A1 | di | of; from (origin) |
+fn A1 | su | on |
+fn A1 | tra / fra | between; in (+ time) |
+fn A1 | fa | ago | due giorni fa
+fn A1 | sopra / sotto | on top / under |
+fn A1 | davanti a / dietro | in front of / behind |
+fn A1 | accanto a / di fronte a | next to / opposite |
+fn A1 | vicino a / lontano da | near / far from |
+fn A1 | a destra / a sinistra | on the right / left |
+fn A2 | in fondo | at the end, at the bottom |
+fn A2 | verso | towards; around (time) |
+ph A1 | Che ore sono? | What time is it? |
+ph A1 | A che ora…? | At what time…? |
+ph A1 | e mezza / e un quarto | half past / quarter past |
+ph A1 | meno un quarto | quarter to |
+ph A1 | a piedi | on foot |
+ph A1 | A domani! / A presto! / A dopo! | See you tomorrow / soon / later! |
+ph A1 | Arrivo! | Coming! / I'll be right there! |
+ph A2 | in punto | sharp (time) |
+ph A2 | fra poco | soon, shortly |
+ph A2 | la settimana prossima | next week |
+ph A2 | il mese scorso | last month |
+ph A2 | orario continuato | open all day (no lunch break) |
