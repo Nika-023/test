@@ -1,0 +1,600 @@
+## Food & drink
+n A1 | l'acqua (f) | water |
+n A1 | il riso | rice |
+n A1 | la pizza | pizza |
+n A1 | l'insalata (f) | salad |
+n A1 | il pollo | chicken |
+n A1 | il manzo | beef |
+n A1 | il maiale | pork; pig |
+n A1 | le patate | potatoes | sing. la patata
+n A1 | la cipolla | onion |
+n A1 | l'aglio (m) | garlic |
+n A1 | l'olio (m) | oil |
+n A1 | il pepe | pepper (spice) |
+n A1 | il burro | butter |
+n A1 | la marmellata | jam |
+n A1 | il succo (di frutta) | (fruit) juice |
+n A1 | il tè | tea |
+n A1 | la banana | banana |
+n A1 | l'arancia (f) | orange |
+n A1 | il limone | lemon |
+n A1 | la fragola | strawberry |
+n A1 | l'uva (f) | grapes | singular in Italian
+n A1 | la pera | pear |
+n A1 | la pesca | peach |
+n A1 | il biscotto | biscuit, cookie |
+n A1 | il cioccolato | chocolate |
+n A1 | la bottiglia | bottle |
+n A1 | il piatto | plate; dish |
+n A1 | la forchetta | fork |
+n A1 | il coltello | knife |
+n A1 | il cucchiaio | spoon |
+n A1 | il cucchiaino | teaspoon |
+n A1 | il tovagliolo | napkin |
+n A2 | la carota | carrot |
+n A2 | le zucchine | courgettes | sing. la zucchina
+n A2 | le melanzane | aubergines | sing. la melanzana
+n A2 | il peperone | (bell) pepper |
+n A2 | i funghi | mushrooms | sing. il fungo
+n A2 | i fagioli | beans |
+n A2 | i piselli | peas |
+n A2 | il prezzemolo | parsley |
+n A2 | il basilico | basil |
+n A2 | il salame | salami |
+n A2 | il tonno | tuna |
+n A2 | i gamberi | prawns |
+n A2 | la bistecca | steak |
+n A2 | la salsiccia | sausage |
+n A2 | l'aceto (m) | vinegar |
+n A2 | la farina | flour |
+n A2 | la panna | cream |
+n A2 | lo yogurt | yogurt |
+n A2 | il ghiaccio | ice |
+n A2 | la merenda | snack (afternoon) |
+n A2 | l'aperitivo (m) | aperitif, pre-dinner drink |
+n A2 | lo spuntino | snack |
+n A2 | la ricetta | recipe |
+n B1 | il sapore | taste, flavour |
+n B1 | l'odore (m) | smell |
+n B1 | la cannuccia | straw |
+n B1 | il cavatappi | corkscrew | invariable
+adj A1 | buono / cattivo | tasty / bad-tasting |
+adj A2 | dolce | sweet |
+adj A2 | salato | salty; (prices) steep |
+adj A2 | piccante | spicy |
+adj A2 | crudo | raw |
+adj A2 | cotto | cooked |
+adj A2 | fresco | fresh; cool |
+adj A2 | surgelato | frozen (food) |
+adj B1 | al dente | firm to the bite |
+adj B1 | insipido | bland |
+v A2 | assaggiare | to taste, try (food) |
+v A2 | bollire | to boil |
+v A2 | friggere | to fry | fritto
+v B1 | apparecchiare | to set the table |
+v B1 | sparecchiare | to clear the table |
+
+## Home
+n A1 | la stanza | room |
+n A1 | il soggiorno / il salotto | living room |
+n A1 | la camera da letto | bedroom |
+n A1 | il giardino | garden |
+n A1 | il balcone | balcony |
+n A1 | la terrazza | terrace |
+n A1 | le scale | stairs |
+n A1 | l'ascensore (m) | lift, elevator |
+n A1 | il muro / la parete | wall (outside / inside) |
+n A1 | il pavimento | floor |
+n A1 | il tetto | roof |
+n A1 | il divano | sofa |
+n A1 | l'armadio (m) | wardrobe |
+n A1 | il frigorifero | fridge |
+n A1 | il forno | oven |
+n A1 | la lavatrice | washing machine |
+n A1 | la lampada | lamp |
+n A1 | lo specchio | mirror |
+n A1 | il cuscino | pillow, cushion |
+n A2 | il lenzuolo | sheet | pl. le lenzuola
+n A2 | la coperta | blanket |
+n A2 | il cassetto | drawer |
+n A2 | lo scaffale | shelf |
+n A2 | il lavandino | sink, washbasin |
+n A2 | il rubinetto | tap, faucet |
+n A2 | il riscaldamento | heating |
+n A2 | l'aria condizionata (f) | air conditioning |
+n A2 | il condominio | apartment block |
+n A2 | il padrone di casa | landlord |
+n A2 | l'affitto (m) | rent |
+n A2 | il contratto | contract |
+n A2 | la bolletta | (utility) bill |
+n A2 | il citofono | intercom |
+n A2 | la spazzatura | rubbish, trash |
+n A2 | il bidone | bin |
+n B1 | la raccolta differenziata | recycling |
+n B1 | il trasloco | house move |
+n B1 | la lavastoviglie | dishwasher | invariable
+n B1 | il ferro da stiro | iron |
+n B1 | l'aspirapolvere (m) | vacuum cleaner | invariable
+v A2 | stirare | to iron |
+v A2 | lavare i piatti | to do the dishes |
+v A2 | fare il bucato | to do the laundry |
+v A2 | accendere | to turn on | acceso
+v A2 | spegnere | to turn off | spento
+v B1 | buttare (via) | to throw (away) |
+v B1 | riparare | to repair |
+v B1 | sistemare | to tidy, to fix, to sort out |
+
+## Body & health
+n A1 | il corpo | body |
+n A1 | la faccia / il viso | face |
+n A1 | il naso | nose |
+n A1 | la bocca | mouth |
+n A1 | l'orecchio (m) | ear | pl. le orecchie
+n A1 | il collo | neck |
+n A1 | la spalla | shoulder |
+n A1 | il dito | finger | pl. le dita
+n A1 | il cuore | heart |
+n A1 | lo stomaco | stomach |
+n A1 | la medicina | medicine |
+n A1 | l'ospedale (m) | hospital |
+n A2 | la pelle | skin |
+n A2 | il sangue | blood |
+n A2 | l'osso (m) | bone | pl. le ossa
+n A2 | la caviglia | ankle |
+n A2 | il polso | wrist; pulse |
+n A2 | la pastiglia / la compressa | tablet, pill |
+n A2 | lo sciroppo | syrup |
+n A2 | il cerotto | plaster, band-aid |
+n A2 | la crema solare | sun cream |
+n A2 | l'appuntamento (m) | appointment; date |
+n A2 | la visita | (medical) check-up; visit |
+n A2 | il dolore | pain |
+n A2 | la ferita | wound, cut |
+n A2 | l'influenza (f) | flu |
+n A2 | la tessera sanitaria | health card |
+n B1 | l'allergia (f) | allergy |
+n B1 | l'assicurazione (f) | insurance |
+n B1 | la diarrea | diarrhoea |
+n B1 | la nausea | nausea |
+n B1 | la puntura | sting; injection |
+n B1 | il dentista | dentist |
+adj A2 | malato | ill |
+adj A2 | sano | healthy |
+adj A2 | incinta | pregnant |
+adj B1 | grave | serious |
+adj B1 | gonfio | swollen |
+v A2 | guarire | to recover, heal | guarisco (ess.)
+v A2 | farsi male | to hurt oneself |
+v A2 | vomitare | to vomit |
+v A2 | respirare | to breathe |
+v B1 | tossire | to cough |
+v B1 | starnutire | to sneeze |
+v B1 | prescrivere | to prescribe | prescritto
+ph A2 | Mi gira la testa. | I feel dizzy. |
+ph A2 | Mi sono fatto male. | I hurt myself. |
+
+## People & relationships
+n A1 | l'uomo (m) | man | pl. gli uomini
+n A1 | la donna | woman |
+n A1 | il bambino | child |
+n A1 | il/la ragazzo, -a | boy / girl; young person |
+n A1 | il signore / la signora | gentleman / lady |
+n A1 | il fratello / la sorella | brother / sister |
+n A1 | il/la nipote | nephew/niece; grandchild |
+n A1 | il suocero / la suocera | father-in-law / mother-in-law |
+n A1 | il cognato / la cognata | brother-in-law / sister-in-law |
+n A1 | il vicino / la vicina | neighbour |
+n A2 | il/la partner | partner |
+n A2 | il compagno / la compagna | partner; classmate |
+n A2 | il matrimonio | wedding; marriage |
+n A2 | il divorzio | divorce |
+n A2 | il rapporto | relationship |
+n A2 | l'amicizia (f) | friendship |
+n A2 | l'amore (m) | love |
+n A2 | il conoscente | acquaintance |
+n A2 | la gente | people |
+n B1 | il/la single | single person |
+n B1 | l'anziano (m) | elderly person |
+n B1 | l'adolescente (m/f) | teenager |
+adj A1 | sposato | married |
+adj A2 | single | single | invariable
+adj A2 | divorziato | divorced |
+adj A2 | fidanzato | engaged; in a relationship |
+v A2 | lasciarsi | to break up |
+v A2 | fidanzarsi | to get engaged |
+v A2 | litigare | to argue, to fight |
+v A2 | baciare | to kiss |
+v A2 | abbracciare | to hug |
+v B1 | andare d'accordo | to get along |
+v B1 | fidarsi (di) | to trust |
+v B1 | frequentarsi | to be dating |
+
+## Character & feelings
+adj A1 | felice | happy |
+adj A1 | triste | sad |
+adj A1 | arrabbiato | angry |
+adj A1 | nervoso | nervous; irritable |
+adj A1 | preoccupato | worried |
+adj A1 | bravo | good (at something), clever |
+adj A1 | sportivo | sporty |
+adj A2 | timido | shy |
+adj A2 | allegro | cheerful |
+adj A2 | gentile | kind |
+adj A2 | generoso | generous |
+adj A2 | pigro | lazy |
+adj A2 | onesto | honest |
+adj A2 | serio | serious |
+adj A2 | spiritoso | witty |
+adj A2 | sincero | sincere |
+adj A2 | sorpreso | surprised |
+adj A2 | deluso | disappointed |
+adj A2 | emozionato | excited, moved |
+adj A2 | annoiato | bored |
+adj A2 | stressato | stressed |
+adj A2 | spaventato | scared |
+adj A2 | geloso | jealous |
+adj A2 | orgoglioso | proud |
+adj B1 | testardo | stubborn |
+adj B1 | permaloso | touchy |
+adj B1 | furbo | cunning, sly, smart |
+adj B1 | presuntuoso | arrogant |
+adj B1 | affidabile | reliable |
+adj B1 | disponibile | helpful, willing |
+adj B1 | imbarazzato | embarrassed |
+adj B1 | commosso | moved (emotionally) |
+n A2 | la gioia | joy |
+n A2 | la rabbia | anger |
+n A2 | la tristezza | sadness |
+n B1 | la vergogna | shame, embarrassment |
+n B1 | l'ansia (f) | anxiety |
+n B1 | la nostalgia | homesickness, nostalgia |
+ph B1 | Che vergogna! | How embarrassing! |
+ph B1 | Mi fa piacere. | I'm pleased. |
+
+## Clothes & shopping
+n A1 | i vestiti | clothes |
+n A1 | la gonna | skirt |
+n A1 | i jeans | jeans |
+n A1 | la felpa | sweatshirt, hoodie |
+n A1 | il maglione | jumper, sweater |
+n A1 | le calze | socks |
+n A1 | il cappello | hat |
+n A1 | gli occhiali (da sole) | (sun)glasses |
+n A1 | il costume (da bagno) | swimsuit |
+n A1 | lo zaino | backpack |
+n A2 | gli stivali | boots |
+n A2 | i sandali | sandals |
+n A2 | le scarpe da ginnastica | trainers, sneakers |
+n A2 | la cintura | belt |
+n A2 | la sciarpa | scarf |
+n A2 | i guanti | gloves |
+n A2 | la cravatta | tie |
+n A2 | il camerino | changing room |
+n A2 | il commesso / la commessa | shop assistant |
+n A2 | il numero (di scarpe) | shoe size |
+n A2 | la marca | brand |
+n A2 | il cambio | exchange, return |
+n B1 | il reso / il rimborso | return / refund |
+n B1 | la garanzia | warranty |
+adj A2 | stretto / largo | tight / loose |
+adj A2 | elegante | elegant, smart |
+adj A2 | di cotone / di lana / di pelle | cotton / wool / leather |
+adj A2 | a righe / a quadri | striped / checked |
+v A2 | indossare | to wear |
+v A2 | stare bene (a qn) | to suit (someone) | ti sta bene
+v B1 | cambiare / restituire | to exchange / to return |
+
+## Town & services
+n A1 | la posta / l'ufficio postale | post office |
+n A1 | il francobollo | stamp |
+n A1 | il ponte | bridge |
+n A1 | il fiume | river |
+n A1 | il lago | lake |
+n A1 | il palazzo | building; palace |
+n A1 | il comune / il municipio | town hall |
+n A1 | il semaforo | traffic light |
+n A1 | l'incrocio (m) | crossroads |
+n A1 | l'angolo (m) | corner |
+n A1 | il marciapiede | pavement, sidewalk |
+n A1 | il negozio di alimentari | grocery shop |
+n A1 | la panetteria / il forno | bakery |
+n A1 | la macelleria | butcher's |
+n A1 | la pasticceria | pastry shop |
+n A1 | l'edicola (f) | newsstand |
+n A2 | la questura | police HQ (permits) |
+n A2 | il carabiniere | (military) police officer |
+n A2 | l'ambasciata (f) | embassy |
+n A2 | lo sportello | counter, window (bank, office) |
+n A2 | il modulo | form (to fill in) |
+n A2 | il documento | document; ID |
+n A2 | la carta d'identità | ID card |
+n A2 | il codice fiscale | tax code (needed for everything) |
+n A2 | il permesso di soggiorno | residence permit |
+n A2 | la firma | signature |
+n A2 | la lavanderia | launderette, dry cleaner |
+n A2 | il quartiere | neighbourhood |
+n A2 | la periferia | outskirts, suburbs |
+n B1 | la ferramenta | hardware shop |
+n B1 | il comune | municipality |
+v A2 | compilare | to fill in (a form) |
+v A2 | firmare | to sign |
+v B1 | rinnovare | to renew |
+v B1 | fare domanda | to apply |
+ph A2 | fare la coda / la fila | to queue |
+
+## Travel & transport
+n A1 | il viaggio | journey, trip |
+n A1 | la valigia | suitcase | pl. le valigie
+n A1 | la metro(politana) | underground, metro |
+n A1 | il tram | tram |
+n A1 | la nave | ship |
+n A1 | il traghetto | ferry |
+n A1 | il porto | port, harbour |
+n A1 | la spiaggia | beach |
+n A1 | l'isola (f) | island |
+n A1 | il turista / la turista | tourist |
+n A1 | la mappa / la cartina | map |
+n A2 | il volo | flight |
+n A2 | il posto finestrino / corridoio | window / aisle seat |
+n A2 | la partenza / l'arrivo (m) | departure / arrival |
+n A2 | la coincidenza | connection (train, flight) |
+n A2 | lo sciopero | strike |
+n A2 | il pedaggio | toll |
+n A2 | l'autostrada (f) | motorway |
+n A2 | la multa | fine, ticket |
+n A2 | il noleggio | rental | noleggio auto
+n A2 | la patente | driving licence |
+n A2 | il parcheggio | car park; parking space |
+n A2 | il distributore | petrol station |
+n A2 | la gomma | tyre; rubber |
+n A2 | il casco | helmet |
+n A2 | l'ostello (m) | hostel |
+n A2 | la reception | reception |
+n A2 | la colazione inclusa | breakfast included |
+n B1 | la ZTL (zona a traffico limitato) | restricted traffic zone (fines!) |
+n B1 | il biglietto giornaliero | day ticket |
+n B1 | l'abbonamento (m) | season ticket; subscription |
+n B1 | la deviazione | detour |
+n B1 | l'ingorgo (m) / il traffico | traffic jam / traffic |
+adj A2 | diretto | direct |
+adj A2 | regionale | regional (train) |
+adj A2 | puntuale | on time |
+v A2 | atterrare | to land |
+v A2 | decollare | to take off |
+v A2 | noleggiare | to rent (a car, bike) |
+v A2 | fare il check-in | to check in |
+v B1 | perdere la coincidenza | to miss the connection |
+v B1 | rimborsare | to refund |
+
+## Work & study
+n A1 | il lavoro | job, work |
+n A1 | lo studente / la studentessa | student |
+n A1 | l'insegnante (m/f) | teacher |
+n A1 | il/la medico | doctor |
+n A1 | l'infermiere (m) / l'infermiera (f) | nurse |
+n A1 | l'avvocato (m) | lawyer |
+n A1 | l'ingegnere (m) | engineer |
+n A1 | il cuoco / la cuoca | cook, chef |
+n A1 | il commesso | shop assistant |
+n A1 | l'impiegato (m) | office worker, clerk |
+n A1 | l'operaio (m) | factory worker |
+n A1 | il poliziotto | police officer |
+n A1 | il negozio | shop |
+n A1 | l'università (f) | university |
+n A1 | la lezione | lesson, class |
+n A1 | il corso | course |
+n A2 | il capo | boss |
+n A2 | il colloquio (di lavoro) | (job) interview |
+n A2 | il curriculum | CV, résumé |
+n A2 | lo stipendio | salary |
+n A2 | l'azienda (f) | company |
+n A2 | la riunione | meeting |
+n A2 | il cliente | client, customer |
+n A2 | il turno | shift |
+n A2 | il giorno libero | day off |
+n A2 | la pensione | retirement; pension; guesthouse |
+n A2 | il libero professionista | freelancer |
+n A2 | la laurea | (university) degree |
+n A2 | il compito | task; homework |
+n B1 | la scadenza | deadline; expiry date |
+n B1 | la carriera | career |
+n B1 | il contratto a tempo determinato | fixed-term contract |
+n B1 | la disoccupazione | unemployment |
+n B1 | lo stage / il tirocinio | internship |
+adj A2 | disoccupato | unemployed |
+adj A2 | impegnato | busy, committed |
+adj B1 | autonomo | self-employed |
+v A2 | assumere | to hire | assunto
+v A2 | licenziare | to fire |
+v A2 | guadagnare | to earn |
+v A2 | laurearsi | to graduate |
+v B1 | licenziarsi | to quit (a job) |
+v B1 | andare in pensione | to retire |
+v B1 | fare carriera | to get ahead |
+ph A2 | Che lavoro fai? | What do you do? |
+ph A2 | Faccio il/la… | I'm a… (job) | Faccio l'insegnante
+
+## Free time & nature
+n A1 | lo sport | sport | invariable
+n A1 | la palestra | gym |
+n A1 | la piscina | swimming pool |
+n A1 | il bosco | wood(s) |
+n A1 | il cielo | sky |
+n A1 | la luna | moon |
+n A1 | la stella | star |
+n A1 | l'albero (m) | tree |
+n A1 | l'animale (m) | animal |
+n A1 | l'uccello (m) | bird |
+n A1 | il cavallo | horse |
+n A1 | la mucca | cow |
+n A2 | la canzone | song |
+n A2 | il cantante / la cantante | singer |
+n A2 | lo spettacolo | show |
+n A2 | il biglietto d'ingresso | entrance ticket |
+n A2 | la collina | hill |
+n A2 | il paesaggio | landscape |
+n A2 | il sentiero | path, trail |
+n A2 | la passeggiata | walk |
+n A2 | l'escursione (f) | hike, excursion |
+n A2 | la sagra | local food festival |
+n A2 | il temporale | storm |
+n A2 | l'afa (f) | sultry heat |
+n A2 | la nebbia | fog |
+n B1 | l'insetto (m) | insect |
+n B1 | la zanzara | mosquito |
+n B1 | il terremoto | earthquake |
+n B1 | l'ambiente (m) | environment |
+v A1 | giocare | to play (game, sport) |
+v A1 | suonare | to play (instrument) |
+v A1 | cantare | to sing |
+v A2 | correre | to run, jog |
+v A2 | camminare | to walk |
+v A2 | fare una gita | to go on a trip |
+v A2 | prendere il sole | to sunbathe |
+v A2 | fare il bagno | to go for a swim; to have a bath |
+v B1 | rilassarsi | to relax |
+v B1 | annoiarsi | to get bored |
+
+## Tech & communication
+n A1 | il cellulare / il telefonino | mobile phone |
+n A1 | il computer | computer | invariable
+n A1 | il messaggio | message |
+n A1 | la chiamata | call |
+n A2 | la rete / il Wi-Fi | network / Wi-Fi |
+n A2 | la password | password |
+n A2 | il caricabatterie | charger |
+n A2 | la presa | socket |
+n A2 | il sito (internet) | website |
+n A2 | l'app (f) | app |
+n A2 | la scheda SIM | SIM card |
+n A2 | la ricarica | top-up |
+n A2 | il vocale | voice message |
+n B1 | lo schermo | screen |
+n B1 | la tastiera | keyboard |
+n B1 | l'allegato (m) | attachment |
+n B1 | il segnale | signal |
+v A2 | scaricare | to download |
+v A2 | caricare | to charge; to upload |
+v A2 | mandare un messaggio | to text |
+v A2 | rispondere | to answer |
+v A2 | navigare | to browse; to sail |
+v B1 | aggiornare | to update |
+v B1 | condividere | to share | condiviso
+ph A2 | Non c'è campo. | There's no signal. |
+ph A2 | Mi è caduta la linea. | The call dropped. |
+
+## Essential verbs (extra)
+v A1 | abitare | to live (reside) |
+v A1 | ascoltare | to listen |
+v A1 | domandare | to ask |
+v A1 | spiegare | to explain |
+v A1 | mostrare | to show |
+v A1 | usare | to use |
+v A1 | lavare | to wash |
+v A1 | mandare | to send |
+v A1 | ricevere | to receive |
+v A1 | cominciare / iniziare | to begin, to start |
+v A1 | continuare | to continue |
+v A1 | fermare | to stop (something) |
+v A1 | portare | to bring, carry |
+v A1 | prendere | to take |
+v A1 | perdere | to lose |
+v A2 | succedere | to happen |
+v A2 | sembrare | to seem |
+v A2 | accettare | to accept |
+v A2 | rifiutare | to refuse |
+v A2 | permettere | to allow | permesso
+v A2 | riuscire | to manage |
+v A2 | cercare di | to try to |
+v A2 | decidere di | to decide to |
+v A2 | smettere di | to stop (doing) |
+v A2 | finire di | to finish (doing) |
+v A2 | restare | to stay |
+v A2 | crescere | to grow |
+v A2 | cambiare | to change |
+v A2 | controllare | to check |
+v A2 | scoprire | to discover | scoperto
+v A2 | succedere | to happen |
+v A2 | partecipare | to take part |
+v A2 | raggiungere | to reach; to join | raggiunto
+v A2 | riconoscere | to recognise |
+v A2 | ottenere | to obtain |
+v A2 | evitare | to avoid |
+v A2 | mancare | to be missing |
+v A2 | salutare | to greet; say goodbye |
+v A2 | sorprendere | to surprise | sorpreso
+v B1 | risolvere | to solve | risolto
+v B1 | discutere | to discuss; to argue | discusso
+v B1 | riflettere | to think over |
+v B1 | convincere | to convince | convinto
+v B1 | approfittare | to take advantage |
+v B1 | rendere | to make; to give back | reso
+v B1 | insistere | to insist |
+v B1 | sopportare | to bear, to put up with |
+v B1 | ammettere | to admit | ammesso
+v B1 | esprimere | to express | espresso
+v B1 | gestire | to manage, to run | gestisco
+v B1 | trattare | to treat; to deal with |
+v B1 | sviluppare | to develop |
+v B1 | ridurre | to reduce | ridotto
+v B1 | aumentare | to increase |
+v B1 | diminuire | to decrease | diminuisco
+v B1 | proteggere | to protect | protetto
+v B1 | coinvolgere | to involve | coinvolto
+v B1 | mantenere | to keep; to support |
+v B1 | ottenere | to get, obtain |
+
+## Essential adjectives & adverbs (extra)
+adj A1 | primo / ultimo | first / last |
+adj A1 | tutto | all, whole | tutto il giorno
+adj A1 | altro | other |
+adj A1 | stesso | same |
+adj A1 | diverso | different; various |
+adj A1 | vero / falso | true / false |
+adj A1 | pieno / vuoto | full / empty |
+adj A1 | pronto | ready |
+adj A2 | possibile | possible |
+adj A2 | normale | normal |
+adj A2 | strano | strange |
+adj A2 | speciale | special |
+adj A2 | gratuito | free of charge |
+adj A2 | pubblico / privato | public / private |
+adj A2 | intero | whole, entire |
+adj A2 | solo | alone; only |
+adj A2 | raro | rare |
+adj A2 | comune | common |
+adj A2 | facoltativo | optional |
+adj A2 | locale | local |
+adj B1 | attuale | current | false friend: not "actual"
+adj B1 | effettivo | actual, real |
+adj B1 | adatto | suitable |
+adj B1 | complicato | complicated |
+adj B1 | chiaro | clear; light (colour) |
+adj B1 | scuro | dark |
+adj B1 | gentilissimo | very kind |
+adj B1 | evidente | obvious |
+adv A1 | così | so, like this |
+adv A1 | quasi | almost |
+adv A1 | solo / soltanto | only |
+adv A1 | tutto | everything |
+adv A2 | ormai | by now, at this point |
+adv A2 | ancora una volta | once again |
+adv A2 | spesso | often |
+adv A2 | raramente | rarely |
+adv A2 | a volte / qualche volta | sometimes |
+adv A2 | di nuovo | again |
+adv A2 | da qualche parte | somewhere |
+adv A2 | dappertutto | everywhere |
+adv A2 | velocemente | quickly |
+adv A2 | insieme | together |
+adv A2 | apposta | on purpose |
+adv B1 | attualmente | currently | false friend
+adv B1 | eventualmente | possibly, if needed | false friend: not "eventually"
+adv B1 | infine | finally, lastly |
+adv B1 | piuttosto | rather |
+adv B1 | appunto | precisely |
+adv B1 | addirittura | even, actually (surprise) |
+adv B1 | ovviamente | obviously |
+adv B1 | purtroppo | unfortunately |
+adv B1 | per fortuna | luckily |
+adv B1 | a malapena | barely |

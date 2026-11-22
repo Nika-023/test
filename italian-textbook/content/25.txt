@@ -1,0 +1,159 @@
+TITLE: If… (Hypotheticals)
+LEVEL: B1
+GOAL: Real "if" (se piove…) · unreal "if" (se fossi… / se avessi…) · imperfect subjunctive · "I wish"
+
+## Three types of "if"
+
+| Type | *se* clause | Result clause | Example |
+|---|---|---|---|
+| **1. Real / likely** | present (or future) | present / future / imperative | [[Se piove, resto a casa.]] |
+| **2. Unreal now** (imaginary) | **imperfect subjunctive** | **conditional** | [[Se avessi soldi, comprerei una casa.]] |
+| **3. Unreal past** (too late) | **past perfect subjunctive** | **past conditional** | [[Se avessi saputo, sarei venuto.]] |
+
+**Never use the conditional after *se*.** English "if I would…" → Italian *se + subjunctive*.
+
+## Type 1: real
+
+[[Se hai tempo, chiamami.]] · [[Se vuoi, ti accompagno.]] · [[Se domani fa bel tempo, andiamo al mare.]] · [[Se arriverai tardi, avvisami.]]
+
+## Imperfect subjunctive (*congiuntivo imperfetto*)
+
+Take the **imperfetto stem**, add: **-ssi, -ssi, -sse, -ssimo, -ste, -ssero**
+
+| | parlare | prendere | dormire | **essere** | **avere** |
+|---|---|---|---|---|---|
+| (se) io | parla**ssi** | prende**ssi** | dormi**ssi** | **fossi** | ave**ssi** |
+| tu | parla**ssi** | prende**ssi** | dormi**ssi** | **fossi** | ave**ssi** |
+| lui/lei | parla**sse** | prende**sse** | dormi**sse** | **fosse** | ave**sse** |
+| noi | parla**ssimo** | prende**ssimo** | dormi**ssimo** | **fossimo** | ave**ssimo** |
+| voi | parla**ste** | prende**ste** | dormi**ste** | **foste** | ave**ste** |
+| loro | parla**ssero** | prende**ssero** | dormi**ssero** | **fossero** | ave**ssero** |
+
+Irregular: **essere → fossi**, **dare → dessi**, **stare → stessi**. Verbs with a long imperfetto stem keep it: *fare → facessi*, *dire → dicessi*, *bere → bevessi*.
+
+## Type 2: unreal present ("if I were / if I had")
+
+[[Se fossi in te, non lo farei.]] (If I were you, I wouldn't do it.)
+[[Se avessi più tempo, studierei di più.]]
+[[Se vivessi in Italia, mangerei sempre la pizza.]]
+[[Cosa faresti se vincessi la lotteria?]]
+
+Order can flip: [[Verrei, se potessi.]]
+
+## Type 3: unreal past ("if I had known…")
+
+**Past perfect subjunctive** = *avessi / fossi* + participle:
+[[Se l'avessi saputo, te l'avrei detto.]] (If I'd known, I'd have told you.)
+[[Se fossimo partiti prima, non avremmo perso il treno.]]
+
+## Other uses of the imperfect subjunctive
+
+| Trigger | Example |
+|---|---|
+| **magari + imperf. subj.** = I wish / if only | [[Magari fosse vero!]] · [[Magari potessi restare!]] |
+| **come se** = as if | [[Parla come se fosse il capo.]] |
+| subjunctive triggers **in the past** | [[Pensavo che fosse chiuso.]] · [[Volevo che tu venissi.]] |
+| **vorrei che** = I'd like (someone) to | [[Vorrei che tu restassi.]] |
+
+> **Spoken shortcut**: you'll hear Italians say [[Se lo sapevo, venivo.]] (imperfetto in both parts) for type 3. It's very common in speech. Understand it; use the proper form when you can.
+
+@@ examples
+Se hai fame, c'è della pasta in frigo. | If you're hungry, there's some pasta in the fridge.
+Se vuoi, ti do un passaggio. | If you want, I'll give you a lift.
+Se fossi in te, prenderei il treno delle otto. | If I were you, I'd take the eight o'clock train.
+Se avessi più tempo, visiterei tutta l'Italia. | If I had more time, I'd visit all of Italy.
+Cosa faresti se vincessi un milione di euro? | What would you do if you won a million euros?
+Se parlassi meglio l'italiano, lavorerei qui. | If I spoke Italian better, I'd work here.
+Se fosse meno caro, lo comprerei. | If it were less expensive, I'd buy it.
+Se l'avessi saputo, sarei venuto prima. | If I'd known, I'd have come earlier.
+Se non avessi perso il treno, sarei arrivato in tempo. | If I hadn't missed the train, I'd have arrived on time.
+Magari potessi restare un altro mese! | If only I could stay another month!
+Fa come se fosse a casa sua. | He acts as if he were at home.
+Pensavo che fossi italiano! | I thought you were Italian!
+Vorrei che mi chiamassi più spesso. | I'd like you to call me more often.
+Se fossi in te, non mi preoccuperei. | If I were you, I wouldn't worry.
+
+@@ native
+- [[Se fossi in te…]] = If I were you… The #1 way to give advice.
+- [[Magari!]] alone = If only! · [[Magari fosse così facile!]] = If only it were that easy!
+- [[Come se niente fosse.]] = As if nothing had happened.
+- [[Se non sbaglio…]] = If I'm not mistaken…
+- [[Se non ti dispiace…]] = If you don't mind…
+- [[Se proprio vuoi…]] = If you really want to… (reluctant OK).
+- [[Se lo dici tu…]] = If you say so…
+- [[Faccia come se fosse a casa sua.]] = Make yourself at home. (formal; inf. [[Fai come se fossi a casa tua.]])
+- Hearing *se lo sapevo, venivo* is normal; *se saprei* is a classic **error** (Italians joke about it).
+
+@@ ex Imperfect subjunctive | Write the form.
+1. (se) io (essere) => fossi
+2. (se) tu (avere) => avessi
+3. (se) lui (potere) => potesse
+4. (se) noi (andare) => andassimo
+5. (se) voi (fare) => faceste
+6. (se) loro (sapere) => sapessero
+7. (se) io (dire) => dicessi
+8. (se) lei (stare) => stesse
+
+@@ ex Type 2 | Complete with imperfect subjunctive + conditional.
+1. Se ___ (io, avere) tempo, ___ (io, venire). => avessi, verrei
+2. Se ___ (io, essere) ricco, ___ (io, comprare) una barca. => fossi, comprerei
+3. Se ___ (tu, parlare) italiano, ___ (tu, capire) tutto. => parlassi, capiresti
+4. Se ___ (fare) bel tempo, ___ (noi, andare) al mare. => facesse, andremmo
+5. Cosa ___ (tu, fare) se ___ (tu, vincere) la lotteria? => faresti, vincessi
+6. Se ___ (io, potere), ___ (io, restare) qui per sempre. => potessi, resterei
+
+@@ ex Type 3 | Complete with past perfect subjunctive + past conditional.
+1. Se ___ (io, sapere), ___ (io, venire, m.). => avessi saputo, sarei venuto
+2. Se ___ (noi, partire) prima, ___ (noi, arrivare) in tempo. => fossimo partiti, saremmo arrivati
+3. Se mi ___ (tu, chiamare), ti ___ (io, aiutare). => avessi chiamato, avrei aiutato
+4. Se non ___ (piovere), ___ (noi, uscire). => fosse piovuto / avesse piovuto, saremmo usciti
+
+@@ ex Translate | Write in Italian.
+1. If it rains, I'll stay at home. => Se piove, resto a casa.
+2. If you want, I'll come with you. (inf.) => Se vuoi, vengo con te.
+3. If I were you, I'd go. => Se fossi in te, andrei.
+4. If I had money, I'd buy a house in Tuscany. => Se avessi soldi, comprerei una casa in Toscana.
+5. What would you do if you lived here? (inf.) => Cosa faresti se vivessi qui?
+6. If it were cheaper, I'd buy it. => Se fosse meno caro, lo comprerei.
+7. If I'd known, I'd have told you. (inf.) => Se l'avessi saputo, te l'avrei detto.
+8. If only it were true! => Magari fosse vero!
+9. I thought you were Italian! (inf.) => Pensavo che fossi italiano/italiana!
+10. He talks as if he knew everything. => Parla come se sapesse tutto.
+11. I'd like you to stay. (inf.) => Vorrei che tu restassi.
+12. If I'm not mistaken, it's closed today. => Se non sbaglio, oggi è chiuso.
+13. If I could, I'd stay forever. => Se potessi, resterei per sempre.
+14. If we had left earlier, we wouldn't have missed the train. => Se fossimo partiti prima, non avremmo perso il treno.
+15. Make yourself at home. (inf.) => Fai come se fossi a casa tua.
+
+@@ mission
+- Give someone advice with [[Se fossi in te…]]
+- Answer the question *Cosa faresti se vincessi la lotteria?* out loud in 5 sentences.
+- Tell someone what you'd do if you lived in Italy: [[Se vivessi in Italia…]]
+- Use [[Magari!]] or *Magari + subjunctive* (e.g. [[Magari potessi!]]) when someone mentions something nice.
+- Listen for *se lo sapevo* vs *se l'avessi saputo* in conversation. Who uses which?
+
+@@ vocab
+v B1 | avvisare | to let know, to warn |
+v B1 | dare un passaggio | to give a lift |
+v B1 | vincere | to win | vinto
+v B1 | sbagliarsi | to be mistaken | se non sbaglio
+n B1 | il passaggio | lift, ride; passage |
+n B1 | la barca | boat |
+n B1 | il capo | boss; head |
+n B1 | il frigo(rifero) | fridge |
+n B1 | l'ipotesi (f) | hypothesis | invariable
+adj B1 | ricco | rich | pl. ricchi
+adj B1 | povero | poor |
+adv B1 | per sempre | forever |
+fn B1 | se | if |
+fn B1 | come se | as if |
+fn B1 | magari | if only; maybe |
+ph B1 | Se fossi in te… | If I were you… |
+ph B1 | Magari! | If only! |
+ph B1 | Magari fosse vero! | If only it were true! |
+ph B1 | Se non sbaglio… | If I'm not mistaken… |
+ph B1 | Se non ti dispiace… | If you don't mind… |
+ph B1 | Se lo dici tu… | If you say so… |
+ph B1 | Se proprio vuoi… | If you really want to… |
+ph B1 | come se niente fosse | as if nothing had happened |
+ph B1 | Fai come se fossi a casa tua. | Make yourself at home. |

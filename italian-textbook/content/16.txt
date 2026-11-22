@@ -1,0 +1,170 @@
+TITLE: Comparing Things
+LEVEL: A2
+GOAL: more/less than · as … as · the best, the worst · -issimo · better/worse
+
+## More / less than
+
+**più** (more) / **meno** (less) + adjective + **di** or **che**:
+
+| Use **di** (than) | Use **che** (than) |
+|---|---|
+| comparing **two people/things** (nouns, pronouns) | comparing **two adjectives, verbs, quantities, or prepositional phrases** |
+| [[Roma è più grande di Firenze.]] | [[È più bello che utile.]] (more pretty than useful) |
+| [[Marco è più alto di me.]] | [[Mi piace più leggere che guardare la TV.]] |
+| [[Il treno è meno caro dell'aereo.]] | [[Ci sono più turisti che abitanti.]] |
+| | [[Fa più caldo a Roma che a Milano.]] (two places with *a*) |
+
+Shortcut: if the word after "than" is a **noun or pronoun on its own** → **di** (+ article: *del, della…*). Otherwise → **che**.
+
+## As … as
+
+[[(così) … come]] or [[(tanto) … quanto]]: [[Lucia è alta come sua madre.]] · [[Non è caro come pensavo.]] (not as expensive as I thought) · [[Lavoro tanto quanto te.]]
+
+## The most / the least (superlative)
+
+**article + (noun) + più/meno + adjective + di**:
+[[È la città più bella d'Italia.]] (the most beautiful city in Italy) · [[il ristorante più caro del centro]] · [[Sei la persona più simpatica che conosco.]]
+
+## *-issimo*: very, very
+
+Drop the last vowel, add **-issimo/-a/-i/-e**: *bello → bellissimo*, *buono → buonissimo*, *caro → carissimo*, *stanco → stanchissimo*, *lungo → lunghissimo*, *facile → facilissimo*. Also adverbs: *bene → benissimo*, *male → malissimo*, *presto → prestissimo*.
+
+Other intensifiers: **molto**, **davvero** (really), **proprio** (really, truly), **super** (young speech), **stra-** (very informal: *strabello, strapieno*), doubling: [[piano piano]] (very slowly), [[subito subito]].
+
+## Irregular forms: better & worse
+
+| | Adjective (= *good/bad* things) | Adverb (= *well/badly* how) |
+|---|---|---|
+| better | **migliore** (più buono also OK for food) | **meglio** |
+| worse | **peggiore** | **peggio** |
+| the best / worst | **il migliore / il peggiore** | **il meglio / il peggio** (= the best/worst *part*) |
+| bigger / older | maggiore (= older sibling) | |
+| smaller / younger | minore (= younger sibling) | |
+
+[[Questa pizza è migliore di quella.]] (adjective, describes the pizza) · [[Oggi sto meglio.]] (adverb: I'm *better* = I feel better) · [[È il miglior ristorante della città.]] (*migliore → miglior* before a noun) · [[mio fratello maggiore]] (my older brother)
+
+> **meglio vs migliore** = **well vs good**. After *stare, andare, sentirsi, fare* and with verbs → **meglio**. Describing a noun → **migliore**. With *essere* + impersonal ("it's better to…"): [[È meglio partire presto.]]
+
+@@ examples
+Milano è più cara di Napoli. | Milan is more expensive than Naples.
+Il treno è più comodo della macchina. | The train is more comfortable than the car.
+Mi piace più il mare che la montagna. | I like the sea more than the mountains.
+L'italiano è meno difficile di quanto pensavo. | Italian is less difficult than I thought.
+Mio fratello è alto come me. | My brother is as tall as me.
+È la gelateria più famosa della città. | It's the most famous ice cream shop in town.
+Questo è il miglior caffè che ho mai bevuto. | This is the best coffee I've ever had.
+Oggi mi sento meglio, grazie. | I feel better today, thanks.
+È meglio prenotare, il sabato è sempre pieno. | It's better to book, it's always full on Saturdays.
+La situazione è peggiore del previsto. | The situation is worse than expected.
+Abbiamo mangiato benissimo! | We ate really well!
+Il viaggio è stato lunghissimo. | The journey was really long.
+Mia sorella minore vive a Torino. | My younger sister lives in Turin.
+Parla piano piano, per favore. | Speak really slowly, please.
+
+@@ native
+- [[Meglio così!]] = Better that way! / All the better! · [[Meno male!]] = Thank goodness!
+- [[Sempre meglio di niente.]] = Better than nothing.
+- [[Il meglio deve ancora venire.]] = The best is yet to come.
+- [[Peggio per te!]] = Your loss! / Too bad for you!
+- [[Più o meno.]] = More or less. [[Né più né meno.]] = No more, no less.
+- [[Di più!]] = More! (Even more!) · [[Di meno!]] · [[Al massimo]] = at most · [[Almeno]] = at least.
+- [[Sempre più…]] = more and more: [[Fa sempre più caldo.]]
+- Italians use **-issimo** with nouns too in jokes and marketing: [[un affarissimo]] (a great deal), [[la finalissima]].
+
+@@ ex Di or che? | Fill in with *di, del, della, dei…* or *che*.
+1. Roma è più grande ___ Milano. => di
+2. Il treno è più veloce ___ autobus. => dell'
+3. Mi piace più nuotare ___ correre. => che
+4. È più simpatico ___ intelligente. => che
+5. Sono più alto ___ te. => di
+6. Ci sono più turisti ___ abitanti. => che
+7. La pizza qui è più buona ___ pizza a Londra. => della
+8. Fa più freddo a Torino ___ a Roma. => che
+
+@@ ex Meglio or migliore? | Fill in *meglio, migliore, peggio, peggiore* (correct form).
+1. Oggi sto ___ di ieri. (better) => meglio
+2. Questo vino è ___ di quello. (better) => migliore
+3. È la ___ pizzeria di Napoli. (best) => migliore
+4. È ___ partire presto. (better) => meglio
+5. Le previsioni sono ___ del previsto. (worse) => peggiori
+6. Parla italiano ___ di me. (better) => meglio
+7. Mi sento ___. Chiamo il medico. (worse) => peggio
+8. Sono i ___ amici che ho. (best) => migliori
+
+@@ ex -issimo | Rewrite with -issimo.
+1. molto bello => bellissimo
+2. molto buona => buonissima
+3. molto stanchi => stanchissimi
+4. molto lunga => lunghissima
+5. molto bene => benissimo
+6. molto facili => facilissimi
+
+@@ ex Translate | Write in Italian.
+1. Florence is smaller than Rome. => Firenze è più piccola di Roma.
+2. The train is cheaper than the plane. => Il treno è meno caro dell'aereo. / Il treno costa meno dell'aereo.
+3. I like coffee more than tea. => Mi piace più il caffè che il tè.
+4. She's as tall as her brother. => È alta come suo fratello.
+5. It's the most beautiful square in Italy. => È la piazza più bella d'Italia.
+6. This is the best gelato I've ever eaten. => È il gelato più buono che ho mai mangiato. / È il miglior gelato che ho mai mangiato.
+7. I feel better. => Mi sento meglio. / Sto meglio.
+8. It's better to go by train. => È meglio andare in treno.
+9. My older brother lives in Rome. => Mio fratello maggiore abita a Roma.
+10. Thank goodness! => Meno male!
+11. The journey was very long. => Il viaggio è stato lunghissimo.
+12. More or less. => Più o meno.
+13. It's less difficult than I thought. => È meno difficile di quanto pensavo.
+14. It's getting hotter and hotter. => Fa sempre più caldo.
+15. Better than nothing. => Meglio di niente. / Sempre meglio di niente.
+
+@@ mission
+- Compare two cafés, two gelaterias or two cities you've seen, out loud: 5 sentences with *più … di / meno … di / come*.
+- Ask a local [[Qual è il miglior ristorante qui?]] / [[Dov'è la gelateria più buona?]]
+- Use [[Meno male!]] when something turns out OK.
+- When someone asks how you are after being ill or tired: [[Sto meglio, grazie!]]
+- Describe your hometown vs. the Italian town you're in.
+
+@@ vocab
+adj A2 | migliore | better (adj.) | il migliore = the best
+adj A2 | peggiore | worse (adj.) | il peggiore = the worst
+adj A2 | maggiore | older (sibling); bigger |
+adj A2 | minore | younger (sibling); smaller |
+adj A2 | comodo | comfortable; convenient |
+adj A2 | scomodo | uncomfortable; inconvenient |
+adj A2 | famoso | famous |
+adj A2 | intelligente | intelligent |
+adj A2 | utile | useful |
+adj A2 | inutile | useless |
+adj A2 | importante | important |
+adj A2 | interessante | interesting |
+adj A2 | pericoloso | dangerous |
+adj A2 | tranquillo | quiet, calm |
+adj A2 | rumoroso | noisy |
+adj A2 | pesante | heavy; boring (person) |
+adj A2 | leggero | light |
+adj A2 | moderno | modern |
+adj A2 | tipico | typical |
+adj B1 | affollato | crowded |
+adv A2 | meglio | better (adv.) |
+adv A2 | peggio | worse (adv.) |
+adv A2 | davvero | really |
+adv A2 | proprio | really, exactly |
+adv A2 | almeno | at least |
+adv A2 | al massimo | at most |
+adv A2 | di più / di meno | more / less (on its own) |
+fn A2 | più | more; plus |
+fn A2 | meno | less; minus |
+fn A2 | come | as, like |
+fn A2 | di / che | than |
+n A2 | la gelateria | ice cream shop |
+n A2 | l'abitante (m/f) | inhabitant |
+n A2 | la situazione | situation |
+n B1 | l'affare (m) | deal; business |
+ph A2 | Meno male! | Thank goodness! |
+ph A2 | Più o meno. | More or less. |
+ph A2 | Meglio così! | All the better! |
+ph A2 | È meglio… | It's better to… |
+ph A2 | sempre più | more and more |
+ph A2 | piano piano | slowly, little by little |
+ph B1 | Peggio per te! | Your loss! |
+ph B1 | del previsto | than expected |
+ph B1 | di quanto pensavo | than I thought |

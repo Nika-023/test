@@ -1,0 +1,162 @@
+TITLE: The Imperfetto
+LEVEL: A2
+GOAL: How things were, what used to happen, what was going on · imperfetto vs passato prossimo
+
+## Form: the most regular tense in Italian
+
+Remove **-re** from the infinitive and add: **-vo, -vi, -va, -vamo, -vate, -vano**
+
+| | parlare | prendere | dormire | **essere** (irregular) |
+|---|---|---|---|---|
+| io | parla**vo** | prende**vo** | dormi**vo** | **ero** |
+| tu | parla**vi** | prende**vi** | dormi**vi** | **eri** |
+| lui / lei | parla**va** | prende**va** | dormi**va** | **era** |
+| noi | parla**vamo** | prende**vamo** | dormi**vamo** | **eravamo** |
+| voi | parla**vate** | prende**vate** | dormi**vate** | **eravate** |
+| loro | parla**vano** | prende**vano** | dormi**vano** | **erano** |
+
+Only a handful of verbs use a longer stem: **fare → facevo** · **dire → dicevo** · **bere → bevevo** · **porre → ponevo** · **tradurre → traducevo**. *Avere* is regular: *avevo, avevi, aveva…*
+
+Stress: *parlAvamo, parlAvate*, but *PARlavano*.
+
+## When to use it
+
+The imperfetto is the **background**: situations, descriptions, habits, things in progress. It has no clear start or end.
+
+| Use | Example |
+|---|---|
+| **Descriptions** in the past (weather, time, age, feelings, appearance) | [[Era tardi e faceva freddo.]] · [[Avevo dieci anni.]] · [[Ero stanco.]] |
+| **Habits** ("used to", "would") | [[Da bambino andavo al mare ogni estate.]] |
+| **In progress** ("was doing") | [[Mentre cucinavo, ascoltavo la radio.]] |
+| **Polite requests** (softens) | [[Volevo un'informazione.]] (I wanted… = I'd like…) |
+
+## Imperfetto vs passato prossimo
+
+The **passato prossimo** gives the **events** (what happened: completed, counted, with a clear end). The **imperfetto** gives the **scene** (what was going on).
+
+| Imperfetto (scene) | Passato prossimo (event) |
+|---|---|
+| [[Mentre dormivo…]] while I was sleeping… | [[…è suonato il telefono.]] …the phone rang. |
+| [[Pioveva, quindi…]] It was raining, so… | [[…siamo rimasti a casa.]] …we stayed home. |
+| [[Da piccolo abitavo a Roma.]] (as a child, background) | [[Ho abitato a Roma per tre anni.]] (a closed period) |
+| [[Ogni sabato andavamo in montagna.]] (habit) | [[Sabato siamo andati in montagna.]] (once) |
+
+**Signal words**
+
+- *Imperfetto:* mentre (while), sempre, di solito, spesso, ogni giorno, da bambino, una volta (once upon a time / back then)
+- *Passato prossimo:* ieri, all'improvviso (suddenly), una volta (one time), per tre anni, a un certo punto (at some point)
+
+> **Modal verbs** change meaning: [[Dovevo partire]] = I was supposed to leave (maybe didn't) · [[Sono dovuto partire]] = I had to leave (and did). [[Sapevo]] = I knew · [[Ho saputo]] = I found out. [[Conoscevo Marco]] = I knew Marco · [[Ho conosciuto Marco]] = I met Marco.
+
+@@ examples
+Quando ero piccolo, abitavo in campagna. | When I was little, I lived in the countryside.
+Da ragazzo giocavo a calcio tutti i giorni. | As a teenager I played football every day.
+Era una bella giornata e c'era tanta gente in piazza. | It was a beautiful day and there were lots of people in the square.
+Mentre aspettavo l'autobus, ha cominciato a piovere. | While I was waiting for the bus, it started raining.
+Non sono uscito perché ero stanchissimo. | I didn't go out because I was exhausted.
+Cosa facevi quando ti ho chiamato? | What were you doing when I called you?
+Prima fumavo, adesso non fumo più. | I used to smoke, now I don't anymore.
+Volevo sapere se avete camere libere. | I'd like to know if you have any rooms free.
+Il ristorante era pieno, quindi siamo andati in pizzeria. | The restaurant was full, so we went to a pizzeria.
+Avevo fame, così ho mangiato un panino. | I was hungry, so I ate a sandwich.
+Non sapevo che eri qui! | I didn't know you were here!
+Ho conosciuto mia moglie mentre studiavo a Bologna. | I met my wife while I was studying in Bologna.
+Dovevo vederlo ieri, ma non è venuto. | I was supposed to see him yesterday, but he didn't come.
+C'era una volta… | Once upon a time…
+
+@@ native
+- [[Volevo…]] is the standard polite opener in shops: [[Buongiorno, volevo due etti di prosciutto.]] Use it.
+- [[Ah, non lo sapevo!]] = Oh, I didn't know that! Perfect reaction in conversation.
+- [[Stavo per dirlo!]] = I was about to say that! (Chapter 15)
+- [[Com'era?]] = What was it like? → [[Era bellissimo!]] / [[Era così così.]]
+- [[Ai miei tempi…]] = In my day… (what grandparents say).
+- [[Mi chiamavo…]] — no! Names don't change: [[Mi chiamo]]. But [[Come si chiamava quel ristorante?]] = What was that restaurant called again? (very common)
+- Italians often use the imperfetto for things that *would* have happened: [[Se lo sapevo, venivo!]] = If I'd known, I would've come! (casual speech; correct form in Chapter 25)
+
+@@ ex Form | Write the imperfetto.
+1. io (parlare) => parlavo
+2. tu (avere) => avevi
+3. lei (essere) => era
+4. noi (fare) => facevamo
+5. voi (dire) => dicevate
+6. loro (bere) => bevevano
+7. io (dormire) => dormivo
+8. loro (essere) => erano
+9. tu (fare) => facevi
+10. noi (prendere) => prendevamo
+
+@@ ex Imperfetto or passato prossimo? | Choose the right form.
+1. Quando ___ (essere) bambino, ___ (andare) sempre dai nonni. => ero, andavo
+2. Ieri ___ (andare) dal medico. => sono andato/andata
+3. Mentre ___ (dormire), ___ (suonare) il telefono. => dormivo, è suonato
+4. ___ (fare) caldo, quindi ___ (andare) al mare. (noi) => Faceva, siamo andati
+5. Ogni estate ___ (passare) un mese in Sicilia. (noi) => passavamo
+6. ___ (abitare) a Londra per cinque anni. (io) => Ho abitato
+7. Non ___ (uscire) perché ___ (essere) stanca. (io) => sono uscita, ero
+8. Cosa ___ (fare) quando ti ___ (chiamare)? (tu / io) => facevi, ho chiamato
+9. ___ (essere) le dieci quando ___ (arrivare) il treno. => Erano, è arrivato
+10. Non ___ (sapere) che il museo ___ (essere) chiuso. (io) => sapevo, era
+
+@@ ex Translate | Write in Italian.
+1. When I was a child, I lived by the sea. => Quando ero bambino/bambina, abitavo al mare.
+2. It was cold and it was raining. => Faceva freddo e pioveva.
+3. I used to smoke. => Prima fumavo. / Fumavo.
+4. While I was cooking, the phone rang. => Mentre cucinavo, è suonato il telefono.
+5. I was tired, so I stayed at home. => Ero stanco/stanca, quindi sono rimasto/rimasta a casa.
+6. What were you doing? (inf.) => Cosa facevi?
+7. I didn't know! => Non lo sapevo!
+8. I'd like (polite) a coffee and a croissant. => Volevo un caffè e un cornetto.
+9. What was it like? – It was beautiful! => Com'era? – Era bellissimo!
+10. I met Marco in Rome. => Ho conosciuto Marco a Roma.
+11. I was supposed to leave today. => Dovevo partire oggi.
+12. There were lots of tourists. => C'erano tanti turisti.
+13. Every Sunday we used to eat at Grandma's. => Ogni domenica mangiavamo dalla nonna.
+14. What was that bar called? => Come si chiamava quel bar?
+15. I was 20 when I came to Italy. => Avevo vent'anni quando sono venuto/venuta in Italia.
+
+@@ mission
+- Use [[Volevo…]] to order in every shop this week.
+- Ask an older Italian [[Com'era questa città una volta?]] and listen for imperfetto forms.
+- Tell someone what your life was like at age 10: where you lived, what you did every summer, what you liked.
+- Tell a short story out loud (3–4 sentences) about something that happened this week: scene in imperfetto, events in passato prossimo.
+- React with [[Ah, non lo sapevo!]] when someone tells you something new.
+
+@@ vocab
+v A2 | suonare | to ring; to play (instrument) |
+v A2 | giocare | to play (games, sport) | giocare a calcio
+v A2 | cominciare | to begin, to start |
+v A2 | piovere | to rain | piove
+v A2 | nevicare | to snow |
+v A2 | passare | to spend (time); to pass by |
+v B1 | tradurre | to translate | traducevo, tradotto
+n A2 | il bambino / la bambina | child, little boy / girl |
+n A2 | la campagna | countryside |
+n A2 | il panino | sandwich, roll |
+n A2 | l'informazione (f) | (piece of) information |
+n A2 | la pioggia | rain |
+n A2 | il sole | sun |
+n A2 | la neve | snow |
+n A2 | il vento | wind |
+n A2 | il tempo | weather; time |
+n A2 | l'infanzia (f) | childhood |
+n A2 | il paese | village; country |
+adj A2 | piccolo | little; young (as a child) | da piccolo
+adj A2 | nuvoloso | cloudy |
+adj A2 | soleggiato | sunny |
+adv A2 | prima | before; previously |
+adv A2 | così | so; like this; thus |
+adv A2 | quindi | so, therefore |
+adv A2 | all'improvviso | suddenly |
+adv A2 | tutti i giorni | every day |
+fn A2 | mentre | while |
+fn A2 | perché | because |
+fn A2 | quando | when |
+ph A2 | da bambino / da piccolo | as a child |
+ph A2 | una volta | once; back then |
+ph A2 | Com'era? | What was it like? |
+ph A2 | Volevo… | I'd like… (polite) |
+ph A2 | Non lo sapevo! | I didn't know! |
+ph A2 | Fa bel tempo / brutto tempo. | The weather's good / bad. |
+ph B1 | C'era una volta… | Once upon a time… |
+ph B1 | a un certo punto | at some point |
+ph B1 | ai miei tempi | in my day |

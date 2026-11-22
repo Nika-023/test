@@ -1,0 +1,187 @@
+TITLE: Daily Routine (Reflexive Verbs)
+LEVEL: A2
+GOAL: Verbs with mi/ti/si · describe your day · reflexives in the past · "each other"
+
+## Reflexive verbs: the action comes back to you
+
+The infinitive ends in **-si**: *alzarsi* (to get up), *lavarsi* (to wash), *chiamarsi* (to be called). Put a **reflexive pronoun** before the verb:
+
+| | alzarsi | mettersi | vestirsi |
+|---|---|---|---|
+| io | **mi** alzo | **mi** metto | **mi** vesto |
+| tu | **ti** alzi | **ti** metti | **ti** vesti |
+| lui / lei / Lei | **si** alza | **si** mette | **si** veste |
+| noi | **ci** alziamo | **ci** mettiamo | **ci** vestiamo |
+| voi | **vi** alzate | **vi** mettete | **vi** vestite |
+| loro | **si** alzano | **si** mettono | **si** vestono |
+
+[[Mi sveglio alle sette ma mi alzo alle sette e mezza.]]
+
+Many verbs are reflexive in Italian but not in English: *svegliarsi* (wake up), *addormentarsi* (fall asleep), *sentirsi* (feel), *sbrigarsi* (hurry up), *fermarsi* (stop), *ricordarsi* (remember), *dimenticarsi* (forget), *sposarsi* (get married), *trasferirsi* (move house), *arrabbiarsi* (get angry), *divertirsi* (have fun), *annoiarsi* (get bored), *innamorarsi* (fall in love), *preoccuparsi* (worry), *riposarsi* (rest), *rilassarsi* (relax), *trovarsi* (be located / get on).
+
+## With an infinitive
+
+The pronoun can go **before the modal** or **attached to the infinitive** (drop the final *-e*). Same meaning:
+
+[[Mi devo alzare presto.]] = [[Devo alzarmi presto.]]
+[[Ti vuoi sedere?]] = [[Vuoi sederti?]]
+
+The pronoun must match the person: *devo alzar**mi***, *devi alzar**ti***, *dobbiamo alzar**ci***.
+
+## In the past: always *essere*
+
+All reflexive verbs use **essere**, so the participle **agrees**:
+
+[[Mi sono svegliato tardi.]] (man) · [[Mi sono svegliata tardi.]] (woman)
+[[Ci siamo divertiti molto.]] · [[Si sono sposati l'anno scorso.]]
+
+Negative: **non** before the pronoun: [[Non mi sono ricordato.]] · [[Non ti preoccupare!]]
+
+## "Each other"
+
+Plural reflexive = **each other**: [[Ci vediamo domani.]] (We'll see each other tomorrow.) · [[Si conoscono da anni.]] (They've known each other for years.) · [[Ci sentiamo!]] (We'll talk / call each other!)
+
+## Body parts and clothes: no possessive
+
+With reflexive verbs, use **the article**, not *mio*: [[Mi lavo i denti.]] (I brush *my* teeth) · [[Mi metto la giacca.]] · [[Si è rotto il braccio.]] (He broke his arm.)
+
+## A day in Italian
+
+| | |
+|---|---|
+| [[Mi sveglio alle sette.]] | I wake up at 7 |
+| [[Mi alzo e mi faccio la doccia.]] | I get up and have a shower |
+| [[Mi vesto e faccio colazione.]] | I get dressed and have breakfast |
+| [[Esco di casa alle otto e mezza.]] | I leave the house at 8:30 |
+| [[Arrivo in ufficio alle nove.]] | I get to the office at 9 |
+| [[Mi fermo per pranzo all'una.]] | I stop for lunch at 1 |
+| [[Torno a casa verso le sei.]] | I get home around 6 |
+| [[Mi riposo un po'.]] | I rest a bit |
+| [[Ceno, poi mi rilasso davanti alla TV.]] | I have dinner, then relax in front of the TV |
+| [[Mi addormento verso mezzanotte.]] | I fall asleep around midnight |
+
+@@ examples
+A che ora ti svegli di solito? | What time do you usually wake up?
+Mi chiamo Sara, e tu come ti chiami? | My name is Sara, and what's yours?
+Come ti senti oggi? – Mi sento meglio. | How do you feel today? – I feel better.
+Sbrigati, il treno parte! | Hurry up, the train is leaving!
+Ci siamo divertiti un sacco alla festa. | We had a great time at the party.
+Mi sono dimenticato le chiavi a casa. | I forgot my keys at home.
+Non ti preoccupare, è tutto a posto. | Don't worry, everything's fine.
+Dove si trova la stazione? | Where is the station (located)?
+Mi sono trasferito a Bologna a settembre. | I moved to Bologna in September.
+Si sono conosciuti a Roma. | They met in Rome.
+Devo ricordarmi di comprare il latte. | I have to remember to buy milk.
+Mia sorella si sposa a giugno. | My sister's getting married in June.
+Mi metto il cappotto, fa freddo. | I'm putting my coat on, it's cold.
+Ci sentiamo stasera! | Talk tonight! (we'll call/text each other)
+
+@@ native
+- [[Ci sentiamo!]] = "Talk soon!" (phone/text). [[Ci vediamo!]] = "See you!" Both end most conversations.
+- [[Non ti preoccupare!]] / [[Non si preoccupi!]] (formal) = Don't worry!
+- [[Mi sono perso.]] = I got lost. · [[Mi sono addormentato.]] = I fell asleep / overslept.
+- [[Mi annoio.]] = I'm bored. [[Ci siamo divertiti!]] = We had fun!
+- [[Fermati!]] = Stop! · [[Calmati!]] = Calm down! · [[Sbrigati!]] = Hurry up!
+- [[Mi arrangio.]] = I'll manage / get by. Very Italian attitude word.
+- [[Me la cavo.]] = I get by (e.g. in a language): [[Con l'italiano me la cavo.]] Use this one about yourself!
+- [[Mi rendo conto.]] = I realise / I understand (B1 favourite).
+
+@@ ex Present tense | Write the reflexive verb in the present.
+1. Io ___ alle sette. (svegliarsi) => mi sveglio
+2. Tu come ___? (chiamarsi) => ti chiami
+3. Lei ___ sempre in ritardo. (alzarsi) => si alza
+4. Noi ___ in Spagna. (trasferirsi) => ci trasferiamo
+5. Voi ___ alla festa? (divertirsi) => vi divertite
+6. Loro ___ a maggio. (sposarsi) => si sposano
+7. Io non ___ bene. (sentirsi) => mi sento
+8. Tu ___ sempre! (preoccuparsi) => ti preoccupi
+
+@@ ex Past tense | Write the passato prossimo. Make the participle agree.
+1. Io (m.) ___ tardi. (svegliarsi) => mi sono svegliato
+2. Maria ___ molto. (divertirsi) => si è divertita
+3. Noi (m.) ___ a Roma. (conoscersi) => ci siamo conosciuti
+4. Tu (f.) ___ ? (perdersi) => ti sei persa
+5. Loro (f.) ___ alla festa. (annoiarsi) => si sono annoiate
+6. Io (f.) ___ le chiavi. (dimenticarsi) => mi sono dimenticata
+7. Lui ___ il braccio. (rompersi) => si è rotto
+8. Voi (m.) ___ bene? (riposarsi) => vi siete riposati
+
+@@ ex Translate | Write in Italian.
+1. I wake up at seven and get up at half past seven. => Mi sveglio alle sette e mi alzo alle sette e mezza.
+2. What's your name? (inf.) => Come ti chiami?
+3. Hurry up! (inf.) => Sbrigati!
+4. Don't worry! (formal) => Non si preoccupi!
+5. We had a lot of fun. => Ci siamo divertiti molto.
+6. I forgot. (man) => Mi sono dimenticato.
+7. I have to get up early tomorrow. => Domani devo alzarmi presto. / Domani mi devo alzare presto.
+8. Where is the museum located? => Dove si trova il museo?
+9. They met in Florence. => Si sono conosciuti a Firenze.
+10. I don't feel well. => Non mi sento bene.
+11. I brush my teeth. => Mi lavo i denti.
+12. Talk soon! => Ci sentiamo!
+13. I got lost. (woman) => Mi sono persa.
+14. I get by in Italian. => Con l'italiano me la cavo.
+15. She moved to Milan last year. => Si è trasferita a Milano l'anno scorso.
+
+@@ mission
+- Tonight, narrate your whole day out loud in the past using at least 5 reflexive verbs: *Mi sono svegliato…, mi sono vestito…*
+- Tomorrow, narrate it in the present **while** you're doing it: *Mi alzo… mi faccio la doccia…*
+- End a conversation or a text with [[Ci sentiamo!]]
+- When someone compliments your Italian, answer [[Grazie, me la cavo!]]
+- Ask someone [[Dove si trova…?]] instead of *Dov'è…?*
+
+@@ vocab
+v A2 | svegliarsi | to wake up |
+v A2 | alzarsi | to get up |
+v A2 | lavarsi | to wash (oneself) | lavarsi i denti = brush teeth
+v A2 | vestirsi | to get dressed |
+v A2 | mettersi | to put on (clothes) | messo
+v A2 | farsi la doccia | to have a shower |
+v A2 | addormentarsi | to fall asleep |
+v A2 | sentirsi | to feel |
+v A2 | sbrigarsi | to hurry up |
+v A2 | fermarsi | to stop |
+v A2 | ricordarsi (di) | to remember |
+v A2 | dimenticarsi (di) | to forget |
+v A2 | sposarsi | to get married |
+v A2 | trasferirsi | to move (house, city) | mi trasferisco
+v A2 | divertirsi | to have fun |
+v A2 | annoiarsi | to get bored |
+v A2 | riposarsi | to rest |
+v A2 | rilassarsi | to relax |
+v A2 | perdersi | to get lost |
+v A2 | trovarsi | to be located; to get on | si trova
+v A2 | conoscersi | to meet (first time); know each other |
+v A2 | sentirsi (con qn) | to talk/call each other |
+v B1 | arrabbiarsi | to get angry |
+v B1 | innamorarsi (di) | to fall in love (with) |
+v B1 | calmarsi | to calm down |
+v B1 | arrangiarsi | to get by, to manage |
+v B1 | cavarsela | to get by | me la cavo
+v B1 | rendersi conto | to realise | reso
+n A2 | lo spazzolino | toothbrush |
+n A2 | il dentifricio | toothpaste |
+n A2 | l'asciugamano (m) | towel |
+n A2 | il sapone | soap |
+n A2 | il cappotto | coat |
+n A2 | la camicia | shirt |
+n A2 | il vestito | dress; suit |
+n A2 | il braccio | arm | pl. le braccia (irregular!)
+n A2 | la gamba | leg |
+n A2 | la TV / la televisione | TV |
+n A2 | la sveglia | alarm clock |
+adj A2 | puntuale | punctual, on time |
+adv A2 | di solito | usually |
+adv A2 | meglio | better |
+adv A2 | peggio | worse |
+adv A2 | un po' | a bit |
+ph A2 | Ci sentiamo! | Talk soon! |
+ph A2 | Non ti preoccupare! | Don't worry! | form. Non si preoccupi!
+ph A2 | Sbrigati! | Hurry up! |
+ph A2 | Mi sono perso/persa. | I got lost. |
+ph A2 | Mi annoio. | I'm bored. |
+ph A2 | è tutto a posto | everything's fine |
+ph A2 | uscire di casa | to leave the house |
+ph B1 | Me la cavo. | I get by. |
+ph B1 | Mi rendo conto. | I realise. I understand. |
+ph B1 | Calmati! | Calm down! |

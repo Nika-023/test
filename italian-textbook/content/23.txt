@@ -1,0 +1,165 @@
+TITLE: Before That, and Would Have
+LEVEL: B1
+GOAL: Trapassato prossimo (had done) · past conditional (would have done) · "he said he would…"
+
+## Trapassato prossimo: "had done"
+
+**Imperfetto of avere/essere + participle.** Same choice of auxiliary and same agreement rules as the passato prossimo:
+
+| | mangiare | andare |
+|---|---|---|
+| io | **avevo** mangiato | **ero** andato/a |
+| tu | avevi mangiato | eri andato/a |
+| lui/lei | aveva mangiato | era andato/a |
+| noi | avevamo mangiato | eravamo andati/e |
+| voi | avevate mangiato | eravate andati/e |
+| loro | avevano mangiato | erano andati/e |
+
+Use it for an action that happened **before another past action**:
+
+[[Quando sono arrivato alla stazione, il treno era già partito.]] (When I got to the station, the train had already left.)
+[[Non ero mai stato in Italia prima.]] (I had never been to Italy before.)
+[[Mi ha detto che aveva perso il lavoro.]] (He told me he had lost his job.)
+
+## Past conditional: "would have done"
+
+**Conditional of avere/essere + participle**:
+
+| | fare | venire |
+|---|---|---|
+| io | **avrei** fatto | **sarei** venuto/a |
+| tu | avresti fatto | saresti venuto/a |
+| lui/lei | avrebbe fatto | sarebbe venuto/a |
+| noi | avremmo fatto | saremmo venuti/e |
+| voi | avreste fatto | sareste venuti/e |
+| loro | avrebbero fatto | sarebbero venuti/e |
+
+| Use | Example |
+|---|---|
+| **Would have** (didn't happen) | [[Sarei venuto, ma ero malato.]] |
+| **Should have / could have** | [[Avrei dovuto dirtelo.]] · [[Avresti potuto chiamarmi!]] |
+| **Wanted to (but didn't)** | [[Avrei voluto restare di più.]] |
+| **Would love to have** | [[Mi sarebbe piaciuto vederlo.]] |
+
+## The future in the past: "said he would…"
+
+⚠ Italian uses the **past conditional** where English uses "would":
+
+[[Ha detto che sarebbe venuto.]] = He said he **would come**. (Not *verrebbe*!)
+[[Sapevo che avresti capito.]] = I knew you **would understand**.
+[[Mi aveva promesso che mi avrebbe chiamato.]] = He had promised me he'd call me.
+
+> Any "would" that's a **future seen from the past** = *avrei / sarei* + participle. Italians feel *verrebbe* there as wrong.
+
+## Reported speech (basic)
+
+When reporting what someone said in the past, tenses shift back:
+
+| Direct | Reported (*Ha detto che…*) |
+|---|---|
+| present: *"Sono stanco."* | imperfetto: [[Ha detto che era stanco.]] |
+| passato prossimo: *"Ho finito."* | trapassato: [[Ha detto che aveva finito.]] |
+| future: *"Verrò."* | past conditional: [[Ha detto che sarebbe venuto.]] |
+
+@@ examples
+Quando sono arrivato, la festa era già finita. | When I arrived, the party had already ended.
+Non avevo mai mangiato una pizza così buona. | I had never eaten such a good pizza.
+Ho perso il portafoglio che mi avevi regalato. | I lost the wallet you had given me.
+Era stanca perché non aveva dormito. | She was tired because she hadn't slept.
+Sarei venuto volentieri, ma avevo da fare. | I would gladly have come, but I had things to do.
+Avrei dovuto prenotare prima. | I should have booked earlier.
+Avresti potuto dirmelo! | You could have told me!
+Avrei voluto restare un'altra settimana. | I would have liked to stay another week.
+Mi sarebbe piaciuto conoscere i tuoi genitori. | I would have liked to meet your parents.
+Ha detto che sarebbe arrivato alle otto. | He said he would arrive at eight.
+Pensavo che avresti capito. | I thought you would understand.
+Ci ha detto che aveva già visto il film. | He told us he had already seen the film.
+Al posto tuo, avrei detto di no. | If I were you, I would have said no.
+Chi l'avrebbe mai detto? | Who would have thought?
+
+@@ native
+- [[Chi l'avrebbe mai detto!]] = Who would have thought!
+- [[Te l'avevo detto!]] = I told you so! (trapassato: very natural here)
+- [[Avrei dovuto saperlo.]] = I should have known.
+- [[Non l'avrei mai detto.]] = I'd never have guessed.
+- [[Avevo da fare.]] = I had things to do. (*avere da fare* = to be busy)
+- [[Come avevo detto…]] = As I'd said…
+- [[Ah, non avevo capito!]] = Oh, I hadn't understood! (polite way to admit you missed something)
+- [[Ci sarei rimasto male.]] = I would have been hurt/disappointed.
+
+@@ ex Trapassato prossimo | Write the trapassato prossimo.
+1. io (mangiare) => avevo mangiato
+2. lei (partire) => era partita
+3. noi (vedere) => avevamo visto
+4. loro (arrivare, m.) => erano arrivati
+5. tu (dire) => avevi detto
+6. voi (finire) => avevate finito
+7. io (essere, f.) => ero stata
+8. lui (prendere) => aveva preso
+
+@@ ex Past conditional | Write the past conditional.
+1. io (venire, m.) => sarei venuto
+2. tu (dovere + dire) => avresti dovuto dire
+3. lui (fare) => avrebbe fatto
+4. noi (andare, m.) => saremmo andati
+5. loro (potere + chiamare) => avrebbero potuto chiamare
+6. io (volere + restare) => avrei voluto restare
+7. lei (arrivare) => sarebbe arrivata
+8. voi (capire) => avreste capito
+
+@@ ex Report it | Rewrite in reported speech: *Ha detto che…*
+1. Marco: "Sono stanco." => Ha detto che era stanco.
+2. Anna: "Ho perso il treno." => Ha detto che aveva perso il treno.
+3. Luca: "Verrò domani." => Ha detto che sarebbe venuto il giorno dopo.
+4. Giulia: "Abito a Roma." => Ha detto che abitava a Roma.
+5. Paolo: "Ti chiamerò." => Ha detto che mi avrebbe chiamato.
+6. Sara: "Non ho mai visto Venezia." => Ha detto che non aveva mai visto Venezia.
+
+@@ ex Translate | Write in Italian.
+1. When I arrived, the train had already left. => Quando sono arrivato/arrivata, il treno era già partito.
+2. I had never been to Rome before. => Non ero mai stato/stata a Roma prima.
+3. I should have booked. => Avrei dovuto prenotare.
+4. You could have told me! (inf.) => Avresti potuto dirmelo!
+5. I would have come, but I was ill. => Sarei venuto/venuta, ma ero malato/malata.
+6. I would have liked to stay longer. => Avrei voluto restare di più. / Mi sarebbe piaciuto restare di più.
+7. He said he would call. => Ha detto che avrebbe chiamato.
+8. I knew you would understand. (inf.) => Sapevo che avresti capito.
+9. She told me she had lost her keys. => Mi ha detto che aveva perso le chiavi.
+10. Who would have thought! => Chi l'avrebbe mai detto!
+11. I should have known. => Avrei dovuto saperlo.
+12. I had things to do. => Avevo da fare.
+13. They had already eaten. => Avevano già mangiato.
+14. If I were you, I would have said no. => Al posto tuo, avrei detto di no.
+15. Oh, I hadn't understood! => Ah, non avevo capito!
+
+@@ mission
+- Tell someone one thing you'd *never done before* coming to Italy: [[Non avevo mai… prima di venire in Italia.]]
+- Tell someone one thing you *should have done* this week: [[Avrei dovuto…]]
+- Report a conversation you had today to someone else: *Il barista mi ha detto che…*
+- Say [[Avrei voluto…]] about something you missed (a museum, a train, a party).
+- Write 3 regrets about your trip so far (light ones!) using *avrei dovuto / avrei potuto*.
+
+@@ vocab
+v B1 | avere da fare | to be busy, have things to do |
+v B1 | rimanerci male | to be hurt, disappointed | ci sono rimasto male
+v B1 | rendersi conto | to realise |
+v B1 | riferire | to report, to pass on | riferisco
+v B1 | raccontare | to tell (a story) |
+v B1 | rinunciare (a) | to give up (on) |
+v B1 | pentirsi | to regret, repent | mi pento
+n B1 | il rimpianto | regret |
+n B1 | l'occasione (f) | opportunity; occasion |
+n B1 | la scelta | choice |
+n B1 | l'errore (m) | mistake, error |
+adj B1 | pentito | regretful |
+adv B1 | prima | before, earlier |
+adv B1 | il giorno dopo | the next day |
+adv B1 | il giorno prima | the day before |
+ph B1 | Chi l'avrebbe mai detto! | Who would have thought! |
+ph B1 | Avrei dovuto… | I should have… |
+ph B1 | Avresti potuto… | You could have… |
+ph B1 | Avrei voluto… | I would have liked to… |
+ph B1 | Non l'avrei mai detto. | I'd never have guessed. |
+ph B1 | Ha detto che sarebbe… | He said he would… |
+ph B1 | Come avevo detto… | As I'd said… |
+ph B1 | Non avevo capito. | I hadn't understood. |

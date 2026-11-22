@@ -86,6 +86,37 @@ def parse_chapter(path):
     return ch
 
 
+def parse_wordbank():
+    themes, cur = [], None
+    for ln in (CONTENT / "wordbank.txt").read_text(encoding="utf-8").splitlines():
+        if ln.startswith("## "):
+            cur = {"name": ln[3:].strip(), "vocab": []}
+            themes.append(cur)
+            continue
+        if not ln.strip():
+            continue
+        parts = [x.strip() for x in ln.split("|")]
+        tl = parts[0].split()
+        assert len(tl) == 2 and tl[0] in TYPE_NAME and tl[1] in LEVELS, f"wordbank: bad line {ln!r}"
+        cur["vocab"].append({"type": tl[0], "level": tl[1], "it": parts[1], "en": parts[2],
+                             "note": parts[3] if len(parts) > 3 else "", "ch": "WB"})
+    return themes
+
+
+def render_wordbank(themes):
+    out = [f"<section class='backmatter wordbank' id='wordbank'><h1 class='bm'>Word Bank by Theme</h1>"
+           f"<p class='instr'>Extra everyday words that didn't fit a grammar chapter, grouped by <b>theme</b>, then <b>type</b>, then <b>level</b>. "
+           f"Learn the theme you need this week (moving flat? → Home; doctor? → Body &amp; health). {SPK} listen to every word.</p>"]
+    for t in themes:
+        out.append(f"<h2 class='wbtheme'>{esc(t['name'])} <span class='cnt'>{len(t['vocab'])}</span></h2>")
+        for ty, name in TYPES:
+            es = sorted([e for e in t["vocab"] if e["type"] == ty], key=lambda e: LEVELS.index(e["level"]))
+            if es:
+                out.append(f"<h4 class='vtype'>{name} <span class='cnt'>{len(es)}</span></h4>{vocab_table(es)}")
+    out.append("</section>")
+    return "".join(out)
+
+
 def render_examples(lines):
     rows = []
     for ln in lines:
@@ -120,7 +151,7 @@ def vocab_table(entries, show_ch=False, show_level=True):
     rows = []
     for e in entries:
         lvl = f"<span class='lv lv-{e['level']}'>{e['level']}</span>" if show_level else ""
-        chc = f"<span class='chref'>ch.{e['ch']}</span>" if show_ch else ""
+        chc = f"<span class='chref'>{'ch.' + str(e['ch']) if e['ch'] != 'WB' else 'WB'}</span>" if show_ch else ""
         note = f"<span class='note'>{esc(e['note'])}</span>" if e["note"] else ""
         rows.append(f"<div class='vr'>{lvl}<span class='vit'>{it(esc(e['it']))}</span>"
                     f"<span class='ven'>{esc(e['en'])}{note}</span>{chc}</div>")
@@ -176,13 +207,11 @@ def render_key(chapters):
     return "".join(out)
 
 
-def master_vocab(chapters):
+def master_vocab(chapters, themes=()):
     seen, allv = set(), []
-    for ch in chapters:
-        for e in ch["vocab"]:
-            k = e["it"].lower()
-            if k in seen:
-                continue
+    for e in [e for ch in chapters for e in ch["vocab"]] + [e for t in themes for e in t["vocab"]]:
+        k = e["it"].lower()
+        if k not in seen:
             seen.add(k)
             allv.append(e)
     return allv
@@ -191,7 +220,7 @@ def master_vocab(chapters):
 def render_master(allv):
     out = ["<section class='backmatter' id='vocab'><h1 class='bm'>Master Vocabulary</h1>"
            f"<p class='instr'>Every word in the book, once. Sorted by <b>level</b> → <b>word type</b> → chapter order (the order you met them). "
-           f"Learn A1 first, then A2, then B1. “Ch.” = the chapter where the word appears. {SPK} = listen.</p>"
+           f"Learn A1 first, then A2, then B1. “ch.” = the chapter where the word first appears; “WB” = the Word Bank by Theme. {SPK} = listen.</p>"
            f"<p class='stats'>{len(allv)} words & expressions: "
            + " · ".join(f"{l}: {sum(1 for e in allv if e['level']==l)}" for l in LEVELS) + "</p>"]
     for l in LEVELS:
@@ -206,7 +235,8 @@ def render_master(allv):
 
 def build(page_map=None):
     chapters = [parse_chapter(p) for p in sorted(CONTENT.glob("[0-9][0-9].txt"))]
-    allv = master_vocab(chapters)
+    themes = parse_wordbank()
+    allv = master_vocab(chapters, themes)
     front = (CONTENT / "front.md").read_text(encoding="utf-8")
     appendix = (CONTENT / "appendix.md").read_text(encoding="utf-8")
     pm = page_map or {}
@@ -223,20 +253,23 @@ def build(page_map=None):
             last = ch["level"]
         toc_rows.append(f"<tr><td class='tn'>{ch['num']}</td><td><a href='#ch{ch['num']}'>{esc(ch['title'])}</a></td><td class='tp'>{pg('ch'+str(ch['num']))}</td></tr>")
     toc_rows.append("<tr class='tstage'><td colspan='3'>Back of the book</td></tr>")
-    for key, name in [("appendix", "Reference tables (basics recap, verb tables)"), ("answers", "Answer Key"),
+    for key, name in [("wordbank", "Word Bank by Theme"), ("appendix", "Reference tables (basics recap, verb tables)"), ("answers", "Answer Key"),
                       ("vocab", "Master Vocabulary (by level → type)")]:
         toc_rows.append(f"<tr><td class='tn'></td><td><a href='#{key}'>{name}</a></td><td class='tp'>{pg(key)}</td></tr>")
     toc = f"<section class='toc'><h1 class='bm'>Contents</h1><table>{''.join(toc_rows)}</table></section>"
 
     front_html = md(front).replace("🔊", SPK).replace("{{WORDCOUNT}}", str(len(allv)))
     css = (ROOT / "style.css").read_text(encoding="utf-8")
+    chapters_html = "".join(render_chapter(c) for c in chapters)
+    n_items = sum(len(k) for c in chapters for _, k in c["exercises"])
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Italiano Diretto</title><style>{css}</style></head><body>
 <section class='cover'><div class='flag'><i></i><i></i><i></i></div>
 <div class='ctitle'>Italiano<br>Diretto</div><div class='csub'>A no-fluff grammar &amp; practice book<br>from survival Italian to B1</div>
-<div class='cmeta'>26 chapters · {sum(len(k) for c in chapters for _, k in c['exercises'])} exercises with answers · {len(allv)} words by level &amp; type</div></section>
+<div class='cmeta'>26 chapters · {n_items} exercise items with answers · {len(allv)} words by level &amp; type</div></section>
 {toc}
 <section class='front'>{front_html}</section>
-{''.join(render_chapter(c) for c in chapters)}
+{chapters_html}
+{render_wordbank(themes)}
 <section class='backmatter appendix' id='appendix'><h1 class='bm'>Reference Tables</h1>{md(appendix).replace('🔊', SPK)}</section>
 {render_key(chapters)}
 {render_master(allv)}
@@ -253,7 +286,7 @@ def find_pages(pdf):
         t = page.extract_text() or ""
         for m in re.finditer(r"CHAPTER (\d\d)\n", t):
             pm.setdefault("ch" + str(int(m.group(1))), i)
-        for key, title in [("appendix", "Reference Tables"), ("answers", "Answer Key"), ("vocab", "Master Vocabulary")]:
+        for key, title in [("wordbank", "Word Bank by Theme"), ("appendix", "Reference Tables"), ("answers", "Answer Key"), ("vocab", "Master Vocabulary")]:
             if key not in pm and re.search(rf"^{title}\s*$", t, re.M) and i > 6:
                 pm[key] = i
     return pm, len(r.pages)
@@ -275,7 +308,7 @@ if __name__ == "__main__":
         w = csv.writer(f)
         for e in allv:
             back = e["en"] + (f" ({e['note']})" if e["note"] else "")
-            w.writerow([e["it"], back, f"{e['level']} {TYPE_NAME[e['type']].split(',')[0].split(' ')[0].lower()} ch{e['ch']:02d}"])
-    missing = [f"ch{c['num']}" for c in chapters if f"ch{c['num']}" not in pm] + [k for k in ("appendix", "answers", "vocab") if k not in pm]
+            w.writerow([e["it"], back, f"{e['level']} {e['type']} " + (f"ch{e['ch']:02d}" if e['ch'] != 'WB' else "wordbank")])
+    missing = [f"ch{c['num']}" for c in chapters if f"ch{c['num']}" not in pm] + [k for k in ("wordbank", "appendix", "answers", "vocab") if k not in pm]
     print(f"pages={n} words={len(allv)} chapters={len(chapters)} missing_pages={missing}")
     print(json.dumps({lv: sum(1 for e in allv if e['level'] == lv) for lv in LEVELS}))

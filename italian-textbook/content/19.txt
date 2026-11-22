@@ -1,0 +1,148 @@
+TITLE: Double Pronouns
+LEVEL: B1
+GOAL: me lo, te la, glielo · pronominal verbs (andarsene, farcela, cavarsela…)
+
+## Two pronouns together
+
+When an **indirect** pronoun (to me, to him…) meets a **direct** one (it, them) or **ne**, the indirect comes first and changes form:
+**mi → me, ti → te, ci → ce, vi → ve, si → se**, and **gli / le → glie-** (joined into one word).
+
+| | + lo | + la | + li | + le | + ne |
+|---|---|---|---|---|---|
+| mi | **me lo** | me la | me li | me le | **me ne** |
+| ti | **te lo** | te la | te li | te le | te ne |
+| gli / le / Le | **glielo** | gliela | glieli | gliele | **gliene** |
+| ci | ce lo | ce la | ce li | ce le | ce ne |
+| vi | ve lo | ve la | ve li | ve le | ve ne |
+| si (reflexive) | se lo | se la | se li | se le | se ne |
+
+[[Me lo dai?]] (Will you give it to me?) · [[Te lo dico dopo.]] (I'll tell you later.) · [[Glielo porto subito.]] (I'll bring it to you/him/her right away.) · [[Ce ne sono tre.]] (There are three of them.)
+
+> **glielo** = it to him / it to her / it to you (formal) / it to them. The context tells you which.
+
+## Position: same rules as single pronouns
+
+- Before a conjugated verb: [[Te lo spiego.]]
+- Attached to infinitive / imperative / gerund as **one word**: [[Puoi spiegarmelo?]] · [[Dammelo!]] · [[Diglielo!]] · [[Mandamela!]]
+- In the past, the participle **agrees with lo/la/li/le**: [[Te l'ho detto!]] · [[Gliel'ho data.]] (la chiave) · [[Me li ha regalati.]]
+- With reflexive verbs: [[Mi lavo le mani → Me le lavo.]] · [[Si è messo la giacca → Se l'è messa.]]
+
+## Pronominal verbs: fixed combos with a special meaning
+
+These are **separate vocabulary items**. Learn them as whole verbs:
+
+| Verb | Meaning | Present | Past |
+|---|---|---|---|
+| **andarsene** | to leave, go away | [[Me ne vado.]] | [[Se n'è andato.]] |
+| **farcela** | to manage, make it | [[Ce la faccio.]] | [[Ce l'ho fatta!]] |
+| **cavarsela** | to get by | [[Me la cavo.]] | [[Me la sono cavata.]] |
+| **fregarsene** (slang) | not to care | [[Me ne frego.]] / [[Chi se ne frega?]] | |
+| **prendersela** | to take offence, get upset | [[Non te la prendere!]] | [[Se l'è presa.]] |
+| **godersela** | to enjoy it | [[Godetevela!]] | |
+| **sentirsela** | to feel up to | [[Non me la sento.]] | |
+| **avercela con** qn | to have it in for, be angry at | [[Ce l'hai con me?]] | |
+| **intendersene** | to know a lot about | [[Me ne intendo.]] | |
+| **accorgersi di** | to notice → *accorgersene* | [[Non me ne sono accorto.]] | |
+| **metterci** | to take (time) | [[Ci metto un'ora.]] | |
+| **smetterla** | to stop it | [[Smettila!]] | |
+
+@@ examples
+Mi passi il sale? – Sì, te lo passo subito. | Can you pass me the salt? – Sure, here you go.
+Hai detto a Marco della festa? – Sì, gliel'ho detto ieri. | Did you tell Marco about the party? – Yes, I told him yesterday.
+Quando mi restituisci il libro? – Te lo porto domani. | When are you giving the book back? – I'll bring it tomorrow.
+Me lo puoi ripetere? | Can you repeat it for me?
+Il conto? Glielo porto subito, signora. | The bill? I'll bring it right away, madam.
+Te l'avevo detto! | I told you so!
+Quanti biglietti ci sono? – Ce ne sono ancora due. | How many tickets are there? – There are still two.
+È tardi, me ne vado. | It's late, I'm off.
+Ce l'hai fatta? – Sì, ce l'ho fatta! | Did you make it? – Yes, I made it!
+Non te la prendere, scherzavo. | Don't get upset, I was joking.
+Oggi non me la sento di uscire. | I don't feel up to going out today.
+Si è dimenticato le chiavi? – Sì, se le è dimenticate. | Did he forget his keys? – Yes, he forgot them.
+Mi sono accorto che non avevo il portafoglio. | I noticed I didn't have my wallet.
+Me lo sento. | I've got a feeling about it.
+
+@@ native
+- [[Te l'avevo detto!]] = I told you so!
+- [[Ma chi te l'ha detto?]] = Who told you that?
+- [[Me ne vado.]] / [[Andiamocene!]] = I'm off / Let's get out of here!
+- [[Me lo immaginavo.]] = I thought so / I guessed as much.
+- [[Non me ne parlare!]] = Don't get me started!
+- [[Me ne frego.]] / [[Chi se ne frega?]] = I don't care / Who cares? (casual, slightly rude)
+- [[Me lo sento.]] = I have a feeling (about it). [[Me la sono vista brutta.]] = That was a close call.
+- [[Ce la puoi fare!]] = You can do it!
+
+@@ ex Combine | Replace the words in bold with double pronouns.
+1. Do **il libro a te**. => Te lo do.
+2. Mandi **la foto a me**? => Me la mandi?
+3. Porto **i biglietti a Marco**. => Glieli porto.
+4. Dico **la verità a Anna**. => Gliela dico.
+5. Spiego **le regole a voi**. => Ve le spiego.
+6. Ci porta **il conto**? => Ce lo porta?
+7. Ho dato **le chiavi a lui**. => Gliele ho date.
+8. Mi ha regalato **questi fiori**. => Me li ha regalati.
+
+@@ ex Attach | Rewrite with the pronouns attached.
+1. Me lo puoi dire? => Puoi dirmelo?
+2. Te la devo dare. => Devo dartela.
+3. (dare + me + lo, tu imperative) => Dammelo!
+4. (dire + gli + lo, tu imperative) => Diglielo!
+5. (mandare + me + la, tu imperative) => Mandamela!
+6. Glielo voglio spiegare. => Voglio spiegarglielo.
+
+@@ ex Translate | Write in Italian.
+1. I'll tell you later. (inf.) => Te lo dico dopo.
+2. Can you give it to me? (inf., il libro) => Me lo dai? / Puoi darmelo?
+3. I told him. (it = la cosa) => Gliel'ho detto.
+4. I told you so! (inf.) => Te l'avevo detto!
+5. I'll bring it to you right away. (formal, il caffè) => Glielo porto subito.
+6. There are three of them. => Ce ne sono tre.
+7. I'm off. => Me ne vado.
+8. We made it! => Ce l'abbiamo fatta!
+9. Don't get upset! (inf.) => Non te la prendere!
+10. I don't feel up to it. => Non me la sento.
+11. Who told you? (inf.) => Chi te l'ha detto?
+12. I didn't notice. (man) => Non me ne sono accorto.
+13. Give it to me! (inf., la penna) => Dammela!
+14. You can do it! (inf.) => Ce la puoi fare!
+15. I thought so. => Me lo immaginavo.
+
+@@ mission
+- When someone asks you to pass something at the table, answer [[Te lo passo!]] / [[Glielo passo!]]
+- Leave a gathering with [[Bene, io me ne vado. Ci vediamo!]]
+- When you finish a tough task, say [[Ce l'ho fatta!]]
+- Next time someone says something you predicted: [[Te l'avevo detto!]] (smile).
+- Write 5 sentences about things you gave or told people this week, then replace the objects with double pronouns.
+
+@@ vocab
+v B1 | passare | to pass, to hand |
+v B1 | restituire | to give back | restituisco
+v B1 | immaginare | to imagine |
+v B1 | scherzare | to joke |
+v B1 | accorgersi (di) | to notice | accorto (ess.)
+v B1 | andarsene | to leave, go away | me ne vado
+v B1 | farcela | to manage, to make it | ce l'ho fatta
+v B1 | cavarsela | to get by | me la cavo
+v B1 | fregarsene | not to care (slang) | me ne frego
+v B1 | prendersela | to take offence, get upset | non te la prendere
+v B1 | godersela | to enjoy oneself | goditela!
+v B1 | sentirsela | to feel up to | non me la sento
+v B1 | avercela con | to be angry at |
+v B1 | intendersene di | to be an expert on |
+v B1 | smetterla | to stop it | smettila!
+n B1 | la regola | rule |
+n B1 | lo scherzo | joke, prank |
+n B1 | la barzelletta | joke (told) |
+fn B1 | me lo / te lo | it to me / it to you |
+fn B1 | glielo / gliela | it to him / her / you (form.) |
+fn B1 | ce ne / me ne | of it (there) / of it (to me) |
+ph B1 | Te l'avevo detto! | I told you so! |
+ph B1 | Me ne vado. | I'm off. |
+ph B1 | Ce l'ho fatta! | I made it! |
+ph B1 | Ce la puoi fare! | You can do it! |
+ph B1 | Non te la prendere. | Don't get upset. |
+ph B1 | Non me la sento. | I don't feel up to it. |
+ph B1 | Me lo immaginavo. | I thought so. |
+ph B1 | Chi se ne frega? | Who cares? (casual) |
+ph B1 | Non me ne parlare! | Don't get me started! |
+ph B1 | Me lo sento. | I have a feeling. |

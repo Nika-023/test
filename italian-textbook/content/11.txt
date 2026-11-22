@@ -1,0 +1,173 @@
+TITLE: It, Them, and Ne
+LEVEL: A2
+GOAL: Replace things with lo/la/li/le · the little word *ne* (of it, some) · pronouns in the past
+
+## Direct object pronouns
+
+They replace the **thing or person that receives the action** (the "it/him/her/them"):
+
+| | | example |
+|---|---|---|
+| mi | me | [[Mi senti?]] (Can you hear me?) |
+| ti | you | [[Ti chiamo dopo.]] (I'll call you later.) |
+| **lo** | him, it (m.) | [[Il caffè? Lo prendo amaro.]] |
+| **la** | her, it (f.); you (Lei) | [[La pizza? La ordino io.]] · [[La ringrazio.]] (Thank you, formal) |
+| ci | us | [[Ci accompagni?]] |
+| vi | you all | [[Vi aspetto.]] |
+| **li** | them (m. or mixed) | [[I biglietti? Li ho io.]] |
+| **le** | them (f.) | [[Le chiavi? Le cerco.]] |
+
+**Position:** before the conjugated verb, after *non*: [[Non lo so.]] · [[Non la conosco.]]
+**With an infinitive:** attached or before the modal: [[Posso vederlo?]] = [[Lo posso vedere?]]
+**lo/la → l'** before a vowel or *h*: [[L'ho visto.]] · [[L'ho comprata ieri.]]
+
+## *Lo* for whole ideas
+
+**lo** can replace a whole sentence or fact: [[Lo so.]] (I know it) · [[Non lo so.]] · [[Lo sai che…?]] (Do you know that…?) · [[Lo dico sempre!]] · [[Lo penso anch'io.]]
+
+## In the passato prossimo: agreement!
+
+With **lo, la, li, le**, the participle **agrees** with the pronoun:
+
+| | |
+|---|---|
+| [[Il film? L'ho visto.]] | *visto* (m. sing.) |
+| [[La mostra? L'ho vista.]] | *vista* (f. sing.) |
+| [[I biglietti? Li ho comprati.]] | *comprati* (m. pl.) |
+| [[Le foto? Le ho fatte io.]] | *fatte* (f. pl.) |
+
+(With *mi, ti, ci, vi* the agreement is optional; usually it's skipped.)
+
+## *Ne*: "of it", "of them", "some"
+
+**ne** replaces something introduced by a **quantity** (numbers, *molto, poco, un chilo*…) or by **di**. Italians use it constantly, and **it can't be left out**:
+
+| Question | Answer | Literally |
+|---|---|---|
+| [[Quanti figli hai?]] | [[Ne ho due.]] | I have two (of them) |
+| [[Vuoi del vino?]] | [[Sì, ne prendo un po'.]] | I'll take a bit (of it) |
+| [[Quante mele vuole?]] | [[Ne vorrei un chilo.]] | I'd like a kilo (of them) |
+| [[Hai sigarette?]] | [[No, non ne ho.]] | I don't have any |
+| [[Che ne pensi?]] | [[Ne parliamo dopo.]] | What do you think of it? / We'll talk about it later |
+
+> Without *ne*, "Ho due" sounds broken to Italians. With numbers and quantities, **always** add *ne*: *Ne ho due. Ne voglio tre. Ne ho bevuti troppi.*
+
+In the past, the participle agrees with the quantity: [[Quante birre hai bevuto? Ne ho bevute tre.]]
+
+## Ecco + pronoun
+
+[[Eccolo!]] (Here he/it is!) · [[Eccola!]] · [[Eccoli!]] · [[Eccomi!]] (Here I am!) · [[Eccoci!]]
+
+@@ examples
+Il conto? Lo porto subito. | The bill? I'll bring it right away.
+Conosci Marta? – Sì, la conosco bene. | Do you know Marta? – Yes, I know her well.
+Dove sono i biglietti? – Li ho io. | Where are the tickets? – I've got them.
+Ti chiamo stasera. | I'll call you tonight.
+Non la trovo da nessuna parte. | I can't find it anywhere. (la borsa)
+Posso provarla? | Can I try it on? (la giacca)
+Hai visto le mie chiavi? – Sì, le ho viste in cucina. | Have you seen my keys? – Yes, I saw them in the kitchen.
+Lo sai che domani è festa? | Do you know that tomorrow is a holiday?
+Quanti anni hai? – Ne ho trentacinque. | How old are you? – I'm 35.
+Vuoi un caffè? – No, grazie, ne ho già bevuti tre. | Want a coffee? – No thanks, I've already had three.
+Quanti ne vuole? – Ne prendo sei. | How many would you like? – I'll take six.
+Non ne ho idea. | I have no idea.
+Eccolo! È arrivato. | Here he is! He's arrived.
+La ringrazio, molto gentile. | Thank you (formal), very kind.
+
+@@ native
+- [[Non ne ho idea.]] = "I have no idea." The natural version (with *ne*).
+- [[Ne vale la pena.]] = "It's worth it." [[Non ne vale la pena.]] = Not worth it.
+- [[Me ne vado.]] = I'm leaving / off I go. (*andarsene*, Chapter 19.) [[Vattene!]] = Go away!
+- [[Lo so, lo so…]] = "I know, I know…" [[Lo sapevo!]] = I knew it!
+- [[L'ho fatto apposta.]] = I did it on purpose. [[Non l'ho fatto apposta!]] = I didn't mean to!
+- [[Ne ho abbastanza!]] = I've had enough!
+- [[Quanti ne abbiamo oggi?]] = What's the date today? → [[Ne abbiamo dodici.]] (It's the 12th.)
+- On the phone: [[Ti sento male.]] = The line's bad (I hear you badly). [[Mi senti?]] = Can you hear me?
+
+@@ ex Lo, la, li, le | Answer using a pronoun.
+1. Prendi il treno? – Sì, ___ prendo. => lo
+2. Conosci Giulia? – Sì, ___ conosco. => la
+3. Compri i pomodori? – Sì, ___ compro. => li
+4. Hai le chiavi? – No, non ___ ho. => le
+5. Mi chiami stasera? – Sì, ___ chiamo. => ti
+6. Bevi il vino rosso? – No, non ___ bevo. => lo
+7. Ci aspetti? – Sì, ___ aspetto. => vi
+8. Leggi queste riviste? – Sì, ___ leggo. => le
+
+@@ ex Past with agreement | Answer in the passato prossimo with a pronoun.
+1. Hai visto il film? => Sì, l'ho visto.
+2. Hai visto la partita? => Sì, l'ho vista.
+3. Hai comprato i biglietti? => Sì, li ho comprati.
+4. Hai fatto le foto? => Sì, le ho fatte.
+5. Hai chiamato Marco? => Sì, l'ho chiamato.
+6. Hai preso le chiavi? => Sì, le ho prese.
+7. Hai finito la pasta? => Sì, l'ho finita.
+8. Hai letto i messaggi? => Sì, li ho letti.
+
+@@ ex Ne | Answer using *ne*.
+1. Quanti fratelli hai? (two) => Ne ho due.
+2. Quanti caffè bevi al giorno? (three) => Ne bevo tre.
+3. Vuoi della torta? (a bit) => Sì, ne voglio un po'.
+4. Hai soldi? (none) => No, non ne ho.
+5. Quante mele vuole? (a kilo) => Ne vorrei un chilo.
+6. Quanti anni hai? (thirty) => Ne ho trenta.
+
+@@ ex Translate | Write in Italian.
+1. I don't know. => Non lo so.
+2. I'll call you tomorrow. (inf.) => Ti chiamo domani.
+3. The bill? I'll pay it. => Il conto? Lo pago io.
+4. Have you seen my phone? – Yes, I saw it on the table. => Hai visto il mio telefono? – Sì, l'ho visto sul tavolo.
+5. Can I try it on? (la maglietta) => Posso provarla?
+6. I have two (children). => Ne ho due.
+7. I have no idea. => Non ne ho idea.
+8. Thank you. (formal, with pronoun) => La ringrazio.
+9. Here it is! (il treno) => Eccolo!
+10. I bought them yesterday. (le scarpe) => Le ho comprate ieri.
+11. It's worth it. => Ne vale la pena.
+12. Do you know that the museum is closed? (inf.) => Lo sai che il museo è chiuso?
+13. Can you hear me? (inf.) => Mi senti?
+14. I didn't do it on purpose! => Non l'ho fatto apposta!
+15. How many do you want? – I'll take four. (inf.) => Quanti ne vuoi? – Ne prendo quattro.
+
+@@ mission
+- At the market, buy fruit using *ne*: [[Ne vorrei mezzo chilo.]] / [[Ne prendo quattro.]]
+- When asked how many of something you have (siblings, children, days in Italy), answer with *ne*: *Ne ho…*
+- Thank a shop assistant with [[La ringrazio!]] instead of *grazie*.
+- Look for things around the house and say where they are with pronouns: *Le chiavi? Eccole! Il telefono? Non lo trovo!*
+- Ask someone's opinion with [[Che ne pensi?]] and answer one with [[Lo penso anch'io.]]
+
+@@ vocab
+v A2 | ringraziare | to thank |
+v A2 | accompagnare | to accompany, to take (someone) |
+v A2 | pensare | to think |
+v A2 | credere | to believe |
+v A2 | conoscere | to know (person, place) |
+v A2 | portare | to bring, to take |
+v B1 | valere | to be worth | vale la pena
+v B1 | andarsene | to go away, to leave | me ne vado
+n A2 | la mela | apple |
+n A2 | la torta | cake |
+n A2 | la sigaretta | cigarette |
+n A2 | la rivista | magazine |
+n A2 | il giornale | newspaper |
+n A2 | la partita | match, game |
+n A2 | il messaggio | message |
+n A2 | la foto | photo | f., invariable: le foto
+n A2 | la pena | pain, trouble | vale la pena
+adj A2 | amaro | bitter; (coffee) without sugar |
+adv A2 | apposta | on purpose |
+fn A2 | lo / la | it, him / it, her |
+fn A2 | li / le | them (m.) / them (f.) |
+fn A2 | mi / ti / ci / vi | me / you / us / you all |
+fn A2 | ne | of it, of them, some, any |
+fn A2 | da nessuna parte | nowhere, anywhere (neg.) |
+ph A2 | Lo so. / Non lo so. | I know. / I don't know. |
+ph A2 | Lo sai che…? | Do you know that…? |
+ph A2 | Non ne ho idea. | I have no idea. |
+ph A2 | Eccolo! / Eccola! | Here he/it is! |
+ph A2 | La ringrazio. | Thank you. (formal) |
+ph A2 | Mi senti? | Can you hear me? |
+ph B1 | Ne vale la pena. | It's worth it. |
+ph B1 | Lo sapevo! | I knew it! |
+ph B1 | Ne ho abbastanza! | I've had enough! |
+ph B1 | Quanti ne abbiamo oggi? | What's the date today? |

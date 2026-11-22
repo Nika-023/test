@@ -1,0 +1,185 @@
+TITLE: To Me, To Him, To Her
+LEVEL: A2
+GOAL: Indirect object pronouns (gli, le…) · verbs like *dire, dare, chiedere, telefonare a* · stressed pronouns (*a me, con te, per lui*)
+
+## Indirect object pronouns
+
+They replace **a + person** ("to him", "for her"). You've already met them with *piacere*:
+
+| | | example |
+|---|---|---|
+| mi | to me | [[Mi dai il sale?]] (Will you pass me the salt?) |
+| ti | to you | [[Ti mando un messaggio.]] |
+| **gli** | to him | [[Gli telefono domani.]] (= telefono **a Marco**) |
+| **le** | to her; to you (Lei) | [[Le scrivo una mail.]] · [[Le posso offrire un caffè?]] |
+| ci | to us | [[Ci porta il menù?]] |
+| vi | to you all | [[Vi spiego tutto.]] |
+| **gli** | to them | [[Gli ho detto di venire.]] (spoken; formal written: *ho detto loro*) |
+
+**Same position rules** as *lo/la*: before the verb, after *non*, attached to an infinitive: [[Devo dirgli una cosa.]] = [[Gli devo dire una cosa.]]
+**No agreement** in the past: [[Le ho scritto.]] (not *scritta*)
+
+## Direct or indirect? Check the Italian verb
+
+The difference is whether the Italian verb takes **a + person**. Some don't match English:
+
+| Takes **a** (indirect: *gli, le*) | Takes direct (*lo, la*) |
+|---|---|
+| **telefonare a** qn: [[Le telefono.]] | **chiamare** qn: [[La chiamo.]] |
+| **dire a** qn: [[Gli dico la verità.]] | **aspettare** qn: [[Lo aspetto.]] |
+| **chiedere a** qn: [[Le chiedo l'indirizzo.]] | **ascoltare** qn: [[La ascolto.]] |
+| **rispondere a** qn: [[Non gli ho risposto.]] | **ringraziare** qn: [[Li ringrazio.]] |
+| **dare a** qn · **mandare a** qn · **regalare a** qn | **aiutare** qn: [[Lo aiuto.]] |
+| **spiegare a** qn · **prestare a** qn · **mostrare a** qn | **conoscere / vedere / invitare** qn |
+| **sorridere a** qn · **voler bene a** qn | **amare** qn: [[Ti amo.]] |
+
+> **Ti voglio bene** = I love you (family, friends, also partners). **Ti amo** = I love you (romantic, intense). Italians say *ti voglio bene* far more.
+
+## Stressed pronouns (after prepositions)
+
+After **a, con, per, da, di, senza, tra, su**… and for emphasis, use these:
+
+| me | te | lui | lei / Lei | noi | voi | loro |
+|---|---|---|---|---|---|---|
+
+[[Vieni con me?]] · [[Questo è per te.]] · [[Tocca a lei.]] (It's her/your turn.) · [[Parliamo di lui.]] · [[Vengo da te.]] (I'll come to your place.) · [[Senza di me.]] (*senza* + pronoun takes *di*)
+
+**For emphasis/contrast** instead of the short form: [[Ha telefonato a me, non a te!]]
+
+## *Piacere* and friends: the full picture
+
+All of these work like *piacere* (the thing is the subject; the person is indirect):
+
+| Verb | Example | Meaning |
+|---|---|---|
+| piacere | [[Gli piace il jazz.]] | He likes jazz |
+| mancare | [[Le manca casa.]] | She misses home |
+| servire | [[Ci serve una macchina.]] | We need a car |
+| interessare | [[Non mi interessa.]] | I'm not interested |
+| bastare | [[Mi bastano dieci euro.]] | 10 euros is enough for me |
+| sembrare | [[Mi sembra strano.]] | It seems strange to me |
+| fare male | [[Gli fa male il ginocchio.]] | His knee hurts |
+| dispiacere | [[Ti dispiace se apro la finestra?]] | Do you mind if I open the window? |
+| succedere | [[Cosa ti è successo?]] | What happened to you? |
+| restare | [[Mi restano due giorni.]] | I have two days left |
+
+Past tense: these all take **essere**: [[Mi è piaciuto.]] · [[Mi sono piaciute le foto.]] · [[Gli è mancata molto.]]
+
+@@ examples
+Gli ho mandato un messaggio, ma non mi ha risposto. | I sent him a message, but he didn't reply.
+Le telefono stasera. | I'll phone her tonight.
+Mi presti la penna? | Can you lend me your pen?
+Ti spiego come arrivare. | I'll explain how to get there.
+Le posso chiedere una cosa? | Can I ask you something? (formal)
+Che cosa gli regali per il compleanno? | What are you giving him for his birthday?
+Ci porta il conto, per favore? | Could you bring us the bill, please?
+Vieni con me al mercato? | Are you coming with me to the market?
+Questo regalo è per te. | This present is for you.
+Mi sembra un'ottima idea. | It seems like a great idea to me.
+Ti dispiace se mi siedo qui? | Do you mind if I sit here?
+Le è piaciuto il concerto? | Did she like the concert? / Did you (formal) like it?
+Mi restano solo venti euro. | I've only got twenty euros left.
+Ti voglio bene. | I love you. (family, friends)
+
+@@ native
+- [[Mi dica.]] = "What can I do for you?" (shop assistant, literally "tell me"). Answer by just saying what you want.
+- [[Dimmi!]] = "Tell me! / What's up?" (answering a friend's call or *Senti…*).
+- [[Ti dispiace…?]] / [[Le dispiace…?]] = Do you mind…? Answer [[No, figurati!]] / [[Prego!]]
+- [[Ti posso dare del tu?]] / [[Diamoci del tu!]] = Can we use *tu*? / Let's use *tu*! (*dare del tu / del Lei*.)
+- [[Non mi va.]] = I don't feel like it. [[Non mi interessa.]] = I don't care / not interested.
+- [[Mi sa che…]] = "I reckon / I think that…" (very colloquial): [[Mi sa che piove.]]
+- [[Mi raccomando]] (Chapter 7) and [[Mi faccia sapere.]] = Let me know (formal) / [[Fammi sapere!]] (inf.).
+- [[Beato te!]] / [[Beata te!]] = Lucky you!
+
+@@ ex Gli or le? | Replace the words in bold with *gli* or *le*.
+1. Telefono **a Marco**. => Gli telefono.
+2. Scrivo **a mia madre**. => Le scrivo.
+3. Do il libro **a Paolo**. => Gli do il libro.
+4. Chiedo l'ora **alla signora**. => Le chiedo l'ora.
+5. Rispondo **ai miei amici**. => Gli rispondo.
+6. Regalo un fiore **a Giulia**. => Le regalo un fiore.
+7. Ho detto la verità **a mio padre**. => Gli ho detto la verità.
+8. Ho mandato una mail **alla professoressa**. => Le ho mandato una mail.
+
+@@ ex Direct or indirect? | Fill in *lo, la, gli* or *le*.
+1. Vedo Marco domani: ___ telefono stasera. => gli
+2. Vedo Marco domani: ___ chiamo stasera. => lo
+3. Anna è simpatica, ___ conosco da anni. => la
+4. Anna mi ha scritto, ma non ___ ho ancora risposto. => le
+5. Paolo è triste. ___ aiuto io. => Lo
+6. Paolo è triste. ___ dico di uscire. => Gli
+7. Mia nonna? ___ voglio molto bene. => Le
+8. Giulia? ___ aspetto da un'ora! => La
+
+@@ ex Stressed pronouns | Fill in *me, te, lui, lei, noi, voi, loro*.
+1. Vieni con ___? (me) => me
+2. Questo è per ___ (you, inf.). => te
+3. Stasera andiamo da ___ (them). => loro
+4. Parliamo spesso di ___ (him). => lui
+5. Tocca a ___ (you, formal), signora. => lei
+6. Non posso vivere senza di ___ (you, inf.). => te
+
+@@ ex Translate | Write in Italian.
+1. I phoned her yesterday. => Le ho telefonato ieri.
+2. I'll send him a message. => Gli mando un messaggio.
+3. Can you lend me 10 euros? (inf.) => Mi presti dieci euro?
+4. Can I ask you a question? (formal) => Le posso fare una domanda? / Posso farle una domanda?
+5. He didn't answer me. => Non mi ha risposto.
+6. Could you bring us some water? (formal) => Ci porta dell'acqua?
+7. This is for you. (inf.) => Questo è per te.
+8. Come with me! (inf.) => Vieni con me!
+9. Do you mind if I open the window? (inf.) => Ti dispiace se apro la finestra?
+10. I'm not interested. => Non mi interessa.
+11. It seems strange to me. => Mi sembra strano.
+12. What happened to you? (inf.) => Cosa ti è successo?
+13. Let me know! (inf.) => Fammi sapere!
+14. I love you, Grandma. => Ti voglio bene, nonna.
+15. I've got two days left. => Mi restano due giorni.
+
+@@ mission
+- When a shop assistant says [[Mi dica]], answer directly with what you want. No *hello* needed.
+- Ask an Italian you meet often [[Ci diamo del tu?]]
+- Use [[Ti dispiace se…?]] or [[Le dispiace se…?]] once (sitting down, opening a window, taking a photo).
+- Tell someone what you gave/sent to whom this week: *Ho mandato un messaggio a mia madre → Le ho mandato…*
+- Say [[Mi sa che…]] once this week to make a guess.
+
+@@ vocab
+v A2 | mandare | to send |
+v A2 | regalare | to give (as a gift) |
+v A2 | prestare | to lend |
+v A2 | spiegare | to explain |
+v A2 | mostrare | to show |
+v A2 | ascoltare | to listen (to) | direct: ascolto la radio
+v A2 | sorridere | to smile | sorriso
+v A2 | bastare | to be enough | (ess.)
+v A2 | amare | to love (romantic) |
+v A2 | voler bene a | to love (family, friends) |
+v A2 | dare del tu / del Lei | to use tu / Lei with someone |
+v A2 | toccare | to touch; to be someone's turn | tocca a me
+v B1 | far sapere | to let know | fammi sapere
+n A2 | la verità | truth |
+n A2 | il regalo | present, gift |
+n A2 | la mail / l'email (f) | email |
+n A2 | la penna | pen |
+n A2 | la cosa | thing |
+n A2 | il signore / la signora | sir, gentleman / madam, lady |
+n A2 | il professore / la professoressa | teacher, professor |
+n A2 | il ginocchio | knee | pl. le ginocchia
+n A2 | la radio | radio | f., invariable
+adj A2 | strano | strange |
+adj A2 | ottimo | excellent |
+adj B1 | beato | lucky; blessed | Beato te!
+fn A2 | gli | to him; to them |
+fn A2 | le | to her; to you (form.) |
+fn A2 | me / te / lui / lei | me / you / him / her (after prepositions) |
+fn A2 | noi / voi / loro | us / you all / them (after prepositions) |
+ph A2 | Mi dica. | How can I help? (shop assistant) |
+ph A2 | Dimmi! | Tell me! / What's up? |
+ph A2 | Ti dispiace se…? | Do you mind if…? |
+ph A2 | Non mi interessa. | I'm not interested. / I don't care. |
+ph A2 | Ti voglio bene. | I love you (family, friends). |
+ph A2 | Tocca a te. | It's your turn. |
+ph A2 | Fammi sapere! | Let me know! | form. Mi faccia sapere
+ph A2 | Ci diamo del tu? | Shall we use tu? |
+ph B1 | Mi sa che… | I reckon that… |
+ph B1 | Beato te! | Lucky you! |

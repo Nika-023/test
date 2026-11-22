@@ -1,0 +1,158 @@
+TITLE: The Future
+LEVEL: A2
+GOAL: Future tense · when Italians use it (and when they don't) · the "probably" future
+
+## Form
+
+Drop the final **-e** of the infinitive and add **-ò, -ai, -à, -emo, -ete, -anno**. In **-are** verbs, the *a* becomes **e**:
+
+| | parlare → parler- | prendere → prender- | dormire → dormir- |
+|---|---|---|---|
+| io | parler**ò** | prender**ò** | dormir**ò** |
+| tu | parler**ai** | prender**ai** | dormir**ai** |
+| lui / lei | parler**à** | prender**à** | dormir**à** |
+| noi | parler**emo** | prender**emo** | dormir**emo** |
+| voi | parler**ete** | prender**ete** | dormir**ete** |
+| loro | parler**anno** | prender**anno** | dormir**anno** |
+
+Spelling: *-care/-gare* → **h**: *cercherò, pagherò*. *-ciare/-giare* drop *i*: *comincerò, mangerò*.
+
+## Irregular stems
+
+The endings never change, only the stem:
+
+| Stem | Verbs |
+|---|---|
+| **sar-** | essere → sarò, sarai, sarà… |
+| **avr- · andr- · dovr- · potr- · sapr- · vedr- · vivr-** | avere, andare, dovere, potere, sapere, vedere, vivere (the vowel drops) |
+| **far- · dar- · star-** | fare, dare, stare (keep the *a*) |
+| **vorr- · verr- · terr- · rimarr- · berr-** | volere, venire, tenere, rimanere, bere (double r) |
+
+[[Sarò lì alle otto.]] · [[Andremo in Puglia.]] · [[Verrai alla festa?]] · [[Vedremo.]]
+
+## When to use it (and when not)
+
+| Situation | Italians use… | Example |
+|---|---|---|
+| Fixed plans, near future | usually the **present** | [[Domani parto.]] · [[Stasera vado al cinema.]] |
+| Less certain or further away; promises; predictions | **future** | [[L'anno prossimo cambierò lavoro.]] · [[Ti chiamerò, promesso.]] · [[Domani pioverà.]] |
+| After **quando / appena / se** referring to the future | **future** in both parts (English uses present!) | [[Quando arriverò, ti chiamerò.]] (When I *arrive*…) |
+| **Guessing** about now | **future of probability** | see below |
+
+## The "probably" future
+
+Italians use the future to guess about the **present**. It replaces "probably / I suppose / must be":
+
+[[Che ore sono? – Saranno le tre.]] = It's probably about three.
+[[Dov'è Marco? – Sarà a casa.]] = He must be at home.
+[[Quanti anni avrà?]] = How old do you think he is?
+[[Avrai fame!]] = You must be hungry!
+[[Sarà.]] = "Maybe so." (sceptical reply: *if you say so…*)
+
+> This is one of the most natural things you can learn. Use it and you'll sound fluent.
+
+## Future perfect (just recognise it)
+
+**avere/essere in the future + participle** = "will have done": [[Quando avrò finito, uscirò.]] Also for guessing about the past: [[Avrà perso il treno.]] = He must have missed the train.
+
+@@ examples
+L'anno prossimo andrò a vivere a Roma. | Next year I'll go and live in Rome.
+Domani pioverà tutto il giorno. | It'll rain all day tomorrow.
+Quando avrò tempo, leggerò quel libro. | When I have time, I'll read that book.
+Ti chiamerò appena arriverò. | I'll call you as soon as I arrive.
+Verrai alla mia festa sabato? | Will you come to my party on Saturday?
+Non ti preoccupare, andrà tutto bene. | Don't worry, everything will be fine.
+Che ore saranno? – Saranno le sei. | What time could it be? – It must be about six.
+Dov'è Giulia? – Sarà in ufficio. | Where's Giulia? – She must be at the office.
+Quanto costerà una casa qui? | I wonder how much a house costs here.
+Avrà perso il treno. | He must have missed the train.
+Vedremo! | We'll see!
+Se avrò tempo, passerò da te. | If I have time, I'll drop by your place.
+Fra due settimane sarò in Sicilia. | In two weeks I'll be in Sicily.
+Lo farò domani, giuro. | I'll do it tomorrow, I swear.
+
+@@ native
+- [[Vedremo.]] = We'll see (often = probably not).
+- [[Andrà tutto bene.]] = Everything will be fine.
+- [[Sarà!]] = If you say so… (polite doubt).
+- [[Ci penserò.]] = I'll think about it (polite no, in shops: you're not buying).
+- [[Ci vediamo!]] / [[A presto!]], not *Ci vedremo* (that sounds like "we shall meet again… someday").
+- [[Che sarà sarà.]] = Whatever will be, will be.
+- [[Magari!]] = If only! / I wish! (reply to a hope: *Vincerai la lotteria!* → *Magari!*)
+- Weather forecast language: [[Domani è previsto sole.]] / [[Danno pioggia.]] (They say rain.)
+
+@@ ex Form | Write the future.
+1. io (parlare) => parlerò
+2. tu (essere) => sarai
+3. lui (avere) => avrà
+4. noi (andare) => andremo
+5. voi (fare) => farete
+6. loro (venire) => verranno
+7. io (potere) => potrò
+8. tu (pagare) => pagherai
+9. noi (mangiare) => mangeremo
+10. lei (volere) => vorrà
+11. io (vedere) => vedrò
+12. loro (rimanere) => rimarranno
+
+@@ ex Probability | Answer with a guess using the future.
+1. Che ore sono? (circa le otto) => Saranno le otto.
+2. Dov'è Luca? (a casa) => Sarà a casa.
+3. Quanti anni ha? (circa cinquanta) => Avrà cinquant'anni.
+4. Perché non risponde? (è occupato) => Sarà occupato.
+5. Perché è stanca? (lavora troppo) => Lavorerà troppo.
+6. Perché non è venuto? (ha perso il treno) => Avrà perso il treno.
+
+@@ ex Translate | Write in Italian.
+1. Next year I'll learn to drive. => L'anno prossimo imparerò a guidare.
+2. When I arrive in Rome, I'll call you. (inf.) => Quando arriverò a Roma, ti chiamerò.
+3. Everything will be fine. => Andrà tutto bene.
+4. It'll rain tomorrow. => Domani pioverà.
+5. We'll see! => Vedremo!
+6. Where's Anna? – She must be at work. => Dov'è Anna? – Sarà al lavoro.
+7. You must be tired! (inf.) => Sarai stanco/stanca!
+8. I'll think about it. => Ci penserò.
+9. Will you come to dinner on Friday? (inf.) => Verrai a cena venerdì?
+10. In a month I'll be in London. => Fra un mese sarò a Londra.
+11. If I have time, I'll come. => Se avrò tempo, verrò.
+12. How old do you think she is? => Quanti anni avrà?
+13. I'll do it, I promise. => Lo farò, promesso.
+14. They'll stay two weeks. => Rimarranno due settimane.
+15. He must have forgotten. => Se ne sarà dimenticato. / Avrà dimenticato.
+
+@@ mission
+- When you leave a shop without buying, say [[Ci penserò, grazie!]]
+- Make 3 guesses out loud about people you see in a café using the future: *Sarà una studentessa. Avrà trent'anni. Sarà di Milano.*
+- Tell someone your plans for after Italy: *Quando tornerò a casa, …*
+- Check tomorrow's weather on an Italian site/app and say it aloud: *Domani farà…, pioverà…*
+- Use [[Magari!]] at least once.
+
+@@ vocab
+v A2 | imparare | to learn |
+v A2 | promettere | to promise | promesso
+v A2 | sperare | to hope |
+v A2 | passare da qn | to drop by someone's place |
+v A2 | cambiare lavoro / casa | to change jobs / move house |
+v B1 | giurare | to swear |
+v B1 | prevedere | to forecast, to foresee | previsto
+n A2 | il futuro | future |
+n A2 | il progetto | plan, project |
+n A2 | il programma | plan, programme | m.! i programmi
+n A2 | le previsioni (del tempo) | weather forecast |
+n A2 | la lotteria | lottery |
+adj A2 | prossimo | next | l'anno prossimo
+adj A2 | sicuro | sure, safe |
+adj A2 | probabile | likely |
+adv A2 | probabilmente | probably |
+adv A2 | sicuramente | definitely, surely |
+adv A2 | circa | about, approximately |
+adv A2 | tra poco | shortly |
+fn A2 | appena | as soon as |
+fn A2 | se | if |
+ph A2 | Vedremo. | We'll see. |
+ph A2 | Andrà tutto bene. | Everything will be fine. |
+ph A2 | Ci penserò. | I'll think about it. |
+ph A2 | Magari! | If only! I wish! |
+ph A2 | Promesso. | I promise. Promise. |
+ph B1 | Sarà! | If you say so… |
+ph B1 | Che sarà sarà. | Whatever will be, will be. |

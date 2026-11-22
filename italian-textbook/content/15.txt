@@ -1,0 +1,158 @@
+TITLE: Right Now, About To, and Ci
+LEVEL: A2
+GOAL: stare + gerund (I'm doing) · stare per (I'm about to) · the many jobs of *ci*
+
+## *Stare* + gerund: "I'm doing it right now"
+
+Gerund: **-are → -ando**, **-ere / -ire → -endo**. Irregular: *fare → facendo*, *dire → dicendo*, *bere → bevendo*.
+
+| sto | stai | sta | stiamo | state | stanno | + parlando / leggendo / dormendo |
+|---|---|---|---|---|---|---|
+
+[[Cosa stai facendo?]] – [[Sto cucinando.]] · [[Sta piovendo.]] · [[Stiamo arrivando!]]
+
+Use it **only for actions in progress at this exact moment**. For general "now / these days", the simple present is enough: [[Studio italiano.]] (I'm studying Italian these days) vs [[Sto studiando, non posso uscire.]] (right now).
+
+**Past in progress:** *stavo* + gerund (imperfetto of *stare*): [[Stavo dormendo quando mi hai chiamato.]]
+**Pronouns:** before *stare* or attached to the gerund: [[Lo sto facendo.]] = [[Sto facendolo.]] (first is more common) · [[Mi sto vestendo.]]
+
+## *Stare per* + infinitive: "about to"
+
+[[Sto per uscire.]] = I'm about to go out. · [[Il film sta per cominciare.]] · [[Stavo per chiamarti!]] = I was just about to call you!
+
+## *Ci*: one little word, many jobs
+
+| Meaning | Example | Literally |
+|---|---|---|
+| **there** (a place already mentioned) | [[Vai a Roma? – Sì, ci vado domani.]] | I go there |
+| | [[Sei mai stato a Napoli? – Sì, ci sono stato.]] | I've been there |
+| **about it / of it** (with *pensare a, credere a, riuscire a*) | [[Ci penso io.]] | I'll take care of it |
+| | [[Non ci credo!]] | I don't believe it! |
+| | [[Non ci riesco.]] | I can't do it |
+| **c'è / ci sono** | [[C'è qualcuno?]] | Is anyone there? |
+| **ci vuole / ci vogliono** = it takes | [[Ci vogliono due ore.]] | |
+| **with *avere*** in speech: *ce l'ho* = I have it | [[Hai le chiavi? – Sì, ce le ho.]] | |
+| fixed expressions | see below | |
+
+> **ce l'ho / ce l'hai**: in spoken Italian, "have it/them" with a pronoun gets *ci* in front: [[Ce l'hai una penna?]] (Have you got a pen?) · [[Non ce l'ho.]] (I don't have it.) · [[Ce li hai i biglietti?]] (*ci → ce* before *lo/la/li/le*.)
+
+## Common *ci* expressions
+
+| | |
+|---|---|
+| [[Ci sto!]] | I'm in! (accepting a plan) |
+| [[Ci sta.]] | Fair enough / it makes sense (young people) |
+| [[Ci penso io.]] | Leave it to me |
+| [[Non ci posso fare niente.]] | There's nothing I can do about it |
+| [[Che c'entra?]] / [[Non c'entra.]] | What's that got to do with it? / That's irrelevant |
+| [[Ce la faccio.]] / [[Non ce la faccio.]] | I can manage / I can't manage |
+| [[Ci mancherebbe!]] | Of course! / Don't mention it! |
+| [[Ci metto dieci minuti.]] | It takes me ten minutes (*metterci* = time taken by a person) |
+| [[Ci vediamo!]] / [[Ci sentiamo!]] | See you! / Talk soon! (here *ci* = each other) |
+
+**metterci vs volerci:** *Ci metto* = it takes **me** (personal subject): [[Quanto ci metti?]] · *Ci vuole* = it takes (impersonal): [[Quanto ci vuole?]]
+
+@@ examples
+Cosa stai facendo? – Sto lavorando. | What are you doing? – I'm working.
+Sta piovendo, prendi l'ombrello. | It's raining, take your umbrella.
+Stavo leggendo quando è andata via la luce. | I was reading when the power went off.
+Il treno sta per partire. | The train is about to leave.
+Stavo per dirti la stessa cosa! | I was about to tell you the same thing!
+Vieni al mare? – Sì, ci vengo volentieri. | Are you coming to the beach? – Yes, gladly.
+Non ci credo! | I can't believe it!
+Ci penso io, tranquillo. | I'll take care of it, don't worry.
+Hai il passaporto? – Sì, ce l'ho. | Have you got your passport? – Yes, I have.
+Quanto ci metti ad arrivare? – Ci metto mezz'ora. | How long will it take you to get here? – Half an hour.
+Quanto ci vuole da qui a Pisa? | How long does it take from here to Pisa?
+Questo non c'entra niente! | This has nothing to do with it!
+Non ci riesco, mi aiuti? | I can't do it, can you help me?
+Non ci posso fare niente. | There's nothing I can do.
+
+@@ native
+- [[Sto arrivando!]] = I'm on my way! (may or may not be true).
+- [[Ci sto lavorando.]] = I'm working on it.
+- [[Non ci vedo più dalla fame!]] = I'm starving! (lit. I can't see anymore from hunger).
+- [[Ci sei?]] = Are you there? / Are you with me? (Do you get it?) → [[Ci sono!]] = I've got it!
+- [[Ci siamo!]] = Here we are! / This is it!
+- [[Ci provo.]] = I'll give it a try. [[Provaci!]] = Give it a go!
+- [[Ci tengo.]] = It matters to me. [[Ci tengo molto.]] = It means a lot to me.
+- [[Ce l'abbiamo fatta!]] = We did it! / We made it!
+
+@@ ex Stare + gerund | Write *stare* + gerund (present).
+1. Io ___ (mangiare). => sto mangiando
+2. Tu cosa ___ (fare)? => stai facendo
+3. ___ (piovere). => Sta piovendo
+4. Noi ___ (arrivare)! => stiamo arrivando
+5. Loro ___ (dormire). => stanno dormendo
+6. Lei ___ (bere) un caffè. => sta bevendo
+7. Voi ___ (dire) sciocchezze. => state dicendo
+8. Mi ___ (vestire). (io) => sto vestendo
+
+@@ ex Ci | Answer using *ci* or *ce l'ho / ce li ho…*
+1. Vai spesso al cinema? (yes) => Sì, ci vado spesso.
+2. Sei mai stato a Venezia? (yes) => Sì, ci sono stato.
+3. Hai la macchina? (no) => No, non ce l'ho.
+4. Hai i biglietti? (yes) => Sì, ce li ho.
+5. Pensi tu alla cena? (yes, I'll take care of it) => Sì, ci penso io.
+6. Credi a questa storia? (no) => No, non ci credo.
+7. Quanto ci metti a venire? (20 minutes) => Ci metto venti minuti.
+8. Riesci ad aprirlo? (no) => No, non ci riesco.
+
+@@ ex Translate | Write in Italian.
+1. What are you doing? (inf.) => Cosa stai facendo?
+2. I'm cooking. => Sto cucinando.
+3. It's raining. => Sta piovendo.
+4. The film is about to start. => Il film sta per cominciare.
+5. I was about to call you! (inf.) => Stavo per chiamarti!
+6. I was sleeping when you called. (inf.) => Stavo dormendo quando hai chiamato.
+7. I can't believe it! => Non ci credo!
+8. Leave it to me. => Ci penso io.
+9. Have you got a pen? – No, I haven't. (inf.) => Ce l'hai una penna? – No, non ce l'ho.
+10. How long does it take to get to the airport? => Quanto ci vuole per arrivare all'aeroporto?
+11. It takes me ten minutes. => Ci metto dieci minuti.
+12. That's got nothing to do with it! => Non c'entra niente!
+13. I'm in! => Ci sto!
+14. We did it! => Ce l'abbiamo fatta!
+15. I'm on my way! => Sto arrivando!
+
+@@ mission
+- Text a friend [[Sto arrivando!]] when you're late (even if you are not).
+- Answer [[Ce l'ho]] / [[Non ce l'ho]] the next time someone asks if you have something (card, bag, receipt).
+- Ask someone [[Quanto ci metti per venire al lavoro?]]
+- Narrate what people around you are doing right now, out loud or in your head: *Quell'uomo sta leggendo, la ragazza sta bevendo…*
+- Use [[Ci penso io]] when someone needs help.
+
+@@ vocab
+v A2 | stare + gerundio | to be doing (right now) |
+v A2 | stare per | to be about to |
+v A2 | metterci | to take (time, for a person) | ci metto 10 minuti
+v A2 | volerci | to take (time, impersonal) | ci vuole / ci vogliono
+v A2 | pensare a | to think about; to take care of | ci penso io
+v A2 | credere a | to believe (in) | non ci credo
+v A2 | provare (a) | to try (to) | ci provo
+v B1 | entrarci | to have to do with | non c'entra
+v B1 | tenerci | to care about it | ci tengo
+v B1 | farcela | to manage, to make it | ce la faccio
+v B1 | andare via | to go away; (power) to go off |
+n A2 | l'ombrello (m) | umbrella |
+n A2 | la luce | light; electricity |
+n A2 | la storia | story; history |
+n B1 | la sciocchezza | nonsense, silly thing |
+adj A2 | stesso | same |
+adj A2 | tranquillo | calm, quiet | Tranquillo! = Don't worry!
+fn A2 | ci | there; about it; us |
+fn A2 | ce l'ho | I have it (spoken) |
+ph A2 | Sto arrivando! | I'm on my way! |
+ph A2 | Non ci credo! | I can't believe it! |
+ph A2 | Ci penso io. | Leave it to me. |
+ph A2 | Ci sto! | I'm in! |
+ph A2 | Non ce l'ho. | I don't have it. |
+ph A2 | Quanto ci vuole? | How long does it take? |
+ph A2 | Ci provo. | I'll try. |
+ph B1 | Non c'entra. | That's irrelevant. |
+ph B1 | Che c'entra? | What's that got to do with it? |
+ph B1 | Non ci posso fare niente. | There's nothing I can do. |
+ph B1 | Ci sta. | Fair enough. (young people) |
+ph B1 | Ci sei? / Ci sono! | Are you with me? / Got it! |
+ph B1 | Ce l'abbiamo fatta! | We did it! |
+ph B1 | Ci tengo. | It matters to me. |

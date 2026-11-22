@@ -1,0 +1,155 @@
+TITLE: Recognise Only: Passato Remoto and Gerunds
+LEVEL: B1
+GOAL: Understand the passato remoto in books, history and southern speech · gerund constructions · you don't need to produce these
+
+## Why this chapter is "recognise only"
+
+You will **see and hear** these forms (in books, museums, news, history, and in southern Italy), but you can be B1 without **producing** them. Read this chapter for recognition; no translation into Italian is needed.
+
+## Passato remoto: the "historic" past
+
+It's used for completed events **far in the past** (history, biographies, novels, fairy tales). In Tuscany and the **south** (Naples, Sicily…), many people also use it in everyday speech for recent events.
+
+**Regular forms:**
+
+| | parlare | credere | dormire |
+|---|---|---|---|
+| io | parl**ai** | cred**ei** / cred**etti** | dorm**ii** |
+| tu | parl**asti** | cred**esti** | dorm**isti** |
+| lui/lei | parl**ò** | cred**é** / cred**ette** | dorm**ì** |
+| noi | parl**ammo** | cred**emmo** | dorm**immo** |
+| voi | parl**aste** | cred**este** | dorm**iste** |
+| loro | parl**arono** | cred**erono** / cred**ettero** | dorm**irono** |
+
+**The 3rd person forms are the ones you'll meet 95% of the time** (in history and books):
+
+| Infinitive | lui/lei | loro | | Infinitive | lui/lei | loro |
+|---|---|---|---|---|---|---|
+| essere | **fu** | **furono** | | avere | **ebbe** | **ebbero** |
+| fare | **fece** | **fecero** | | dire | **disse** | **dissero** |
+| venire | **venne** | **vennero** | | vedere | **vide** | **videro** |
+| nascere | **nacque** | **nacquero** | | morire | **morì** | **morirono** |
+| prendere | **prese** | **presero** | | mettere | **mise** | **misero** |
+| scrivere | **scrisse** | **scrissero** | | vivere | **visse** | **vissero** |
+| decidere | **decise** | **decisero** | | volere | **volle** | **vollero** |
+| sapere | **seppe** | **seppero** | | dare | **diede** | **diedero** |
+| stare | **stette** | **stettero** | | conoscere | **conobbe** | **conobbero** |
+| costruire | **costruì** | **costruirono** | | dipingere | **dipinse** | **dipinsero** |
+
+> Pattern: most irregular verbs are irregular only in **io, lui/lei, loro** (the "1-3-3" rule): *ebbi, avesti, ebbe, avemmo, aveste, ebbero*.
+
+[[Dante nacque a Firenze nel 1265.]] · [[Michelangelo dipinse la Cappella Sistina.]] · [[Garibaldi unificò l'Italia.]] · [[C'era una volta un re che ebbe tre figlie…]]
+
+## Gerund constructions
+
+| Construction | Meaning | Example |
+|---|---|---|
+| **gerund alone** | while / by / since (doing) | [[Camminando, ho visto un bel negozio.]] (While walking…) |
+| | | [[Sbagliando s'impara.]] (You learn by making mistakes.) |
+| | | [[Essendo tardi, siamo tornati.]] (Since it was late…) |
+| **pur + gerund** | although (doing) | [[Pur essendo stanco, è uscito.]] |
+| **andare + gerund** | to keep (gradually) doing | [[La situazione va migliorando.]] |
+| **avendo / essendo + participle** | having done | [[Avendo finito, sono uscito.]] (Having finished…) |
+
+## Other formal forms you'll read
+
+| Form | Meaning | Where |
+|---|---|---|
+| **participle alone** | after / once done | [[Finito il lavoro, siamo usciti.]] (Once the work was done…) · [[Arrivati a Roma…]] |
+| **-ndo + pronoun** | attached pronouns | [[Vedendolo, ho capito.]] (Seeing him…) |
+| **trapassato remoto** | had done (very literary) | [[Dopo che ebbe mangiato, partì.]] |
+| **imperatives on signs/recipes as infinitives** | do (impersonal) | [[Agitare prima dell'uso.]] (Shake before use.) · [[Non calpestare l'erba.]] |
+
+@@ examples
+Dante Alighieri nacque a Firenze nel 1265 e morì a Ravenna. | Dante Alighieri was born in Florence in 1265 and died in Ravenna.
+Leonardo dipinse l'Ultima Cena a Milano. | Leonardo painted the Last Supper in Milan.
+I Romani costruirono strade in tutta Europa. | The Romans built roads all over Europe.
+Il Colosseo fu inaugurato nell'anno 80. | The Colosseum was inaugurated in the year 80.
+Napoleone fu esiliato all'Elba. | Napoleon was exiled to Elba.
+L'Italia diventò una repubblica nel 1946. | Italy became a republic in 1946.
+Quando lo vide, capì tutto. | When she saw him, she understood everything.
+Disse di sì e se ne andò. | He said yes and left.
+Mio nonno venne in Italia nel 1950. | My grandfather came to Italy in 1950.
+Camminando per il centro, ho trovato una libreria antica. | Walking through the centre, I found an old bookshop.
+Sbagliando s'impara. | You learn from your mistakes.
+Pur essendo straniero, parla un italiano perfetto. | Although he's a foreigner, he speaks perfect Italian.
+Finita la cena, siamo usciti a fare due passi. | Once dinner was over, we went out for a stroll.
+Agitare prima dell'uso. | Shake before use.
+
+@@ native
+- In **Naples or Sicily**, a person might say [[Ieri andai al mare.]] for "yesterday I went to the beach." Don't be confused: it's just the passato remoto.
+- In the **north**, people almost never use it in speech. Even for long ago they say *è nato nel 1265*.
+- Museum labels, Wikipedia and guidebooks use it constantly: learn to recognise **fu, ebbe, fece, nacque, morì, visse, costruì, dipinse**.
+- Fairy tales start with [[C'era una volta…]] and end with [[E vissero felici e contenti.]] (And they lived happily ever after.)
+- [[Sbagliando s'impara.]] Remember it every time you make a mistake in Italian. Italians love hearing a foreigner say it.
+
+@@ ex Recognise | Write the infinitive of each passato remoto form.
+1. fu => essere
+2. ebbe => avere
+3. fece => fare
+4. disse => dire
+5. nacque => nascere
+6. visse => vivere
+7. vide => vedere
+8. venne => venire
+9. scrisse => scrivere
+10. prese => prendere
+11. dipinse => dipingere
+12. morì => morire
+
+@@ ex Convert | Rewrite in the passato prossimo (spoken style).
+1. Dante nacque a Firenze. => Dante è nato a Firenze.
+2. Leonardo dipinse la Gioconda. => Leonardo ha dipinto la Gioconda.
+3. I Romani costruirono il Colosseo. => I Romani hanno costruito il Colosseo.
+4. Ieri andai al mare. => Ieri sono andato/andata al mare.
+5. Mio nonno venne in Italia nel 1950. => Mio nonno è venuto in Italia nel 1950.
+6. Disse di sì. => Ha detto di sì.
+
+@@ ex Understand | Translate into English.
+1. Garibaldi unificò l'Italia nel 1861. => Garibaldi unified Italy in 1861.
+2. Michelangelo visse a Roma per molti anni. => Michelangelo lived in Rome for many years.
+3. Quando arrivammo, la festa era già finita. => When we arrived, the party had already finished.
+4. Camminando, ho incontrato un amico. => While walking, I met a friend.
+5. Pur essendo ricco, vive in modo semplice. => Although he's rich, he lives simply.
+6. Finito il lavoro, siamo andati al bar. => Once work was done, we went to the bar.
+7. E vissero felici e contenti. => And they lived happily ever after.
+8. Agitare prima dell'uso. => Shake before use.
+
+@@ mission
+- In a museum or church, read 3 information panels and underline every passato remoto verb. Find the infinitive.
+- Read the Italian Wikipedia intro of the town you're staying in. List the passato remoto verbs.
+- If you're in the south, listen for *andai, feci, dissi* in everyday conversation.
+- Read a short Italian fairy tale (search *fiaba breve*) and enjoy recognising the forms.
+- Say [[Sbagliando s'impara!]] next time you make a mistake in front of an Italian.
+
+@@ vocab
+v B1 | unificare | to unify |
+v B1 | inaugurare | to inaugurate, to open |
+v B1 | esiliare | to exile |
+v B1 | migliorare | to improve |
+v B1 | agitare | to shake |
+v B1 | calpestare | to tread on |
+v B1 | regnare | to reign |
+n B1 | il re / la regina | king / queen | il re: invariable
+n B1 | la repubblica | republic |
+n B1 | la guerra | war |
+n B1 | la pace | peace |
+n B1 | l'impero (m) | empire |
+n B1 | il secolo | century |
+n B1 | la libreria | bookshop | ≠ library (biblioteca)
+n B1 | la biblioteca | library |
+n B1 | lo straniero / la straniera | foreigner |
+n B1 | la fiaba / la favola | fairy tale / fable |
+n B1 | l'erba (f) | grass |
+n B1 | l'uso (m) | use |
+adj B1 | straniero | foreign |
+adj B1 | storico | historic(al) |
+adj B1 | felice | happy |
+fn B1 | pur + gerundio | although (doing) |
+ph B1 | fu / furono | was / were (essere) |
+ph B1 | ebbe / ebbero | had (avere) |
+ph B1 | fece / disse / venne | did / said / came |
+ph B1 | nacque / morì / visse | was born / died / lived |
+ph B1 | Sbagliando s'impara. | You learn from your mistakes. |
+ph B1 | E vissero felici e contenti. | And they lived happily ever after. |
+ph B1 | fare due passi | to go for a short walk |

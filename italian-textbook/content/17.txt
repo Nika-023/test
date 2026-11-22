@@ -1,0 +1,168 @@
+TITLE: Commands (Imperative)
+LEVEL: A2
+GOAL: Tell people what to do · tu, Lei, voi · negative commands · pronouns stuck to the verb (*dimmi, fammi*)
+
+## *Tu*, *noi*, *voi* commands
+
+| | parlare | prendere | sentire | finire |
+|---|---|---|---|---|
+| **tu** | parl**a**! | prend**i**! | sent**i**! | fin**isci**! |
+| **noi** (let's) | parl**iamo**! | prend**iamo**! | sent**iamo**! | fin**iamo**! |
+| **voi** | parl**ate**! | prend**ete**! | sent**ite**! | fin**ite**! |
+
+**noi** and **voi** = same as the present tense. Only **tu** of *-are* verbs is different (**-a**, not *-i*).
+
+**Irregular *tu* forms**, the ones you hear all the time:
+
+| andare | fare | dare | stare | dire | essere | avere | venire |
+|---|---|---|---|---|---|---|---|
+| **va'** / vai | **fa'** / fai | **da'** / dai | **sta'** / stai | **di'** | **sii** | **abbi** | vieni |
+
+[[Vai dritto!]] · [[Fai attenzione!]] · [[Dai, vieni!]] · [[Sii gentile!]] · [[Abbi pazienza!]]
+
+## Negative *tu*: *non* + infinitive
+
+[[Non parlare!]] · [[Non toccare!]] · [[Non ti preoccupare!]] · [[Non fare così!]] · [[Non dirlo a nessuno!]]
+(*noi/voi* are normal: [[Non parlate!]] · [[Non andiamo!]])
+
+## Formal *Lei* commands
+
+These use the **present subjunctive** forms (see Chapter 22). For now, learn them as fixed expressions. The ending "switches": **-are → -i**, **-ere/-ire → -a**:
+
+| | | | |
+|---|---|---|---|
+| [[Scusi!]] | Excuse me! (*scusare*) | [[Senta!]] | Listen / Excuse me! (*sentire*) |
+| [[Prenda!]] | Take it! | [[Guardi!]] | Look! |
+| [[Aspetti!]] | Wait! | [[Prego, si accomodi.]] | Please take a seat |
+| [[Mi dica.]] | Tell me / Go ahead | [[Venga!]] | Come! |
+| [[Vada dritto e giri a destra.]] | Go straight on and turn right | [[Faccia pure!]] | Go ahead! |
+| [[Abbia pazienza.]] | Be patient | [[Stia tranquillo.]] | Don't worry |
+
+Negative: **non** + Lei form: [[Non si preoccupi!]] · [[Non si disturbi.]] (Don't trouble yourself.)
+
+## Pronouns + imperative
+
+With **tu / noi / voi**, pronouns **attach to the end**: [[Dimmi!]] · [[Aiutami!]] · [[Aspettateci!]] · [[Andiamoci!]] · [[Prendilo!]] · [[Siediti!]]
+
+With the one-syllable forms (*va', fa', da', di', sta'*), the pronoun's consonant **doubles**:
+**dimmi** (tell me) · **fammi** (let me / make me) · **dammi** (give me) · **vacci** (go there) · **fallo** (do it) · **dillo** (say it) · **stammi bene** (take care) · *but* **gli** doesn't double: **digli** (tell him).
+
+With **Lei**, pronouns go **before**: [[Mi dica.]] · [[Si sieda.]] · [[Lo prenda.]] · [[Mi scusi.]]
+
+Negative *tu* + pronoun: either position: [[Non preoccuparti!]] = [[Non ti preoccupare!]] · [[Non dirlo!]] = [[Non lo dire!]]
+
+@@ examples
+Scusi, per la stazione? – Vada dritto e poi giri a sinistra. | Excuse me, how do I get to the station? – Go straight on, then turn left.
+Dimmi la verità! | Tell me the truth!
+Fammi vedere! | Let me see!
+Dammi una mano, per favore. | Give me a hand, please.
+Non ti preoccupare, ci penso io. | Don't worry, I'll take care of it.
+Prego, si accomodi. | Please, have a seat. / Come in.
+Aspetta un attimo! | Wait a second!
+Andiamo a mangiare qualcosa! | Let's go and eat something!
+Non toccare, è caldo! | Don't touch, it's hot!
+Senta, scusi, mi può aiutare? | Excuse me, could you help me?
+Sbrigatevi, ragazzi, il treno parte! | Hurry up, guys, the train is leaving!
+Abbi pazienza, arrivo subito. | Be patient, I'll be right there.
+Non dirlo a nessuno! | Don't tell anyone!
+Fai buon viaggio! / Buon viaggio! | Have a good trip!
+
+@@ native
+- [[Dai!]] (come on), [[Guarda…]] (look…), [[Senti…]] (listen…), [[Aspetta!]] (wait!), [[Figurati!]] (no worries): all imperatives, all used as conversation fillers.
+- [[Fammi sapere.]] = Let me know. [[Fammi pensare…]] = Let me think…
+- [[Lascia stare.]] / [[Lascia perdere.]] = Forget it / never mind.
+- [[Smettila!]] = Stop it! · [[Basta!]] = Enough!
+- [[Stammi bene!]] = Take care! (warm goodbye) · [[Fai il bravo!]] = Be good!
+- [[Mettiti comodo.]] / [[Si metta comodo.]] = Make yourself comfortable.
+- [[Tieni!]] / [[Tenga!]] = Here you go! (handing something over)
+- [[Prego, dopo di lei.]] = After you. (at doors)
+
+@@ ex Tu commands | Write the *tu* imperative.
+1. (parlare) ___ più piano! => Parla
+2. (prendere) ___ un ombrello! => Prendi
+3. (venire) ___ qui! => Vieni
+4. (fare) ___ attenzione! => Fai / Fa'
+5. (dire) ___ la verità! => Di'
+6. (andare) ___ a casa! => Vai / Va'
+7. (aspettare) ___ un momento! => Aspetta
+8. (essere) ___ gentile! => Sii
+9. (non parlare) ___ ! => Non parlare
+10. (non preoccuparsi) ___ ! => Non ti preoccupare / Non preoccuparti
+
+@@ ex Add the pronoun | Combine the imperative and the pronoun.
+1. di' + mi => dimmi
+2. fa' + mi => fammi
+3. da' + mi => dammi
+4. aiuta + mi => aiutami
+5. prendi + lo => prendilo
+6. di' + gli => digli
+7. siedi + ti => siediti
+8. fa' + lo => fallo
+
+@@ ex Formal (Lei) | Make it formal.
+1. Scusa! => Scusi!
+2. Senti! => Senta!
+3. Aspetta! => Aspetti!
+4. Dimmi. => Mi dica.
+5. Vieni! => Venga!
+6. Non ti preoccupare! => Non si preoccupi!
+
+@@ ex Translate | Write in Italian.
+1. Tell me! (inf.) => Dimmi!
+2. Let me see! (inf.) => Fammi vedere!
+3. Give me a hand! (inf.) => Dammi una mano!
+4. Go straight on and turn right. (formal) => Vada dritto e giri a destra.
+5. Don't worry! (inf.) => Non ti preoccupare! / Non preoccuparti!
+6. Please, take a seat. (formal) => Prego, si accomodi.
+7. Let's go! => Andiamo!
+8. Wait a moment! (inf.) => Aspetta un momento!
+9. Don't touch! (inf.) => Non toccare!
+10. Forget it. => Lascia stare. / Lascia perdere.
+11. Hurry up, guys! => Sbrigatevi, ragazzi!
+12. Tell him to call me. => Digli di chiamarmi.
+13. Don't tell anyone! (inf.) => Non dirlo a nessuno!
+14. Take care! => Stammi bene!
+15. Let me know! (inf.) => Fammi sapere!
+
+@@ mission
+- Ask for directions and **write down** the imperatives you hear (*vada, giri, prenda, attraversi…*).
+- Use [[Dammi]] / [[Fammi]] with a friend or partner today.
+- When someone apologises for something small, answer [[Lascia stare!]] or [[Figurati!]]
+- Read a recipe in Italian (any food website): recipes are written in imperatives (*taglia, aggiungi, mescola, cuoci*).
+- Say [[Prego, dopo di lei]] at a door.
+
+@@ vocab
+v A2 | guardare | to look (at), to watch |
+v A2 | girare | to turn |
+v A2 | toccare | to touch |
+v A2 | lasciare | to leave (something); to let |
+v A2 | smettere | to stop (doing) | smesso; smettila!
+v A2 | accomodarsi | to take a seat, to come in |
+v A2 | fare attenzione | to pay attention, be careful |
+v B1 | disturbare | to disturb, to bother |
+v B1 | tagliare | to cut |
+v B1 | aggiungere | to add | aggiunto
+v B1 | mescolare | to mix, to stir |
+v B1 | cuocere | to cook (heat) | cotto
+n A2 | la pazienza | patience |
+n A2 | l'attenzione (f) | attention |
+n A2 | la mano | hand | dare una mano = to help
+n A2 | il momento | moment |
+n A2 | il viaggio | trip | Buon viaggio!
+fn A2 | dimmi / fammi / dammi | tell me / let me / give me |
+ph A2 | Dai! | Come on! |
+ph A2 | Guarda… / Senti… | Look… / Listen… |
+ph A2 | Aspetta! | Wait! | form. Aspetti!
+ph A2 | Prego, si accomodi. | Please come in / sit down. |
+ph A2 | Fai attenzione! | Be careful! |
+ph A2 | Lascia stare. | Forget it. Never mind. |
+ph A2 | Basta! | Enough! |
+ph A2 | Buon viaggio! | Have a good trip! |
+ph A2 | Tieni! / Tenga! | Here you go! |
+ph A2 | Prego, dopo di lei. | After you. |
+ph A2 | Dammi una mano. | Give me a hand. |
+ph B1 | Abbi pazienza. | Be patient. |
+ph B1 | Stammi bene! | Take care! |
+ph B1 | Smettila! | Stop it! |
+ph B1 | Mettiti comodo. | Make yourself comfortable. |
+ph B1 | Lascia perdere. | Forget it. Drop it. |

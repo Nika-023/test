@@ -1,0 +1,146 @@
+TITLE: Would, Could, Should (Conditional)
+LEVEL: B1
+GOAL: Polite requests · advice (you should…) · wishes (I'd love to…) · reported news
+
+## Form: future stem + conditional endings
+
+Take the **future stem** (Chapter 14, including all irregulars) and add **-ei, -esti, -ebbe, -emmo, -este, -ebbero**:
+
+| | parlare → parler- | essere → sar- | volere → vorr- | potere → potr- | dovere → dovr- |
+|---|---|---|---|---|---|
+| io | parler**ei** | sar**ei** | vorr**ei** | potr**ei** | dovr**ei** |
+| tu | parler**esti** | sar**esti** | vorr**esti** | potr**esti** | dovr**esti** |
+| lui/lei | parler**ebbe** | sar**ebbe** | vorr**ebbe** | potr**ebbe** | dovr**ebbe** |
+| noi | parler**emmo** | sar**emmo** | vorr**emmo** | potr**emmo** | dovr**emmo** |
+| voi | parler**este** | sar**este** | vorr**este** | potr**este** | dovr**este** |
+| loro | parler**ebbero** | sar**ebbero** | vorr**ebbero** | potr**ebbero** | dovr**ebbero** |
+
+Same irregular stems as the future: *avrei, andrei, farei, starei, darei, verrei, berrei, rimarrei, saprei, vedrei, vivrei, terrei*.
+
+> ⚠ Listen: **-emmo** (conditional: *parleremmo*, we would speak) vs **-emo** (future: *parleremo*, we will speak). The double **mm** is the only difference. 🔊 Compare them in Google Translate.
+
+## What it's used for
+
+| Use | Example |
+|---|---|
+| **Polite requests** | [[Potrebbe aiutarmi?]] · [[Mi farebbe un favore?]] · [[Avrebbe un minuto?]] |
+| **Wishes** | [[Vorrei vivere in Italia.]] · [[Mi piacerebbe imparare a cucinare.]] |
+| **Advice** (should) | [[Dovresti riposarti.]] · [[Al posto tuo, andrei dal medico.]] (If I were you…) |
+| **Hypothetical** | [[Sarebbe bello!]] · [[Non saprei.]] (I wouldn't know) |
+| **Suggestions** | [[Potremmo andare al mare.]] · [[Che ne diresti di…?]] (How about…?) |
+| **Unconfirmed news** (journalism) | [[Secondo la polizia, il ladro sarebbe fuggito in moto.]] (allegedly) |
+
+**Softening** is the big one. Compare:
+[[Voglio una birra.]] (blunt) → [[Vorrei una birra.]] (polite)
+[[Puoi chiudere la porta?]] → [[Potresti chiudere la porta?]] (more polite)
+[[Devi studiare.]] (you must) → [[Dovresti studiare.]] (you should)
+
+## Past conditional (preview)
+
+"Would have done" = **avrei / sarei + participle**: [[Sarei venuto, ma ero malato.]] (I would have come, but I was ill.) Full details in Chapter 23.
+
+@@ examples
+Vorrei prenotare una camera per due notti. | I'd like to book a room for two nights.
+Potrebbe parlare più lentamente, per favore? | Could you speak more slowly, please?
+Mi piacerebbe tanto visitare la Sicilia. | I'd really love to visit Sicily.
+Dovresti provare la carbonara qui, è fantastica. | You should try the carbonara here, it's fantastic.
+Al posto tuo, prenderei il treno. | If I were you, I'd take the train.
+Sarebbe bello vivere al mare. | It would be nice to live by the sea.
+Ti dispiacerebbe chiudere la finestra? | Would you mind closing the window?
+Potremmo vederci sabato, se vuoi. | We could meet on Saturday, if you want.
+Che ne diresti di una passeggiata? | How about a walk?
+Non saprei, devo pensarci. | I wouldn't know, I have to think about it.
+Avrebbe un attimo? Vorrei chiederle una cosa. | Would you have a moment? I'd like to ask you something.
+Al tuo posto non direi niente. | In your place I wouldn't say anything.
+Secondo i giornali, il ministro si dimetterebbe. | According to the papers, the minister is set to resign.
+Berrei volentieri un altro bicchiere. | I'd gladly have another glass.
+
+@@ native
+- [[Non saprei.]] = "I wouldn't know / I'm not sure." A soft *I don't know*.
+- [[Ci mancherebbe!]] = "Of course! Don't mention it!" (Chapter 7) · [[Ci vorrebbe…]] = What we need is…: [[Ci vorrebbe un caffè!]]
+- [[Magari!]] still = If only!
+- [[Sarebbe ora!]] = About time!
+- [[Ci starebbe bene un…]] = A … would go well here: [[Ci starebbe bene un bicchiere di vino.]]
+- [[Io direi di…]] = I'd say we… (polite suggestion): [[Io direi di andare.]]
+- [[Come sarebbe?!]] = "What do you mean?!" (surprised/annoyed).
+- Shop/restaurant staff: [[Desidera?]] / [[Cosa le porto?]] → you: [[Prenderei…]] (I'd take…). Sounds very polished.
+
+@@ ex Form | Write the conditional.
+1. io (volere) => vorrei
+2. tu (potere) => potresti
+3. lui (dovere) => dovrebbe
+4. noi (essere) => saremmo
+5. voi (andare) => andreste
+6. loro (fare) => farebbero
+7. io (avere) => avrei
+8. tu (venire) => verresti
+9. lei (piacere) → mi ___ => piacerebbe
+10. noi (prendere) => prenderemmo
+
+@@ ex Make it polite | Rewrite with the conditional.
+1. Voglio un caffè. => Vorrei un caffè.
+2. Puoi aiutarmi? => Potresti aiutarmi?
+3. Può ripetere? => Potrebbe ripetere?
+4. Hai un minuto? => Avresti un minuto?
+5. Devi dormire di più. => Dovresti dormire di più.
+6. Ti dispiace aspettare? => Ti dispiacerebbe aspettare?
+
+@@ ex Translate | Write in Italian.
+1. I'd like to book a table for tonight. => Vorrei prenotare un tavolo per stasera.
+2. Could you speak more slowly? (formal) => Potrebbe parlare più lentamente?
+3. I'd love to live in Italy. => Mi piacerebbe vivere in Italia.
+4. You should rest. (inf.) => Dovresti riposarti.
+5. If I were you, I'd go. => Al posto tuo, andrei.
+6. It would be great! => Sarebbe fantastico!
+7. Would you mind closing the door? (inf.) => Ti dispiacerebbe chiudere la porta?
+8. We could go to the beach. => Potremmo andare al mare.
+9. How about a pizza? (inf.) => Che ne diresti di una pizza?
+10. I'm not sure. => Non saprei.
+11. I'd have the fish. (ordering) => Prenderei il pesce.
+12. Would you have a moment? (formal) => Avrebbe un momento?
+13. They would come, but they don't have time. => Verrebbero, ma non hanno tempo.
+14. About time! => Sarebbe ora!
+15. What we need is a holiday! => Ci vorrebbe una vacanza!
+
+@@ mission
+- Order once this week with [[Prenderei…]] and once with [[Vorrei…]]
+- Ask a stranger [[Potrebbe…?]] instead of *Può…?*
+- Give a friend advice using [[Dovresti…]] or [[Al posto tuo…]]
+- Tell someone 3 things you'd love to do in Italy: [[Mi piacerebbe…]]
+- Suggest a plan with [[Che ne dici di…?]] / [[Potremmo…]]
+
+@@ vocab
+v B1 | piacerebbe (a qn) | (someone) would like | mi piacerebbe
+v B1 | consigliare di | to advise to |
+v B1 | dimettersi | to resign | dimesso
+v B1 | fuggire | to flee, escape | (ess.)
+v B1 | desiderare | to wish, to desire | Desidera? = What would you like?
+v B1 | proporre | to propose, suggest | irr.: propongo, proposto
+v B1 | suggerire | to suggest | suggerisco
+n B1 | il favore | favour | per favore
+n B1 | il consiglio | advice; council |
+n B1 | la passeggiata | walk, stroll |
+n B1 | il ladro | thief |
+n B1 | la polizia | police |
+n B1 | il ministro | minister |
+n B1 | il governo | government |
+n B1 | la notizia | piece of news |
+n B1 | il posto | place | al posto tuo = in your place
+n B1 | la moto | motorbike | f., invariable
+adj B1 | malato | ill, sick |
+adj B1 | disponibile | available |
+adv B1 | lentamente | slowly |
+adv B1 | volentieri | gladly |
+fn B1 | secondo | according to |
+ph B1 | Potrebbe…? | Could you…? (formal) |
+ph B1 | Mi piacerebbe… | I'd love to… |
+ph B1 | Dovresti… | You should… |
+ph B1 | Al posto tuo… | If I were you… |
+ph B1 | Sarebbe bello! | It would be nice! |
+ph B1 | Non saprei. | I wouldn't know. |
+ph B1 | Che ne diresti di…? | How about…? |
+ph B1 | Prenderei… | I'd have… (ordering) |
+ph B1 | Ci vorrebbe… | What we need is… |
+ph B1 | Sarebbe ora! | About time! |
+ph B1 | Io direi di… | I'd suggest we… |
+ph B1 | Come sarebbe?! | What do you mean?! |

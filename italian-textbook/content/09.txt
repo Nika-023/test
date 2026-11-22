@@ -1,0 +1,203 @@
+TITLE: The Past (Passato Prossimo)
+LEVEL: A2
+GOAL: Say what you did · avere or essere? · the irregular past participles you'll actually use
+
+## How it's built
+
+**avere / essere (present) + past participle.** This is *the* spoken past tense: "I ate", "I have eaten" and "I did eat" are all the same in Italian.
+
+| Infinitive | Participle | Example |
+|---|---|---|
+| -**are** → -**ato** | parlare → parl**ato** | [[Ho parlato con Marco.]] |
+| -**ere** → -**uto** | vendere → vend**uto** | [[Abbiamo venduto la macchina.]] |
+| -**ire** → -**ito** | dormire → dorm**ito** | [[Hai dormito bene?]] |
+
+## *Avere* or *essere*?
+
+**Most verbs use avere.** Use **essere** with:
+
+1. **Movement verbs** (to/from a place): *andare, venire, arrivare, partire, tornare, uscire, entrare, salire, scendere, cadere*
+2. **Change of state** / staying: *nascere* (be born), *morire* (die), *diventare* (become), *crescere* (grow up), *rimanere, stare, restare*
+3. **essere** itself, **piacere**, **succedere** (happen), **costare**, **durare**, **mancare**, **sembrare**
+4. **All reflexive verbs** (*alzarsi, svegliarsi…* → Chapter 10)
+
+**With essere, the participle agrees with the subject like an adjective:**
+
+| | andare |
+|---|---|
+| io | sono andat**o** / andat**a** |
+| tu | sei andat**o** / andat**a** |
+| lui / lei | è andat**o** / è andat**a** |
+| noi | siamo andat**i** / andat**e** |
+| voi | siete andat**i** / andat**e** |
+| loro | sono andat**i** / andat**e** |
+
+[[Giulia è arrivata ieri.]] · [[I ragazzi sono usciti.]] · [[Mi è piaciuta la cena.]] (*la cena* is feminine → *piaciuta*)
+
+With **avere** the participle **doesn't change**: [[Giulia ha mangiato.]] · [[Le ragazze hanno mangiato.]]
+
+> **Test:** does the verb take a direct object (*eat something, buy something*)? → **avere**. Does it describe moving somewhere or something happening to the subject? → probably **essere**.
+
+## Irregular participles: learn these 30
+
+| Infinitive | Participle | | Infinitive | Participle |
+|---|---|---|---|---|
+| essere | **stato** (ess.) | | fare | **fatto** |
+| dire | **detto** | | vedere | **visto** |
+| prendere | **preso** | | mettere | **messo** |
+| leggere | **letto** | | scrivere | **scritto** |
+| aprire | **aperto** | | chiudere | **chiuso** |
+| bere | **bevuto** | | venire | **venuto** (ess.) |
+| rimanere | **rimasto** (ess.) | | nascere | **nato** (ess.) |
+| morire | **morto** (ess.) | | succedere | **successo** (ess.) |
+| scegliere | **scelto** | | spendere | **speso** |
+| chiedere | **chiesto** | | rispondere | **risposto** |
+| perdere | **perso** | | vincere | **vinto** |
+| decidere | **deciso** | | ridere | **riso** |
+| correre | **corso** | | scendere | **sceso** (ess.) |
+| offrire | **offerto** | | soffrire | **sofferto** |
+| vivere | **vissuto** | | piacere | **piaciuto** (ess.) |
+| rompere | **rotto** | | conoscere | **conosciuto** |
+
+## Word order & time words
+
+- **non** before the auxiliary: [[Non ho capito.]]
+- Short adverbs go **between** auxiliary and participle: [[Ho già mangiato.]] · [[Non sono mai stato a Venezia.]] · [[Non ho ancora finito.]] · [[Hai sempre vissuto qui?]]
+- Time words: [[ieri]], [[ieri sera]], [[l'altro ieri]] (day before yesterday), [[la settimana scorsa]], [[l'anno scorso]], [[due giorni fa]], [[stamattina]], [[poco fa]] (a moment ago).
+- **Sei mai stato a…?** = Have you ever been to…? (→ *essere stato*)
+
+@@ examples
+Cosa hai fatto ieri sera? | What did you do last night?
+Sono andato al cinema con degli amici. | I went to the cinema with some friends. (man)
+Sono andata al cinema con delle amiche. | I went to the cinema with some friends. (woman)
+Abbiamo mangiato benissimo. | We ate really well.
+Non ho capito, può ripetere? | I didn't understand, can you repeat?
+Il treno è partito in ritardo. | The train left late.
+Ho perso il portafoglio! | I've lost my wallet!
+Sei mai stato a Napoli? – No, mai. | Have you ever been to Naples? – No, never.
+Mia figlia è nata nel 2010. | My daughter was born in 2010.
+Ho già visto questo film. | I've already seen this film.
+Hanno deciso di restare un'altra settimana. | They decided to stay another week.
+Che cosa è successo? | What happened?
+Mi è piaciuta molto la mostra. | I really liked the exhibition.
+Quanto hai speso? | How much did you spend?
+
+@@ native
+- [[Che è successo?]] / [[Cos'è successo?]] = "What happened?" Hear it everywhere.
+- [[Ho capito.]] = "Got it / I see." Italians say it constantly, even meaning "OK, OK…". [[Non ho capito]] = I didn't catch that.
+- [[Ci sono stato.]] = "I've been there." · [[Ci sei mai stato?]] = Have you ever been there?
+- [[È andata bene!]] / [[Com'è andata?]] = "It went well!" / "How did it go?"
+- [[Ho sbagliato.]] = "I made a mistake / my bad." [[Ho sbagliato strada]] = I took the wrong road.
+- [[Sono rimasto senza soldi / senza batteria.]] = I ran out of money / battery.
+- [[Ho fatto tardi.]] = I was late / stayed up late. [[Ho fatto in tempo.]] = I made it in time.
+- In the **north**, this is used for *all* past events. In the **south** you'll also hear the *passato remoto* (Chapter 26): *andai, feci…*, even for yesterday.
+
+@@ ex Avere or essere? | Write the auxiliary (present tense) and make the participle agree if needed.
+1. Io ___ mangiat__ una pizza. => ho mangiato
+2. Maria ___ arrivat__ alle otto. => è arrivata
+3. Noi ___ partit__ presto. (two men) => siamo partiti
+4. Loro ___ comprat__ una casa. => hanno comprato
+5. Tu ___ uscit__ ieri sera? (a woman) => sei uscita
+6. Le ragazze ___ tornat__ a casa. => sono tornate
+7. Voi ___ dormit__ bene? => avete dormito
+8. Il film mi ___ piaciut__ molto. => è piaciuto
+9. La festa ___ durat__ fino all'alba. => è durata
+10. Io ___ stat__ male ieri. (a man) => sono stato
+
+@@ ex Irregular participles | Write the passato prossimo.
+1. io (fare) => ho fatto
+2. tu (vedere) => hai visto
+3. lui (dire) => ha detto
+4. noi (prendere) => abbiamo preso
+5. loro (scrivere) => hanno scritto
+6. io (bere) => ho bevuto
+7. lei (venire) => è venuta
+8. voi (leggere) => avete letto
+9. io (perdere) => ho perso
+10. loro (rimanere, m.) => sono rimasti
+11. tu (aprire) => hai aperto
+12. lui (rompere) => ha rotto
+
+@@ ex Translate | Write in Italian. Watch essere/avere and agreement.
+1. What did you do yesterday? (inf.) => Cosa hai fatto ieri?
+2. I went to the beach. => Sono andato/andata al mare.
+3. We ate in a great restaurant. => Abbiamo mangiato in un ristorante buonissimo.
+4. I didn't understand. => Non ho capito.
+5. What happened? => Cos'è successo? / Che è successo?
+6. Have you ever been to Venice? (inf.) => Sei mai stato/stata a Venezia?
+7. I've already paid. => Ho già pagato.
+8. The train left ten minutes ago. => Il treno è partito dieci minuti fa.
+9. She was born in Rome. => È nata a Roma.
+10. I lost my keys! => Ho perso le chiavi!
+11. I haven't finished yet. => Non ho ancora finito.
+12. Did you like the city? (inf.) => Ti è piaciuta la città?
+13. They stayed at home. => Sono rimasti a casa.
+14. I took the wrong road. => Ho sbagliato strada.
+15. How did it go? => Com'è andata?
+
+@@ mission
+- Every evening this week: say **5 sentences** about your day out loud in the passato prossimo (*Stamattina sono andato…, ho comprato…, ho visto…*).
+- Ask an Italian [[Com'è andato il weekend?]] / [[Cosa hai fatto ieri?]] and listen for participles.
+- When someone explains something, say [[Ho capito]] (or [[Non ho capito]]) instead of nodding.
+- In a restaurant, tell the waiter [[Abbiamo mangiato benissimo, grazie!]]
+- Tell someone one place you've been in Italy and one place you've *never* been: *Sono stato a…, non sono mai stato a…*
+
+@@ vocab
+v A2 | succedere | to happen | (ess.) successo
+v A2 | nascere | to be born | (ess.) nato
+v A2 | morire | to die | (ess.) morto
+v A2 | diventare | to become | (ess.)
+v A2 | crescere | to grow (up) | (ess.) cresciuto
+v A2 | restare | to stay, to remain | (ess.)
+v A2 | cadere | to fall | (ess.)
+v A2 | durare | to last | (ess.)
+v A2 | vendere | to sell |
+v A2 | perdere | to lose; to miss (train) | perso
+v A2 | vincere | to win | vinto
+v A2 | spendere | to spend (money) | speso
+v A2 | decidere | to decide | deciso
+v A2 | correre | to run | corso
+v A2 | rompere | to break | rotto
+v A2 | conoscere | to know (people, places); to meet | conosciuto
+v A2 | sbagliare | to make a mistake, to get wrong |
+v A2 | dimenticare | to forget |
+v A2 | ricordare | to remember |
+v A2 | visitare | to visit (a place) |
+v A2 | incontrare | to meet (by chance or plan) |
+v A2 | invitare | to invite |
+v A2 | festeggiare | to celebrate |
+v B1 | soffrire | to suffer | sofferto
+v B1 | sembrare | to seem | (ess.)
+n A2 | il portafoglio | wallet |
+n A2 | la batteria | battery |
+n A2 | la festa | party; holiday |
+n A2 | la mostra | exhibition |
+n A2 | la gita | trip, outing |
+n A2 | il viaggio | journey, trip |
+n A2 | la strada | road, way |
+n A2 | il compleanno | birthday |
+n A2 | l'alba (f) | dawn |
+n A2 | il tramonto | sunset |
+adj A2 | scorso | last (previous) | la settimana scorsa
+adj A2 | stupendo | wonderful |
+adj A2 | fantastico | fantastic |
+adj A2 | divertente | fun, funny |
+adj A2 | noioso | boring |
+adv A2 | stamattina | this morning |
+adv A2 | ieri sera | last night |
+adv A2 | l'altro ieri | the day before yesterday |
+adv A2 | poco fa | a moment ago |
+adv A2 | finalmente | finally, at last |
+adv A2 | appena | just; as soon as | sono appena arrivato
+fn A2 | senza | without |
+fn A2 | fino a | until, up to |
+ph A2 | Cos'è successo? | What happened? |
+ph A2 | Ho capito. | Got it. / I see. |
+ph A2 | Com'è andata? | How did it go? |
+ph A2 | È andata bene. | It went well. |
+ph A2 | Sei mai stato a…? | Have you ever been to…? |
+ph A2 | Ci sono stato. | I've been there. |
+ph A2 | Ho sbagliato. | My mistake. / I got it wrong. |
+ph A2 | Ho fatto tardi. | I was late; I stayed up late. |
+ph A2 | fare in tempo | to make it in time |
+ph B1 | rimanere senza… | to run out of… |

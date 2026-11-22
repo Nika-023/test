@@ -1,0 +1,172 @@
+TITLE: "One Does" and the Passive
+LEVEL: B1
+GOAL: Impersonal *si* (you/people/one) · passive with *si* · passive with *essere* and *venire* · reading signs and instructions
+
+## Impersonal *si*: "you / people / one"
+
+**si + 3rd person singular verb** = general statements, no specific person (English: "you", "people", "one", "we"):
+
+[[In Italia si mangia bene.]] (You eat well in Italy.)
+[[Come si dice "fork" in italiano?]] (How do you say…?)
+[[Qui non si fuma.]] (No smoking here.)
+[[Si vive bene a Bologna.]] (Life is good in Bologna.)
+[[Si può entrare?]] (Can one go in?)
+
+**With a plural noun, the verb goes plural** (this is the "passive si"):
+[[In questo negozio si vende il pane.]] → [[In questo negozio si vendono i giornali.]]
+[[Si affitta appartamento.]] / [[Si affittano camere.]] (Room(s) for rent; on signs.)
+[[Come si scrivono queste parole?]]
+
+**Adjectives after impersonal si + essere are plural**: [[Quando si è stanchi, si dorme bene.]] (When you're tired, you sleep well.)
+
+**Reflexive verbs**: *si si* → **ci si**: [[Ci si diverte molto qui.]] (You have a lot of fun here.) · [[Ci si abitua.]] (You get used to it.)
+
+**Past tense**: always **essere**: [[Si è mangiato benissimo.]] · [[Si sono vendute tutte le copie.]]
+
+## Signs you'll see everywhere
+
+| Sign | Meaning |
+|---|---|
+| [[Si prega di non toccare.]] | Please don't touch |
+| [[Si prega di chiudere la porta.]] | Please close the door |
+| [[Vietato fumare]] · [[Vietato l'accesso]] | No smoking · No entry |
+| [[Si affitta]] · [[Vendesi]] · [[Affittasi]] | For rent · For sale (old-style) |
+| [[Chiuso per ferie]] | Closed for holidays (August!) |
+| [[Spingere]] · [[Tirare]] | Push · Pull |
+| [[Uscita di sicurezza]] | Emergency exit |
+| [[Lavori in corso]] | Roadworks / work in progress |
+| [[Non funziona]] / [[Guasto]] | Out of order |
+| [[Prenotazione obbligatoria]] | Booking required |
+| [[Saldi]] · [[Sconto del 30%]] | Sales · 30% off |
+| [[Cassa automatica]] · [[Solo contanti]] | Self-checkout · Cash only |
+
+## Passive with *essere*
+
+**essere + participle** (agrees with subject) + **da** (by):
+
+[[Il Colosseo è stato costruito nel primo secolo.]] (was built)
+[[La Gioconda è stata dipinta da Leonardo.]]
+[[Le finestre sono pulite ogni settimana.]]
+
+## Passive with *venire*
+
+**venire** can replace *essere* in simple tenses (not compound ones). It emphasises the **action** (is done) rather than the state (is):
+[[La porta viene chiusa alle otto.]] (The door gets closed at 8.) vs [[La porta è chiusa.]] (The door is closed.)
+[[Il pane viene fatto ogni mattina.]] (The bread is made every morning.)
+
+## *Andare* + participle = "must be done"
+
+[[Il biglietto va convalidato.]] (The ticket must be validated.) · [[Questo vino va servito freddo.]] · [[Le scarpe vanno tolte.]] (Shoes must be taken off.) Very common in instructions.
+
+@@ examples
+In Italia si mangia tardi. | In Italy people eat late.
+Come si dice "spoon" in italiano? | How do you say "spoon" in Italian?
+Qui si parla inglese. | English is spoken here.
+Da qui si vede tutta la città. | You can see the whole city from here.
+Dove si comprano i biglietti dell'autobus? | Where do you buy bus tickets?
+Si affittano camere per studenti. | Rooms for rent for students.
+Ci si abitua presto al caffè italiano. | You quickly get used to Italian coffee.
+Si prega di non lasciare bagagli incustoditi. | Please don't leave luggage unattended.
+Questa chiesa è stata costruita nel Trecento. | This church was built in the 14th century.
+Il museo è stato chiuso per lavori. | The museum has been closed for works.
+La pasta viene fatta a mano. | The pasta is made by hand.
+Il biglietto va timbrato prima di salire. | The ticket must be stamped before boarding.
+Non si sa mai. | You never know.
+Si è fatto tardi! | It's got late!
+
+@@ native
+- [[Si fa così.]] = This is how it's done.
+- [[Non si fa!]] = You don't do that! (scolding children, or adults).
+- [[Come si fa a…?]] = How do you…? [[Come si fa ad arrivare in centro?]]
+- [[Si vede che…]] = You can tell that…: [[Si vede che sei stanco.]]
+- [[Si dice che…]] = They say that… / Rumour has it…
+- [[Si va?]] / [[Si parte!]] = Shall we go? / Let's go! (Tuscans use *si* for *noi* all the time: *noi si va* = we go).
+- [[Mi si è rotto il telefono.]] = My phone broke (on me). *si* for things that "happen to you".
+- Dates of centuries: **il Trecento** = 1300s, **il Quattrocento** = 1400s, **il Cinquecento** = 1500s… You'll see them in every museum.
+
+@@ ex Impersonal si | Rewrite using *si*.
+1. In Italia la gente mangia bene. => In Italia si mangia bene.
+2. Qui le persone non fumano. => Qui non si fuma.
+3. Come dite "thank you" in italiano? => Come si dice "thank you" in italiano?
+4. Dove compriamo i biglietti? => Dove si comprano i biglietti?
+5. In questo negozio vendono libri. => In questo negozio si vendono libri.
+6. Qui la gente si diverte. => Qui ci si diverte.
+7. Da qui vediamo il mare. => Da qui si vede il mare.
+8. Quando uno è stanco, lavora male. => Quando si è stanchi, si lavora male.
+
+@@ ex Passive | Make it passive with *essere* (keep the tense).
+1. Leonardo ha dipinto la Gioconda. => La Gioconda è stata dipinta da Leonardo.
+2. I Romani hanno costruito il Colosseo. => Il Colosseo è stato costruito dai Romani.
+3. Mia madre prepara la cena. => La cena è preparata da mia madre.
+4. Il cameriere ha portato i piatti. => I piatti sono stati portati dal cameriere.
+5. Molti turisti visitano Venezia. => Venezia è visitata da molti turisti.
+6. Hanno chiuso il museo. => Il museo è stato chiuso.
+
+@@ ex Translate | Write in Italian.
+1. How do you say "fork" in Italian? => Come si dice "fork" in italiano?
+2. You eat very well here. => Qui si mangia benissimo.
+3. Smoking is not allowed here. => Qui non si fuma. / Qui è vietato fumare.
+4. Where do you buy tickets? => Dove si comprano i biglietti?
+5. You get used to it. => Ci si abitua.
+6. Rooms for rent. => Si affittano camere.
+7. Please close the door. (sign) => Si prega di chiudere la porta.
+8. The church was built in the 1400s. => La chiesa è stata costruita nel Quattrocento.
+9. The pasta is made by hand. => La pasta viene fatta a mano. / La pasta è fatta a mano.
+10. The ticket must be validated. => Il biglietto va convalidato.
+11. You can tell he's Italian. => Si vede che è italiano.
+12. They say it's the best pizzeria in town. => Si dice che sia la miglior pizzeria della città.
+13. It's got late! => Si è fatto tardi!
+14. You never know. => Non si sa mai.
+15. How do you get to the station? => Come si fa ad arrivare alla stazione?
+
+@@ mission
+- Photograph 5 signs with *si*, *vietato* or *va + participle* and translate them.
+- In a museum, find 3 artworks and read the date in centuries (*il Quattrocento, il Cinquecento…*).
+- Ask [[Come si dice…?]] at least 3 times this week. It's how you learn new words from real people.
+- Ask a local [[Come si fa a…?]] (*fare il biglietto, arrivare a…, prenotare…*).
+- Describe life in Italy with 5 *si* sentences: *In Italia si cena tardi, si beve il caffè al banco…*
+
+@@ vocab
+v B1 | affittare | to rent (out) |
+v B1 | abituarsi (a) | to get used to |
+v B1 | costruire | to build | costruisco
+v B1 | dipingere | to paint | dipinto
+v B1 | preparare | to prepare |
+v B1 | funzionare | to work (machines) | non funziona
+v B1 | spingere | to push | spinto
+v B1 | tirare | to pull |
+v B1 | togliere | to take off, remove | tolgo, tolto
+v B1 | timbrare | to stamp (a ticket) |
+v B1 | pregare | to pray; to request | si prega di…
+n B1 | il bagaglio | luggage |
+n B1 | la chiesa | church |
+n B1 | il secolo | century |
+n B1 | le ferie | holidays (from work) | chiuso per ferie
+n B1 | l'uscita (f) | exit |
+n B1 | l'entrata (f) | entrance |
+n B1 | la sicurezza | safety, security |
+n B1 | i lavori | (building) works |
+n B1 | la prenotazione | booking, reservation |
+n B1 | i saldi | sales |
+n B1 | lo sconto | discount |
+n B1 | la copia | copy |
+n B1 | lo studente / la studentessa | student |
+n B1 | l'opera (f) | work (of art); opera |
+n B1 | il quadro | painting |
+adj B1 | obbligatorio | compulsory |
+adj B1 | guasto | out of order, broken |
+adj B1 | incustodito | unattended |
+num B1 | il Trecento · il Quattrocento | the 1300s · the 1400s |
+num B1 | il Cinquecento · il Seicento | the 1500s · the 1600s |
+fn B1 | si | one, you, people (impersonal) |
+fn B1 | ci si | one (with reflexive verbs) |
+ph B1 | Come si dice…? | How do you say…? |
+ph B1 | Come si fa a…? | How do you…? |
+ph B1 | Si vede che… | You can tell that… |
+ph B1 | Si dice che… | They say that… |
+ph B1 | Non si fa! | You don't do that! |
+ph B1 | Si prega di… | Please… (signs) |
+ph B1 | Si è fatto tardi. | It's got late. |
+ph B1 | Ci si abitua. | You get used to it. |
+ph B1 | a mano | by hand |
+ph B1 | lavori in corso | works in progress |

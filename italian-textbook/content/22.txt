@@ -1,0 +1,180 @@
+TITLE: Opinions and Wishes (Present Subjunctive)
+LEVEL: B1
+GOAL: penso che sia… · voglio che tu venga… · bisogna che… · benché, prima che, purché
+
+## What the subjunctive is for
+
+The **congiuntivo** is a verb form used in the **second half** of a sentence (after *che*) when the first half expresses **opinion, doubt, wish, emotion, or necessity**: things that are subjective, not facts.
+
+| Fact → **indicative** | Subjective → **subjunctive** |
+|---|---|
+| [[So che è italiano.]] I know he's Italian. | [[Penso che sia italiano.]] I think he's Italian. |
+| [[È vero che costa poco.]] | [[Spero che costi poco.]] |
+| [[Vedo che sei stanco.]] | [[Mi sembra che tu sia stanco.]] |
+
+## Form
+
+Take the **io** form of the present, drop **-o**, then:
+**-are verbs → -i**; **-ere/-ire verbs → -a**. *Noi* = same as the present; *voi* = **-iate**; *loro* add **-no**.
+
+| | parlare (io parl-o) | prendere (io prend-o) | partire (io part-o) | finire (io fin-isc-o) |
+|---|---|---|---|---|
+| che io | parl**i** | prend**a** | part**a** | finisc**a** |
+| che tu | parl**i** | prend**a** | part**a** | finisc**a** |
+| che lui/lei | parl**i** | prend**a** | part**a** | finisc**a** |
+| che noi | parl**iamo** | prend**iamo** | part**iamo** | fin**iamo** |
+| che voi | parl**iate** | prend**iate** | part**iate** | fin**iate** |
+| che loro | parl**ino** | prend**ano** | part**ano** | finisc**ano** |
+
+Singular forms are **all the same**, so add *tu* when it's unclear: [[Voglio che tu venga.]]
+
+Because it starts from the *io* form, most "irregulars" are automatic: *faccio → faccia*, *vengo → venga*, *dico → dica*, *esco → esca*, *bevo → beva*, *posso → possa*, *voglio → voglia*, *devo → debba*, *rimango → rimanga*. You already know some from formal commands (*Mi dica, Venga, Scusi*)!
+
+**Truly irregular**, learn these:
+
+| | essere | avere | andare | stare | dare | sapere |
+|---|---|---|---|---|---|---|
+| io/tu/lui | **sia** | **abbia** | **vada** | **stia** | **dia** | **sappia** |
+| noi | siamo | abbiamo | andiamo | stiamo | diamo | sappiamo |
+| voi | siate | abbiate | andiate | stiate | diate | sappiate |
+| loro | **siano** | **abbiano** | **vadano** | **stiano** | **diano** | **sappiano** |
+
+**Past subjunctive** = *abbia / sia* + participle: [[Penso che sia già partito.]] · [[Spero che tu abbia dormito bene.]]
+
+## When to use it: triggers
+
+| Trigger type | Examples |
+|---|---|
+| **Opinion / belief** | penso che, credo che, mi sembra che, mi pare che, immagino che, suppongo che |
+| **Doubt / uncertainty** | non so se, dubito che, non sono sicuro che, può darsi che (maybe) |
+| **Wish / will** | voglio che, preferisco che, spero che, mi auguro che |
+| **Emotion** | sono contento che, mi dispiace che, ho paura che, è un peccato che |
+| **Necessity / impersonal** | bisogna che, è necessario che, è importante che, è meglio che, è possibile che |
+| **Conjunctions** | benché / sebbene (although), prima che (before), purché (provided that), affinché / perché (so that), a meno che non (unless), senza che (without) |
+
+## Same subject? Use *di* + infinitive
+
+If both halves have the **same subject**, use **di + infinitive** instead:
+[[Penso di venire.]] (I think I'll come) ≠ [[Penso che tu venga.]] (I think you're coming)
+[[Spero di vederti.]] · [[Sono contento di essere qui.]] · [[Prima di partire…]] (before leaving) vs [[Prima che tu parta…]]
+
+*Volere* takes the infinitive directly: [[Voglio andare.]] ≠ [[Voglio che tu vada.]]
+
+## Not after: *perché* (because), *anche se*, *so che*, *sono sicuro che*, *è vero che*, *dopo che*
+
+[[Sono sicuro che è aperto.]] · [[Anche se piove, esco.]]
+
+@@ examples
+Penso che sia una buona idea. | I think it's a good idea.
+Credo che il museo chiuda alle sei. | I think the museum closes at six.
+Spero che tu stia bene. | I hope you're well.
+Voglio che tu venga con me. | I want you to come with me.
+Mi sembra che abbia ragione lui. | It seems to me that he's right.
+Non so se sia vero. | I don't know if it's true.
+È meglio che partiamo presto. | It's better that we leave early.
+Bisogna che tu lo sappia. | You need to know this.
+Mi dispiace che tu non possa venire. | I'm sorry you can't come.
+Sono contenta che ti piaccia l'Italia. | I'm glad you like Italy.
+Benché sia tardi, il bar è ancora aperto. | Although it's late, the bar is still open.
+Ti presto la macchina purché tu guidi piano. | I'll lend you the car as long as you drive slowly.
+Chiamami prima che io parta. | Call me before I leave.
+Penso che abbiano già mangiato. | I think they've already eaten.
+
+@@ native
+- **In casual speech, many Italians use the indicative** after *penso che / credo che*: *penso che è…*. You'll hear it a lot. But using the subjunctive marks you as educated, and it's expected in writing, at work and in formal situations. **Learn it right; relax when listening.**
+- The easiest escape: [[Secondo me…]] + indicative = "In my opinion…": [[Secondo me è una buona idea.]] No subjunctive needed. Natives use this constantly.
+- [[Può darsi.]] = Maybe / Could be. [[Può darsi che piova.]] = It might rain.
+- [[Magari!]] alone = If only! · [[Speriamo!]] = Let's hope so! · [[Speriamo bene!]] = Fingers crossed!
+- [[Che io sappia…]] = As far as I know… · [[Non che io sappia.]] = Not that I know of.
+- [[Sia come sia…]] = Be that as it may… · [[Qualunque cosa succeda.]] = Whatever happens.
+- [[Vuoi che ti aiuti?]] = Do you want me to help you? Super useful offer.
+
+@@ ex Form | Write the present subjunctive.
+1. che io (parlare) => parli
+2. che tu (essere) => sia
+3. che lui (avere) => abbia
+4. che noi (andare) => andiamo
+5. che loro (fare) => facciano
+6. che lei (venire) => venga
+7. che voi (prendere) => prendiate
+8. che io (potere) => possa
+9. che loro (essere) => siano
+10. che tu (stare) => stia
+11. che lui (finire) => finisca
+12. che loro (andare) => vadano
+
+@@ ex Indicative or subjunctive? | Write the correct form of the verb in brackets.
+1. Penso che Marco ___ (essere) a casa. => sia
+2. So che Marco ___ (essere) a casa. => è
+3. Spero che tu ___ (stare) meglio. => stia
+4. Sono sicuro che il treno ___ (partire) alle nove. => parte
+5. È importante che voi ___ (arrivare) in orario. => arriviate
+6. Anche se ___ (piovere), usciamo. => piove
+7. Benché ___ (essere) stanco, lavora. => sia
+8. Voglio che loro ___ (sapere) la verità. => sappiano
+9. Non credo che ___ (avere) ragione. (lui) => abbia
+10. Mi sembra che ___ (fare) freddo. => faccia
+
+@@ ex Infinitive or che? | Choose *di + infinitive* or *che + subjunctive*.
+1. Spero ___ presto. (io → vederti) => di vederti
+2. Spero ___ (tu, venire) alla festa. => che tu venga
+3. Penso ___ (io, partire) domani. => di partire
+4. Prima ___ (io, uscire), chiudo la finestra. => di uscire
+5. Prima ___ (lui, arrivare), puliamo. => che arrivi
+6. Sono contento ___ (io, essere) qui. => di essere
+
+@@ ex Translate | Write in Italian.
+1. I think it's closed. => Penso che sia chiuso.
+2. I hope you're well. (inf.) => Spero che tu stia bene.
+3. I want you to come. (inf.) => Voglio che tu venga.
+4. It's better that we leave now. => È meglio che partiamo adesso.
+5. I don't think he's right. => Non penso che abbia ragione.
+6. I'm glad you like it. (inf.) => Sono contento/contenta che ti piaccia.
+7. Although it's expensive, I'm buying it. => Benché sia caro, lo compro.
+8. In my opinion, it's a good idea. => Secondo me è una buona idea.
+9. Maybe. / Could be. => Può darsi.
+10. Do you want me to help you? (inf.) => Vuoi che ti aiuti?
+11. As far as I know, it's open on Sundays. => Che io sappia, è aperto la domenica.
+12. I'm sorry you can't come. (inf.) => Mi dispiace che tu non possa venire.
+13. Call me before you leave. (inf.) => Chiamami prima di partire.
+14. I think they've already left. => Penso che siano già partiti.
+15. Fingers crossed! => Speriamo bene!
+
+@@ mission
+- Give 5 opinions out loud about Italy today, mixing [[Secondo me…]] (indicative) and [[Penso che…]] (subjunctive).
+- Offer help to someone with [[Vuoi che ti aiuti?]] / [[Vuole che la aiuti?]]
+- End a message with [[Spero che tu stia bene!]]
+- Listen for *penso che è* vs *penso che sia* in conversations. Notice who uses which.
+- Answer a question you're unsure about with [[Che io sappia…]] or [[Può darsi.]]
+
+@@ vocab
+v B1 | dubitare | to doubt |
+v B1 | supporre | to suppose | suppongo, supposto
+v B1 | augurarsi | to hope, to wish | mi auguro che
+v B1 | parere | to seem | mi pare che
+v B1 | temere | to fear |
+v B1 | sperare | to hope | spero che + subj.
+n B1 | l'opinione (f) | opinion |
+n B1 | il dubbio | doubt |
+n B1 | il desiderio | wish, desire |
+adj B1 | necessario | necessary |
+adj B1 | possibile / impossibile | possible / impossible |
+adj B1 | contento | glad |
+fn B1 | benché / sebbene | although (+ subj.) |
+fn B1 | prima che | before (+ subj.) | prima di + inf.
+fn B1 | purché | provided that |
+fn B1 | affinché | so that |
+fn B1 | a meno che (non) | unless |
+fn B1 | senza che | without (+ subj.) |
+fn B1 | secondo me | in my opinion |
+ph B1 | Penso che… / Credo che… | I think that… (+ subj.) |
+ph B1 | Mi sembra che… | It seems to me that… |
+ph B1 | Spero che… | I hope that… |
+ph B1 | È meglio che… | It's better that… |
+ph B1 | Bisogna che… | It's necessary that… |
+ph B1 | Può darsi. | Maybe. Could be. |
+ph B1 | Speriamo bene! | Fingers crossed! |
+ph B1 | Che io sappia… | As far as I know… |
+ph B1 | Vuoi che ti aiuti? | Do you want me to help you? |
+ph B1 | in orario | on time |
+ph B1 | qualunque cosa succeda | whatever happens |

@@ -1,553 +1,1698 @@
-grande,"big, great (before noun = great)",A1 adjectives ch01
-piccolo,small,A1 adjectives ch01
-alto,"tall, high",A1 adjectives ch01
-basso,"short (height), low",A1 adjectives ch01
-lungo,"long (pl. lunghi, lunghe)",A1 adjectives ch01
-corto,short (length),A1 adjectives ch01
-bello,"beautiful, nice (bel, bell', bei, begli…)",A1 adjectives ch01
-brutto,"ugly, bad",A1 adjectives ch01
-buono,"good, tasty (buon before noun)",A1 adjectives ch01
-cattivo,"bad, nasty (food: bad-tasting)",A1 adjectives ch01
-nuovo,new,A1 adjectives ch01
-vecchio,old (people & things),A1 adjectives ch01
-giovane,young,A1 adjectives ch01
-caro,expensive; dear,A1 adjectives ch01
-economico,cheap,A1 adjectives ch01
-caldo,"hot, warm",A1 adjectives ch01
-freddo,cold,A1 adjectives ch01
-facile,easy,A1 adjectives ch01
-difficile,difficult,A1 adjectives ch01
-simpatico,"nice, friendly (pl. simpatici, simpatiche)",A1 adjectives ch01
-gentile,"kind, polite",A1 adjectives ch01
-carino,"cute, pretty, nice",A1 adjectives ch01
-stanco,tired (pl. stanchi),A1 adjectives ch01
-contento,"happy, pleased",A1 adjectives ch01
-aperto,open,A1 adjectives ch01
-chiuso,closed,A1 adjectives ch01
-pulito,clean,A1 adjectives ch01
-sporco,dirty (pl. sporchi),A1 adjectives ch01
-vicino,"near, close",A1 adjectives ch01
-lontano,far,A1 adjectives ch01
-libero,"free, available (seat/time; not ""no cost"")",A1 adjectives ch01
-occupato,"busy, taken",A1 adjectives ch01
-rosso,red,A1 adjectives ch01
-giallo,yellow,A1 adjectives ch01
-verde,green,A1 adjectives ch01
-blu,(dark) blue (never changes),A1 adjectives ch01
-azzurro,"light blue, sky blue",A1 adjectives ch01
-nero,black,A1 adjectives ch01
-bianco,white (pl. bianchi),A1 adjectives ch01
-grigio,grey,A1 adjectives ch01
-rosa,pink (never changes),A1 adjectives ch01
-marrone,brown,A1 adjectives ch01
-magro,"thin, slim",A2 adjectives ch01
-antipatico,unpleasant (person),A2 adjectives ch01
-pieno,full,A2 adjectives ch01
-vuoto,empty,A2 adjectives ch01
-stretto,"narrow, tight",A2 adjectives ch01
-largo,"wide, loose (false friend: not ""large"")",A2 adjectives ch01
-antico,"ancient, old (pl. antichi)",A2 adjectives ch01
-gratis,free (no cost) (never changes),A2 adjectives ch01
-la giornata,the day (its duration) (bella giornata),A1 nouns ch01
-la gente,people (singular!),A1 nouns ch01
-la persona,person,A1 nouns ch01
-il ragazzo / la ragazza,boy / girl; boyfriend / girlfriend,A1 nouns ch01
-la camera,"room, bedroom (camera singola/doppia)",A1 nouns ch01
-il negozio,shop,A1 nouns ch01
-la farmacia,pharmacy,A1 nouns ch01
-il bancomat,ATM; debit card (invariable),A1 nouns ch01
-la strada,"road, street",A1 nouns ch01
-la piazza,square,A1 nouns ch01
-il problema,problem (masculine! pl. i problemi),A1 nouns ch01
-l'anno (m),year,A1 nouns ch01
-l'occhio (m),eye (pl. gli occhi),A1 nouns ch01
-i capelli,hair (on head) (always plural),A2 nouns ch01
-la spiaggia,beach,A2 nouns ch01
-molto,very; a lot,A1 adverbs ch01
-troppo,too; too much,A1 adverbs ch01
-poco,not very; little,A1 adverbs ch01
-abbastanza,quite; enough,A1 adverbs ch01
-qui / qua,here,A1 adverbs ch01
-lì / là,there,A1 adverbs ch01
-questo,this,A1 pronouns ch01
-quello,"that (quel, quello, quell'…)",A1 pronouns ch01
-c'è / ci sono,there is / there are,A1 pronouns ch01
-ecco,here is / there is (pointing) (eccomi = here I am),A1 pronouns ch01
-tanto,"a lot of, so much (agrees before nouns)",A1 pronouns ch01
-undici · dodici · tredici,11 · 12 · 13,A1 numbers ch01
-quattordici · quindici · sedici,14 · 15 · 16,A1 numbers ch01
-diciassette · diciotto · diciannove,17 · 18 · 19,A1 numbers ch01
-venti · trenta · quaranta,20 · 30 · 40,A1 numbers ch01
-cinquanta · sessanta · settanta,50 · 60 · 70,A1 numbers ch01
-ottanta · novanta · cento,80 · 90 · 100,A1 numbers ch01
-Che bello!,How nice!,A1 phrases ch01
-Che schifo!,Gross!,A1 phrases ch01
-Non c'è problema.,No problem.,A1 phrases ch01
-Quanti anni hai?,How old are you? (form. Quanti anni ha?),A1 phrases ch01
-Figurati! / Si figuri!,Don't mention it! No worries! (inf. / form.),A1 phrases ch01
-un attimino,just a second,A2 phrases ch01
-parlare,"to speak, to talk",A1 verbs ch02
-capire,to understand (capisco (-isc- verb)),A1 verbs ch02
-sapere,"to know (facts, how to) (irr.: so, sai, sa…)",A1 verbs ch02
-volere,"to want (irr.: voglio, vuoi, vuole…)",A1 verbs ch02
-bere,"to drink (irr.: bevo, bevi, beve…)",A1 verbs ch02
-mangiare,to eat,A1 verbs ch02
-abitare,to live (reside),A1 verbs ch02
-lavorare,to work,A1 verbs ch02
-vedere,to see,A1 verbs ch02
-fumare,to smoke,A2 verbs ch02
-ripetere,to repeat,A2 verbs ch02
-la fame,hunger (avere fame),A1 nouns ch02
-la sete,thirst (avere sete),A1 nouns ch02
-il tempo,time; weather,A1 nouns ch02
-i soldi,money (always plural),A1 nouns ch02
-l'idea (f),idea,A1 nouns ch02
-il lavoro,"work, job",A1 nouns ch02
-la carne,meat,A1 nouns ch02
-il pesce,fish,A1 nouns ch02
-il vino,wine,A1 nouns ch02
-la birra,beer,A1 nouns ch02
-la sera,evening,A1 nouns ch02
-la mattina,morning,A1 nouns ch02
-il sonno,"sleepiness, sleep (avere sonno)",A2 nouns ch02
-la fretta,hurry (avere fretta),A2 nouns ch02
-la paura,fear (avere paura di),A2 nouns ch02
-la ragione,reason; being right (avere ragione),A2 nouns ch02
-il torto,wrong (avere torto),A2 nouns ch02
-il bisogno,need (avere bisogno di),A2 nouns ch02
-la voglia,"desire, urge (avere voglia di)",A2 nouns ch02
-pronto,ready (on phone: Pronto? = Hello?),A1 adjectives ch02
-vero,true,A2 adjectives ch02
-vegetariano,vegetarian,A2 adjectives ch02
-sempre,always,A1 adverbs ch02
-mai,never; ever (in questions),A1 adverbs ch02
-più,more; (non…più) anymore,A1 adverbs ch02
-ancora,still; again; (non…ancora) yet,A1 adverbs ch02
-anche,"also, too",A1 adverbs ch02
-forse,maybe,A1 adverbs ch02
-adesso / ora,now,A1 adverbs ch02
-spesso,often,A2 adverbs ch02
-piano,slowly; quietly (più piano = slower),A2 adverbs ch02
-affatto,(non…affatto) not at all,B1 adverbs ch02
-non,not,A1 pronouns ch02
-niente / nulla,"nothing, anything",A1 pronouns ch02
-nessuno,"nobody; no (+ noun) (nessun, nessuna)",A1 pronouns ch02
-qualcosa,something,A1 pronouns ch02
-qualcuno,someone,A1 pronouns ch02
-ma,but,A1 pronouns ch02
-neanche / nemmeno,not even; neither,A2 pronouns ch02
-né … né,neither … nor,A2 pronouns ch02
-anzi,on the contrary; actually,B1 pronouns ch02
-Non lo so.,I don't know.,A1 phrases ch02
-Anch'io. / Neanch'io.,Me too. / Me neither.,A1 phrases ch02
-Io sì. / Io no.,I do. / I don't.,A1 phrases ch02
-Non capisco.,I don't understand.,A1 phrases ch02
-Può ripetere?,Can you repeat? (form.) (inf. Puoi ripetere?),A1 phrases ch02
-Di niente. / Prego.,You're welcome.,A1 phrases ch02
-Credo di sì / di no.,I think so / not.,A1 phrases ch02
-Boh.,Dunno.,A1 phrases ch02
-Non fa niente.,It doesn't matter.,A2 phrases ch02
-Sono a posto.,I'm fine / all set.,A2 phrases ch02
-Non vedo l'ora!,I can't wait!,A2 phrases ch02
-Mica male!,Not bad at all!,A2 phrases ch02
-Macché!,No way! Not at all!,A2 phrases ch02
-Per niente.,Not at all.,A2 phrases ch02
-Non ne posso più!,I can't take it anymore!,B1 phrases ch02
-Manco per sogno!,No way! Not in your dreams! (informal),B1 phrases ch02
-essere,to be (irr. (ess.)),A1 verbs ch03
-avere,to have (irr.),A1 verbs ch03
-fare,"to do, to make (irr.: faccio, fai, fa…)",A1 verbs ch03
-andare,"to go (irr. (ess.): vado, vai, va…)",A1 verbs ch03
-venire,"to come (irr. (ess.): vengo, vieni…)",A1 verbs ch03
-stare,"to stay; to be (health) (irr. (ess.): sto, stai…)",A1 verbs ch03
-dire,"to say, to tell (irr.: dico, dici…)",A1 verbs ch03
-dare,"to give (irr.: do, dai, dà…)",A1 verbs ch03
-uscire,"to go out (irr. (ess.): esco, esci…)",A1 verbs ch03
-prendere,to take; to have (food/drink),A1 verbs ch03
-dormire,to sleep,A1 verbs ch03
-finire,to finish (finisco),A1 verbs ch03
-aprire,to open,A1 verbs ch03
-chiudere,to close,A1 verbs ch03
-partire,"to leave, to depart ((ess.))",A1 verbs ch03
-arrivare,to arrive ((ess.)),A1 verbs ch03
-pagare,"to pay (paghi, paghiamo)",A1 verbs ch03
-cercare,"to look for (cerchi, cerchiamo)",A1 verbs ch03
-comprare,to buy,A1 verbs ch03
-studiare,to study,A1 verbs ch03
-scrivere,to write,A1 verbs ch03
-leggere,to read,A1 verbs ch03
-ordinare,to order,A1 verbs ch03
-aspettare,"to wait (for) (no ""for"": aspetto il bus)",A1 verbs ch03
-prenotare,"to book, to reserve",A1 verbs ch03
-preferire,to prefer (preferisco),A2 verbs ch03
-rimanere,"to stay, to remain (irr. (ess.): rimango)",A2 verbs ch03
-sentire,to hear; to feel,A2 verbs ch03
-pulire,to clean (pulisco),A2 verbs ch03
-spedire,to send (post) (spedisco),A2 verbs ch03
-tenere,"to keep, to hold (irr.: tengo, tieni)",A2 verbs ch03
-scegliere,"to choose (irr.: scelgo, scegli)",A2 verbs ch03
-salire,"to go up, to get on (irr. (ess.): salgo)",A2 verbs ch03
-scendere,"to go down, to get off ((ess.))",A2 verbs ch03
-offrire,to offer; to treat (pay for),A2 verbs ch03
-seguire,to follow,A2 verbs ch03
-mettere,to put,A2 verbs ch03
-tornare,"to return, to come back ((ess.))",A2 verbs ch03
-la colazione,breakfast,A1 nouns ch03
-il pranzo,lunch,A1 nouns ch03
-la cena,dinner,A1 nouns ch03
-il cornetto,croissant (north: la brioche),A1 nouns ch03
-l'ufficio (m),office,A1 nouns ch03
-la spesa,grocery shopping (fare la spesa),A1 nouns ch03
-il mercato,market,A1 nouns ch03
-la doccia,shower,A1 nouns ch03
-la settimana,week,A1 nouns ch03
-il mese,month,A1 nouns ch03
-il giorno,day,A1 nouns ch03
-la fila / la coda,"queue, line (fare la fila)",A2 nouns ch03
-il giro,"tour, ride, wander (fare un giro)",A2 nouns ch03
-la benzina,"petrol, gas",A2 nouns ch03
-bene,well,A1 adverbs ch03
-male,badly,A1 adverbs ch03
-domani,tomorrow,A1 adverbs ch03
-oggi,today,A1 adverbs ch03
-stasera,"tonight, this evening",A1 adverbs ch03
-veloce,fast,A1 adverbs ch03
-insieme,together,A1 adverbs ch03
-da (+ time),for / since (abito qui da un mese),A1 pronouns ch03
-ogni,every (never changes: ogni giorno),A1 pronouns ch03
-Che fai?,What are you doing? / What's up?,A1 phrases ch03
-Come va?,How's it going?,A1 phrases ch03
-Tutto bene.,All good.,A1 phrases ch03
-Così così.,So-so.,A1 phrases ch03
-Ci vediamo!,See you!,A1 phrases ch03
-Dai!,Come on!,A1 phrases ch03
-Fa caldo / freddo.,It's hot / cold (weather).,A1 phrases ch03
-Non c'è male.,Not bad.,A2 phrases ch03
-Niente di speciale.,Nothing special.,A2 phrases ch03
-Faccio io!,I'll do it / I'll get it (bill).,A2 phrases ch03
-Ci sto!,I'm in!,A2 phrases ch03
-Insomma…,"Meh, so-so; in short",A2 phrases ch03
-chiamarsi,"to be called (mi chiamo, ti chiami…)",A1 verbs ch04
-costare,to cost ((ess.)),A1 verbs ch04
-ridere,to laugh,A1 verbs ch04
-chiedere,to ask,A2 verbs ch04
-rispondere,to answer,A2 verbs ch04
-la domanda,question,A1 nouns ch04
-la risposta,answer,A1 nouns ch04
-la stazione,(train) station,A1 nouns ch04
-il treno,train,A1 nouns ch04
-l'autobus (m),bus (invariable),A1 nouns ch04
-la fermata,"stop (bus, tram)",A1 nouns ch04
-il biglietto,ticket,A1 nouns ch04
-il bagno,toilet; bathroom,A1 nouns ch04
-il museo,museum,A1 nouns ch04
-la banca,bank,A1 nouns ch04
-il posto,seat; place; job,A1 nouns ch04
-il nome,name,A1 nouns ch04
-il numero,number,A1 nouns ch04
-l'indirizzo (m),address,A1 nouns ch04
-il telefono,phone,A1 nouns ch04
-la borsa,bag,A1 nouns ch04
-l'acqua (f),water,A1 nouns ch04
-il fratello / la sorella,brother / sister,A1 nouns ch04
-il concerto,concert,A2 nouns ch04
-il cinema,cinema (invariable: i cinema),A2 nouns ch04
-inglese,English,A1 adjectives ch04
-italiano,Italian,A1 adjectives ch04
-buffo,funny (odd-funny),A2 adjectives ch04
-giusto,"right, correct; fair",A2 adjectives ch04
-chi,who,A1 pronouns ch04
-che / cosa / che cosa,what,A1 pronouns ch04
-quale,which (qual è (no apostrophe)),A1 pronouns ch04
-dove,where,A1 pronouns ch04
-quando,when,A1 pronouns ch04
-come,how; like,A1 pronouns ch04
-perché,why; because,A1 pronouns ch04
-quanto,how much (quanti/quante = how many),A1 pronouns ch04
-di chi,whose,A1 pronouns ch04
-come mai,how come,A2 pronouns ch04
-se,"if, whether",A2 pronouns ch04
-Scusi… / Scusa…,Excuse me… (form. / inf.),A1 phrases ch04
-Quanto costa?,How much does it cost?,A1 phrases ch04
-Quant'è?,How much is it (total)?,A1 phrases ch04
-Come ti chiami?,What's your name? (form. Come si chiama?),A1 phrases ch04
-Di dove sei?,Where are you from? (form. Di dov'è?),A1 phrases ch04
-Che ore sono?,What time is it?,A1 phrases ch04
-"Come, scusi?",Pardon?,A1 phrases ch04
-Posso?,May I?,A1 phrases ch04
-"…, vero? / …, no?","…, right?",A1 phrases ch04
-Davvero?,Really?,A1 phrases ch04
-Che c'è?,What's wrong? / What's up?,A2 phrases ch04
-Ma dai? / Sul serio?,Really? / Seriously?,A2 phrases ch04
-Per caso…,By any chance…,A2 phrases ch04
-"Senta, scusi…","Excuse me… (getting attention, form.) (inf. Senti, scusa)",A2 phrases ch04
-E allora?,So what?,A2 phrases ch04
-Che ne pensi? / Che ne dici?,What do you think (of it)?,B1 phrases ch04
-potere,"can, to be able, may (irr.: posso, puoi, può…)",A1 verbs ch05
-dovere,"must, to have to (irr.: devo, devi, deve…)",A1 verbs ch05
-guidare,to drive,A1 verbs ch05
-nuotare,to swim,A1 verbs ch05
-aiutare,to help,A1 verbs ch05
-cambiare,to change,A1 verbs ch05
-trovare,to find,A1 verbs ch05
-entrare,"to enter, to go in ((ess.))",A1 verbs ch05
-cucinare,to cook,A1 verbs ch05
-riuscire a,"to manage to, can (irr. (ess.): riesco)",A2 verbs ch05
-servire,to be needed; to serve (mi serve / mi servono),A2 verbs ch05
-parcheggiare,to park,A2 verbs ch05
-sedersi,"to sit down (mi siedo, ti siedi…)",A2 verbs ch05
-preoccuparsi,to worry,A2 verbs ch05
-scappare,"to run off, to escape",A2 verbs ch05
-la carta (di credito),(credit) card,A1 nouns ch05
-il tavolo,table,A1 nouns ch05
-il conto,"bill, check",A1 nouns ch05
-l'albergo (m) / l'hotel (m),hotel,A1 nouns ch05
-l'aiuto (m),help,A1 nouns ch05
-il mare,sea; seaside,A1 nouns ch05
-le chiavi,keys (sing. la chiave),A1 nouns ch05
-la finestra,window,A1 nouns ch05
-la porta,door,A1 nouns ch05
-l'ora (f),hour,A1 nouns ch05
-il cane,dog,A1 nouns ch05
-il gatto,cat,A1 nouns ch05
-il figlio / la figlia,son / daughter,A1 nouns ch05
-il passaporto,passport,A2 nouns ch05
-la presa,(electric) socket,A2 nouns ch05
-il caricabatterie,charger (invariable),A2 nouns ch05
-l'ingresso (m),entrance; entry,A2 nouns ch05
-l'uovo (m),egg (pl. le uova (irregular!)),A2 nouns ch05
-vietato,forbidden,A2 adjectives ch05
-negato,hopeless (at something) (sono negato per…),B1 adjectives ch05
-già,already,A1 adverbs ch05
-volentieri,gladly,A2 adverbs ch05
-per,for; in order to,A1 pronouns ch05
-con,with,A1 pronouns ch05
-Vorrei…,I would like…,A1 phrases ch05
-Per me…,For me… (ordering),A1 phrases ch05
-Posso avere…?,Can I have…?,A1 phrases ch05
-per favore / per piacere,please,A1 phrases ch05
-Devo andare.,I have to go.,A1 phrases ch05
-bisogna,"it's necessary, one must",A2 phrases ch05
-ci vuole / ci vogliono,"it takes (time, things)",A2 phrases ch05
-Si può?,May I? Is it allowed?,A2 phrases ch05
-Non si può.,It's not allowed.,A2 phrases ch05
-Non ce la faccio!,I can't manage / take it!,A2 phrases ch05
-Ce la fai?,Can you manage?,A2 phrases ch05
-Non c'è bisogno.,No need.,A2 phrases ch05
-Come vuoi.,As you like. (form. Come vuole.),A2 phrases ch05
-Offro io.,It's on me.,A2 phrases ch05
-Non si sa mai.,You never know.,B1 phrases ch05
-cenare,to have dinner,A1 verbs ch06
-pranzare,to have lunch,A1 verbs ch06
-telefonare (a),to phone (someone),A1 verbs ch06
-girare,to turn,A2 verbs ch06
-attraversare,to cross,A2 verbs ch06
-la casa,"house, home",A1 nouns ch06
-la scuola,school,A1 nouns ch06
-il letto,bed,A1 nouns ch06
-la cucina,kitchen; cuisine,A1 nouns ch06
-il ristorante,restaurant,A1 nouns ch06
-il supermercato,supermarket,A1 nouns ch06
-l'aeroporto (m),airport,A1 nouns ch06
-il centro,town centre (in centro),A1 nouns ch06
-la via,street (in via…),A1 nouns ch06
-la macchina,car,A1 nouns ch06
-la bici(cletta),bike,A1 nouns ch06
-il medico / il dottore,doctor,A1 nouns ch06
-la sedia,chair,A1 nouns ch06
-il libro,book,A1 nouns ch06
-il minuto,minute,A1 nouns ch06
-il quarto,quarter,A1 nouns ch06
-mezzogiorno / mezzanotte,noon / midnight,A1 nouns ch06
-il pomeriggio,afternoon,A1 nouns ch06
-la notte,night,A1 nouns ch06
-il fine settimana,weekend,A1 nouns ch06
-la vacanza,"holiday, vacation (in vacanza)",A1 nouns ch06
-la montagna,mountains (in montagna),A2 nouns ch06
-il parrucchiere,hairdresser,A2 nouns ch06
-il teatro,theatre,A2 nouns ch06
-l'orario (m),timetable; opening hours,A2 nouns ch06
-la pausa,break,A2 nouns ch06
-lunedì · martedì · mercoledì,Monday · Tuesday · Wednesday (il lunedì = every Monday),A1 numbers ch06
-giovedì · venerdì,Thursday · Friday,A1 numbers ch06
-sabato · domenica,Saturday · Sunday (la domenica (f)),A1 numbers ch06
-gennaio · febbraio · marzo,January · February · March,A1 numbers ch06
-aprile · maggio · giugno,April · May · June,A1 numbers ch06
-luglio · agosto · settembre,July · August · September,A1 numbers ch06
-ottobre · novembre · dicembre,October · November · December,A1 numbers ch06
-primo,first (il primo maggio),A1 numbers ch06
-la primavera · l'estate (f),spring · summer,A2 numbers ch06
-l'autunno (m) · l'inverno (m),autumn · winter,A2 numbers ch06
-ieri,yesterday,A1 adverbs ch06
-dopodomani,the day after tomorrow,A1 adverbs ch06
-presto,early; soon,A1 adverbs ch06
-tardi,late,A1 adverbs ch06
-subito,right away,A1 adverbs ch06
-dopo,"after, later",A1 adverbs ch06
-prima,"before, first",A1 adverbs ch06
-poi,then,A1 adverbs ch06
-dritto,straight on,A1 adverbs ch06
-dentro / fuori,inside / outside,A1 adverbs ch06
-a,"to, at, in (cities)",A1 pronouns ch06
-in,"in, to (countries, shops…)",A1 pronouns ch06
-da,from; at someone's place,A1 pronouns ch06
-di,of; from (origin),A1 pronouns ch06
-su,on,A1 pronouns ch06
-tra / fra,between; in (+ time),A1 pronouns ch06
-fa,ago (due giorni fa),A1 pronouns ch06
-sopra / sotto,on top / under,A1 pronouns ch06
-davanti a / dietro,in front of / behind,A1 pronouns ch06
-accanto a / di fronte a,next to / opposite,A1 pronouns ch06
-vicino a / lontano da,near / far from,A1 pronouns ch06
-a destra / a sinistra,on the right / left,A1 pronouns ch06
-in fondo,"at the end, at the bottom",A2 pronouns ch06
-verso,towards; around (time),A2 pronouns ch06
-A che ora…?,At what time…?,A1 phrases ch06
-e mezza / e un quarto,half past / quarter past,A1 phrases ch06
-meno un quarto,quarter to,A1 phrases ch06
-a piedi,on foot,A1 phrases ch06
-A domani! / A presto! / A dopo!,See you tomorrow / soon / later!,A1 phrases ch06
-Arrivo!,Coming! / I'll be right there!,A1 phrases ch06
-in punto,sharp (time),A2 phrases ch06
-fra poco,"soon, shortly",A2 phrases ch06
-la settimana prossima,next week,A2 phrases ch06
-il mese scorso,last month,A2 phrases ch06
-orario continuato,open all day (no lunch break),A2 phrases ch06
-piacere,to be pleasing (to like) (mi piace / mi piacciono),A1 verbs ch07
-viaggiare,to travel,A1 verbs ch07
-ballare,to dance,A1 verbs ch07
-vivere,to live ((ess. or avere)),A1 verbs ch07
-mancare,to be missing (to miss) (mi manchi = I miss you),A2 verbs ch07
-interessare,to interest (mi interessa),A2 verbs ch07
-dispiacere,to be sorry (mi dispiace),A2 verbs ch07
-andare (a qn),"to feel like (mi va, ti va?)",A2 verbs ch07
-trovarsi,to find oneself; to get on (somewhere) (mi trovo bene),A2 verbs ch07
-trovare (qn),to visit (someone) (venire a trovare),A2 verbs ch07
-raccomandarsi,to urge (Mi raccomando!),B1 verbs ch07
-la famiglia,family,A1 nouns ch07
-la madre / la mamma,mother / mum,A1 nouns ch07
-il padre / il papà,father / dad,A1 nouns ch07
-i genitori,parents,A1 nouns ch07
-il marito,husband,A1 nouns ch07
-la moglie,wife (pl. le mogli),A1 nouns ch07
-"il/la nonno, -a",grandfather / grandmother,A1 nouns ch07
-lo zio / la zia,uncle / aunt,A1 nouns ch07
-il cugino / la cugina,cousin,A1 nouns ch07
-l'amico (m) / l'amica (f),"friend (pl. amici, amiche)",A1 nouns ch07
-il film,film (invariable),A1 nouns ch07
-la musica,music,A1 nouns ch07
-il calcio,football (soccer),A1 nouns ch07
-il gelato,ice cream,A1 nouns ch07
-il dolce,dessert; sweet (i dolci),A1 nouns ch07
-la pasta,pasta; pastry,A1 nouns ch07
-il pomodoro,tomato,A1 nouns ch07
-il fiore,flower,A1 nouns ch07
-la città,"city, town (invariable)",A1 nouns ch07
-l'appartamento (m),apartment,A1 nouns ch07
-la testa,head,A1 nouns ch07
-il piede,foot,A1 nouns ch07
-la mano,hand (f.! pl. le mani),A1 nouns ch07
-la schiena,back (body),A2 nouns ch07
-la pancia,"belly, stomach",A2 nouns ch07
-il dente,tooth,A2 nouns ch07
-la gola,throat,A2 nouns ch07
-la giacca,jacket,A2 nouns ch07
-l'aereo (m),plane,A2 nouns ch07
-il fidanzato / la fidanzata,boyfriend / girlfriend (serious),A2 nouns ch07
-il Natale,Christmas,A2 nouns ch07
-doppiato,dubbed,A2 adjectives ch07
-mio / tuo / suo,"my / your / his, her",A1 pronouns ch07
-nostro / vostro / loro,our / your (pl.) / their,A1 pronouns ch07
-mi / ti / gli / le / ci / vi,to me / you / him / her / us / you all,A1 pronouns ch07
-a me / a te,to me / to you (stressed),A1 pronouns ch07
-Mi piace / Non mi piace,I like / I don't like (one thing),A1 phrases ch07
-Anche a me. / Neanche a me.,Me too. / Me neither. (with piacere),A1 phrases ch07
-Mi dispiace.,I'm sorry.,A1 phrases ch07
-Mamma mia!,Wow! / Oh my!,A1 phrases ch07
-a casa mia,at my place,A1 phrases ch07
-Ti va (di)…?,Do you feel like…?,A2 phrases ch07
-Mi fa male…,My … hurts.,A2 phrases ch07
-Mi manchi.,I miss you.,A2 phrases ch07
-un sacco,a lot (informal),A2 phrases ch07
-Mi trovo bene.,"I like it here, I'm settling in well.",A2 phrases ch07
-i miei,my parents,A2 phrases ch07
-Mi raccomando!,Please make sure! Don't forget!,B1 phrases ch07
-Ci mancherebbe!,Of course! Don't mention it!,B1 phrases ch07
-colpa mia,my fault,B1 phrases ch07
-consigliare,"to recommend, to advise",A1 verbs ch08
-provare,to try; to try on,A1 verbs ch08
-portare,to bring; to carry; to wear,A1 verbs ch08
-convalidare,to validate (ticket),A2 verbs ch08
-pesare,to weigh,A2 verbs ch08
-chiamare,to call,A2 verbs ch08
-il caffè,espresso; coffee; café,A1 nouns ch08
-il cappuccino,cappuccino,A1 nouns ch08
-il bicchiere,glass (for drinking),A1 nouns ch08
-la tazza,cup,A1 nouns ch08
-il menù,menu (invariable),A1 nouns ch08
-l'antipasto (m),starter,A1 nouns ch08
-il primo,first course (pasta etc.),A1 nouns ch08
-il secondo,main course (meat/fish),A1 nouns ch08
-il contorno,side dish,A1 nouns ch08
-il pane,bread,A1 nouns ch08
-il formaggio,cheese,A1 nouns ch08
-il prosciutto,"ham (crudo = cured, cotto = cooked)",A1 nouns ch08
-la frutta,fruit (in general),A1 nouns ch08
-la verdura,vegetables (in general),A1 nouns ch08
-il latte,milk,A1 nouns ch08
-lo zucchero,sugar,A1 nouns ch08
-il sale,salt,A1 nouns ch08
-la cassa,"till, checkout",A1 nouns ch08
-i contanti,cash,A1 nouns ch08
-lo scontrino,receipt,A1 nouns ch08
-la busta,bag; envelope,A1 nouns ch08
-la taglia,size (clothes),A1 nouns ch08
-la maglietta,T-shirt,A1 nouns ch08
-i pantaloni,trousers (always plural),A1 nouns ch08
-le scarpe,shoes,A1 nouns ch08
-il chilo / l'etto (m),kilo / 100 grams,A1 nouns ch08
-il binario,"platform, track",A1 nouns ch08
-l'andata (f) / il ritorno,outward / return trip,A1 nouns ch08
-il piano,floor (storey),A1 nouns ch08
-la volta,time (occasion) (la prima volta),A1 nouns ch08
-il coperto,cover charge,A2 nouns ch08
-il banco / il bancone,counter (bar),A2 nouns ch08
-la ricetta,prescription; recipe,A2 nouns ch08
-la febbre,fever,A2 nouns ch08
-il raffreddore,cold (illness),A2 nouns ch08
-la tosse,cough,A2 nouns ch08
-il pronto soccorso,"A&E, emergency room",A2 nouns ch08
-il ritardo,delay (in ritardo = late),A2 nouns ch08
-la tabaccheria / il tabacchi,"tobacconist (tickets, stamps)",A2 nouns ch08
-il resto,change (money); the rest,A2 nouns ch08
-la frutta secca,"nuts, dried fruit",A2 nouns ch08
-le vongole,clams,B1 nouns ch08
-frizzante / naturale,sparkling / still,A1 adjectives ch08
-allergico,allergic (allergica (f)),A1 adjectives ch08
-integrale,wholemeal,A2 adjectives ch08
-sottile,thin (slice),A2 adjectives ch08
-soppresso,cancelled (train),A2 adjectives ch08
-cento · duecento · mille,"100 · 200 · 1,000",A1 numbers ch08
-duemila · un milione,"2,000 · 1,000,000 (mila in plural)",A1 numbers ch08
-l'euro (m),euro (invariable),A1 numbers ch08
-secondo · terzo · quarto · quinto,2nd · 3rd · 4th · 5th,A1 numbers ch08
-sesto · settimo · ottavo · nono · decimo,6th · 7th · 8th · 9th · 10th,A2 numbers ch08
-Buongiorno / Buonasera,Good morning / Good evening,A1 phrases ch08
-Arrivederci!,Goodbye! (form. ArrivederLa),A1 phrases ch08
-Salve!,Hello (neutral),A1 phrases ch08
-Buona giornata! / Buona serata!,Have a nice day / evening!,A1 phrases ch08
-Ecco a lei.,Here you are.,A1 phrases ch08
-"Il conto, per favore.","The bill, please.",A1 phrases ch08
-Basta così.,That's all.,A1 phrases ch08
-Altro?,Anything else?,A1 phrases ch08
-solo andata / andata e ritorno,one way / return,A1 phrases ch08
-Buon appetito!,Enjoy your meal!,A1 phrases ch08
-Salute! / Cin cin!,Cheers! (Salute! also = bless you),A1 phrases ch08
-Sto solo guardando.,I'm just looking.,A2 phrases ch08
-Tocca a me?,Is it my turn?,A2 phrases ch08
-Chi è l'ultimo?,Who's last (in the queue)?,A2 phrases ch08
-Ho mal di…,I have a … ache,A2 phrases ch08
-a nome…,under the name…,A2 phrases ch08
-fare alla romana,to split the bill,A2 phrases ch08
-Tenga il resto.,Keep the change.,A2 phrases ch08
-Scende alla prossima?,Are you getting off at the next stop?,A2 phrases ch08
+grande,"big, great (before noun = great)",A1 adj ch01
+piccolo,small,A1 adj ch01
+alto,"tall, high",A1 adj ch01
+basso,"short (height), low",A1 adj ch01
+lungo,"long (pl. lunghi, lunghe)",A1 adj ch01
+corto,short (length),A1 adj ch01
+bello,"beautiful, nice (bel, bell', bei, begli…)",A1 adj ch01
+brutto,"ugly, bad",A1 adj ch01
+buono,"good, tasty (buon before noun)",A1 adj ch01
+cattivo,"bad, nasty (food: bad-tasting)",A1 adj ch01
+nuovo,new,A1 adj ch01
+vecchio,old (people & things),A1 adj ch01
+giovane,young,A1 adj ch01
+caro,expensive; dear,A1 adj ch01
+economico,cheap,A1 adj ch01
+caldo,"hot, warm",A1 adj ch01
+freddo,cold,A1 adj ch01
+facile,easy,A1 adj ch01
+difficile,difficult,A1 adj ch01
+simpatico,"nice, friendly (pl. simpatici, simpatiche)",A1 adj ch01
+gentile,"kind, polite",A1 adj ch01
+carino,"cute, pretty, nice",A1 adj ch01
+stanco,tired (pl. stanchi),A1 adj ch01
+contento,"happy, pleased",A1 adj ch01
+aperto,open,A1 adj ch01
+chiuso,closed,A1 adj ch01
+pulito,clean,A1 adj ch01
+sporco,dirty (pl. sporchi),A1 adj ch01
+vicino,"near, close",A1 adj ch01
+lontano,far,A1 adj ch01
+libero,"free, available (seat/time; not ""no cost"")",A1 adj ch01
+occupato,"busy, taken",A1 adj ch01
+rosso,red,A1 adj ch01
+giallo,yellow,A1 adj ch01
+verde,green,A1 adj ch01
+blu,(dark) blue (never changes),A1 adj ch01
+azzurro,"light blue, sky blue",A1 adj ch01
+nero,black,A1 adj ch01
+bianco,white (pl. bianchi),A1 adj ch01
+grigio,grey,A1 adj ch01
+rosa,pink (never changes),A1 adj ch01
+marrone,brown,A1 adj ch01
+magro,"thin, slim",A2 adj ch01
+antipatico,unpleasant (person),A2 adj ch01
+pieno,full,A2 adj ch01
+vuoto,empty,A2 adj ch01
+stretto,"narrow, tight",A2 adj ch01
+largo,"wide, loose (false friend: not ""large"")",A2 adj ch01
+antico,"ancient, old (pl. antichi)",A2 adj ch01
+gratis,free (no cost) (never changes),A2 adj ch01
+la giornata,the day (its duration) (bella giornata),A1 n ch01
+la gente,people (singular!),A1 n ch01
+la persona,person,A1 n ch01
+il ragazzo / la ragazza,boy / girl; boyfriend / girlfriend,A1 n ch01
+la camera,"room, bedroom (camera singola/doppia)",A1 n ch01
+il negozio,shop,A1 n ch01
+la farmacia,pharmacy,A1 n ch01
+il bancomat,ATM; debit card (invariable),A1 n ch01
+la strada,"road, street",A1 n ch01
+la piazza,square,A1 n ch01
+il problema,problem (masculine! pl. i problemi),A1 n ch01
+l'anno (m),year,A1 n ch01
+l'occhio (m),eye (pl. gli occhi),A1 n ch01
+i capelli,hair (on head) (always plural),A2 n ch01
+la spiaggia,beach,A2 n ch01
+molto,very; a lot,A1 adv ch01
+troppo,too; too much,A1 adv ch01
+poco,not very; little,A1 adv ch01
+abbastanza,quite; enough,A1 adv ch01
+qui / qua,here,A1 adv ch01
+lì / là,there,A1 adv ch01
+questo,this,A1 fn ch01
+quello,"that (quel, quello, quell'…)",A1 fn ch01
+c'è / ci sono,there is / there are,A1 fn ch01
+ecco,here is / there is (pointing) (eccomi = here I am),A1 fn ch01
+tanto,"a lot of, so much (agrees before nouns)",A1 fn ch01
+undici · dodici · tredici,11 · 12 · 13,A1 num ch01
+quattordici · quindici · sedici,14 · 15 · 16,A1 num ch01
+diciassette · diciotto · diciannove,17 · 18 · 19,A1 num ch01
+venti · trenta · quaranta,20 · 30 · 40,A1 num ch01
+cinquanta · sessanta · settanta,50 · 60 · 70,A1 num ch01
+ottanta · novanta · cento,80 · 90 · 100,A1 num ch01
+Che bello!,How nice!,A1 ph ch01
+Che schifo!,Gross!,A1 ph ch01
+Non c'è problema.,No problem.,A1 ph ch01
+Quanti anni hai?,How old are you? (form. Quanti anni ha?),A1 ph ch01
+Figurati! / Si figuri!,Don't mention it! No worries! (inf. / form.),A1 ph ch01
+un attimino,just a second,A2 ph ch01
+parlare,"to speak, to talk",A1 v ch02
+capire,to understand (capisco (-isc- verb)),A1 v ch02
+sapere,"to know (facts, how to) (irr.: so, sai, sa…)",A1 v ch02
+volere,"to want (irr.: voglio, vuoi, vuole…)",A1 v ch02
+bere,"to drink (irr.: bevo, bevi, beve…)",A1 v ch02
+mangiare,to eat,A1 v ch02
+abitare,to live (reside),A1 v ch02
+lavorare,to work,A1 v ch02
+vedere,to see,A1 v ch02
+fumare,to smoke,A2 v ch02
+ripetere,to repeat,A2 v ch02
+la fame,hunger (avere fame),A1 n ch02
+la sete,thirst (avere sete),A1 n ch02
+il tempo,time; weather,A1 n ch02
+i soldi,money (always plural),A1 n ch02
+l'idea (f),idea,A1 n ch02
+il lavoro,"work, job",A1 n ch02
+la carne,meat,A1 n ch02
+il pesce,fish,A1 n ch02
+il vino,wine,A1 n ch02
+la birra,beer,A1 n ch02
+la sera,evening,A1 n ch02
+la mattina,morning,A1 n ch02
+il sonno,"sleepiness, sleep (avere sonno)",A2 n ch02
+la fretta,hurry (avere fretta),A2 n ch02
+la paura,fear (avere paura di),A2 n ch02
+la ragione,reason; being right (avere ragione),A2 n ch02
+il torto,wrong (avere torto),A2 n ch02
+il bisogno,need (avere bisogno di),A2 n ch02
+la voglia,"desire, urge (avere voglia di)",A2 n ch02
+pronto,ready (on phone: Pronto? = Hello?),A1 adj ch02
+vero,true,A2 adj ch02
+vegetariano,vegetarian,A2 adj ch02
+sempre,always,A1 adv ch02
+mai,never; ever (in questions),A1 adv ch02
+più,more; (non…più) anymore,A1 adv ch02
+ancora,still; again; (non…ancora) yet,A1 adv ch02
+anche,"also, too",A1 adv ch02
+forse,maybe,A1 adv ch02
+adesso / ora,now,A1 adv ch02
+spesso,often,A2 adv ch02
+piano,slowly; quietly (più piano = slower),A2 adv ch02
+affatto,(non…affatto) not at all,B1 adv ch02
+non,not,A1 fn ch02
+niente / nulla,"nothing, anything",A1 fn ch02
+nessuno,"nobody; no (+ noun) (nessun, nessuna)",A1 fn ch02
+qualcosa,something,A1 fn ch02
+qualcuno,someone,A1 fn ch02
+ma,but,A1 fn ch02
+neanche / nemmeno,not even; neither,A2 fn ch02
+né … né,neither … nor,A2 fn ch02
+anzi,on the contrary; actually,B1 fn ch02
+Non lo so.,I don't know.,A1 ph ch02
+Anch'io. / Neanch'io.,Me too. / Me neither.,A1 ph ch02
+Io sì. / Io no.,I do. / I don't.,A1 ph ch02
+Non capisco.,I don't understand.,A1 ph ch02
+Può ripetere?,Can you repeat? (form.) (inf. Puoi ripetere?),A1 ph ch02
+Di niente. / Prego.,You're welcome.,A1 ph ch02
+Credo di sì / di no.,I think so / not.,A1 ph ch02
+Boh.,Dunno.,A1 ph ch02
+Non fa niente.,It doesn't matter.,A2 ph ch02
+Sono a posto.,I'm fine / all set.,A2 ph ch02
+Non vedo l'ora!,I can't wait!,A2 ph ch02
+Mica male!,Not bad at all!,A2 ph ch02
+Macché!,No way! Not at all!,A2 ph ch02
+Per niente.,Not at all.,A2 ph ch02
+Non ne posso più!,I can't take it anymore!,B1 ph ch02
+Manco per sogno!,No way! Not in your dreams! (informal),B1 ph ch02
+essere,to be (irr. (ess.)),A1 v ch03
+avere,to have (irr.),A1 v ch03
+fare,"to do, to make (irr.: faccio, fai, fa…)",A1 v ch03
+andare,"to go (irr. (ess.): vado, vai, va…)",A1 v ch03
+venire,"to come (irr. (ess.): vengo, vieni…)",A1 v ch03
+stare,"to stay; to be (health) (irr. (ess.): sto, stai…)",A1 v ch03
+dire,"to say, to tell (irr.: dico, dici…)",A1 v ch03
+dare,"to give (irr.: do, dai, dà…)",A1 v ch03
+uscire,"to go out (irr. (ess.): esco, esci…)",A1 v ch03
+prendere,to take; to have (food/drink),A1 v ch03
+dormire,to sleep,A1 v ch03
+finire,to finish (finisco),A1 v ch03
+aprire,to open,A1 v ch03
+chiudere,to close,A1 v ch03
+partire,"to leave, to depart ((ess.))",A1 v ch03
+arrivare,to arrive ((ess.)),A1 v ch03
+pagare,"to pay (paghi, paghiamo)",A1 v ch03
+cercare,"to look for (cerchi, cerchiamo)",A1 v ch03
+comprare,to buy,A1 v ch03
+studiare,to study,A1 v ch03
+scrivere,to write,A1 v ch03
+leggere,to read,A1 v ch03
+ordinare,to order,A1 v ch03
+aspettare,"to wait (for) (no ""for"": aspetto il bus)",A1 v ch03
+prenotare,"to book, to reserve",A1 v ch03
+preferire,to prefer (preferisco),A2 v ch03
+rimanere,"to stay, to remain (irr. (ess.): rimango)",A2 v ch03
+sentire,to hear; to feel,A2 v ch03
+pulire,to clean (pulisco),A2 v ch03
+spedire,to send (post) (spedisco),A2 v ch03
+tenere,"to keep, to hold (irr.: tengo, tieni)",A2 v ch03
+scegliere,"to choose (irr.: scelgo, scegli)",A2 v ch03
+salire,"to go up, to get on (irr. (ess.): salgo)",A2 v ch03
+scendere,"to go down, to get off ((ess.))",A2 v ch03
+offrire,to offer; to treat (pay for),A2 v ch03
+seguire,to follow,A2 v ch03
+mettere,to put,A2 v ch03
+tornare,"to return, to come back ((ess.))",A2 v ch03
+la colazione,breakfast,A1 n ch03
+il pranzo,lunch,A1 n ch03
+la cena,dinner,A1 n ch03
+il cornetto,croissant (north: la brioche),A1 n ch03
+l'ufficio (m),office,A1 n ch03
+la spesa,grocery shopping (fare la spesa),A1 n ch03
+il mercato,market,A1 n ch03
+la doccia,shower,A1 n ch03
+la settimana,week,A1 n ch03
+il mese,month,A1 n ch03
+il giorno,day,A1 n ch03
+la fila / la coda,"queue, line (fare la fila)",A2 n ch03
+il giro,"tour, ride, wander (fare un giro)",A2 n ch03
+la benzina,"petrol, gas",A2 n ch03
+bene,well,A1 adv ch03
+male,badly,A1 adv ch03
+domani,tomorrow,A1 adv ch03
+oggi,today,A1 adv ch03
+stasera,"tonight, this evening",A1 adv ch03
+veloce,fast,A1 adv ch03
+insieme,together,A1 adv ch03
+da (+ time),for / since (abito qui da un mese),A1 fn ch03
+ogni,every (never changes: ogni giorno),A1 fn ch03
+Che fai?,What are you doing? / What's up?,A1 ph ch03
+Come va?,How's it going?,A1 ph ch03
+Tutto bene.,All good.,A1 ph ch03
+Così così.,So-so.,A1 ph ch03
+Ci vediamo!,See you!,A1 ph ch03
+Dai!,Come on!,A1 ph ch03
+Fa caldo / freddo.,It's hot / cold (weather).,A1 ph ch03
+Non c'è male.,Not bad.,A2 ph ch03
+Niente di speciale.,Nothing special.,A2 ph ch03
+Faccio io!,I'll do it / I'll get it (bill).,A2 ph ch03
+Ci sto!,I'm in!,A2 ph ch03
+Insomma…,"Meh, so-so; in short",A2 ph ch03
+chiamarsi,"to be called (mi chiamo, ti chiami…)",A1 v ch04
+costare,to cost ((ess.)),A1 v ch04
+ridere,to laugh,A1 v ch04
+chiedere,to ask,A2 v ch04
+rispondere,to answer,A2 v ch04
+la domanda,question,A1 n ch04
+la risposta,answer,A1 n ch04
+la stazione,(train) station,A1 n ch04
+il treno,train,A1 n ch04
+l'autobus (m),bus (invariable),A1 n ch04
+la fermata,"stop (bus, tram)",A1 n ch04
+il biglietto,ticket,A1 n ch04
+il bagno,toilet; bathroom,A1 n ch04
+il museo,museum,A1 n ch04
+la banca,bank,A1 n ch04
+il posto,seat; place; job,A1 n ch04
+il nome,name,A1 n ch04
+il numero,number,A1 n ch04
+l'indirizzo (m),address,A1 n ch04
+il telefono,phone,A1 n ch04
+la borsa,bag,A1 n ch04
+l'acqua (f),water,A1 n ch04
+il fratello / la sorella,brother / sister,A1 n ch04
+il concerto,concert,A2 n ch04
+il cinema,cinema (invariable: i cinema),A2 n ch04
+inglese,English,A1 adj ch04
+italiano,Italian,A1 adj ch04
+buffo,funny (odd-funny),A2 adj ch04
+giusto,"right, correct; fair",A2 adj ch04
+chi,who,A1 fn ch04
+che / cosa / che cosa,what,A1 fn ch04
+quale,which (qual è (no apostrophe)),A1 fn ch04
+dove,where,A1 fn ch04
+quando,when,A1 fn ch04
+come,how; like,A1 fn ch04
+perché,why; because,A1 fn ch04
+quanto,how much (quanti/quante = how many),A1 fn ch04
+di chi,whose,A1 fn ch04
+come mai,how come,A2 fn ch04
+se,"if, whether",A2 fn ch04
+Scusi… / Scusa…,Excuse me… (form. / inf.),A1 ph ch04
+Quanto costa?,How much does it cost?,A1 ph ch04
+Quant'è?,How much is it (total)?,A1 ph ch04
+Come ti chiami?,What's your name? (form. Come si chiama?),A1 ph ch04
+Di dove sei?,Where are you from? (form. Di dov'è?),A1 ph ch04
+Che ore sono?,What time is it?,A1 ph ch04
+"Come, scusi?",Pardon?,A1 ph ch04
+Posso?,May I?,A1 ph ch04
+"…, vero? / …, no?","…, right?",A1 ph ch04
+Davvero?,Really?,A1 ph ch04
+Che c'è?,What's wrong? / What's up?,A2 ph ch04
+Ma dai? / Sul serio?,Really? / Seriously?,A2 ph ch04
+Per caso…,By any chance…,A2 ph ch04
+"Senta, scusi…","Excuse me… (getting attention, form.) (inf. Senti, scusa)",A2 ph ch04
+E allora?,So what?,A2 ph ch04
+Che ne pensi? / Che ne dici?,What do you think (of it)?,B1 ph ch04
+potere,"can, to be able, may (irr.: posso, puoi, può…)",A1 v ch05
+dovere,"must, to have to (irr.: devo, devi, deve…)",A1 v ch05
+guidare,to drive,A1 v ch05
+nuotare,to swim,A1 v ch05
+aiutare,to help,A1 v ch05
+cambiare,to change,A1 v ch05
+trovare,to find,A1 v ch05
+entrare,"to enter, to go in ((ess.))",A1 v ch05
+cucinare,to cook,A1 v ch05
+riuscire a,"to manage to, can (irr. (ess.): riesco)",A2 v ch05
+servire,to be needed; to serve (mi serve / mi servono),A2 v ch05
+parcheggiare,to park,A2 v ch05
+sedersi,"to sit down (mi siedo, ti siedi…)",A2 v ch05
+preoccuparsi,to worry,A2 v ch05
+scappare,"to run off, to escape",A2 v ch05
+la carta (di credito),(credit) card,A1 n ch05
+il tavolo,table,A1 n ch05
+il conto,"bill, check",A1 n ch05
+l'albergo (m) / l'hotel (m),hotel,A1 n ch05
+l'aiuto (m),help,A1 n ch05
+il mare,sea; seaside,A1 n ch05
+le chiavi,keys (sing. la chiave),A1 n ch05
+la finestra,window,A1 n ch05
+la porta,door,A1 n ch05
+l'ora (f),hour,A1 n ch05
+il cane,dog,A1 n ch05
+il gatto,cat,A1 n ch05
+il figlio / la figlia,son / daughter,A1 n ch05
+il passaporto,passport,A2 n ch05
+la presa,(electric) socket,A2 n ch05
+il caricabatterie,charger (invariable),A2 n ch05
+l'ingresso (m),entrance; entry,A2 n ch05
+l'uovo (m),egg (pl. le uova (irregular!)),A2 n ch05
+vietato,forbidden,A2 adj ch05
+negato,hopeless (at something) (sono negato per…),B1 adj ch05
+già,already,A1 adv ch05
+volentieri,gladly,A2 adv ch05
+per,for; in order to,A1 fn ch05
+con,with,A1 fn ch05
+Vorrei…,I would like…,A1 ph ch05
+Per me…,For me… (ordering),A1 ph ch05
+Posso avere…?,Can I have…?,A1 ph ch05
+per favore / per piacere,please,A1 ph ch05
+Devo andare.,I have to go.,A1 ph ch05
+bisogna,"it's necessary, one must",A2 ph ch05
+ci vuole / ci vogliono,"it takes (time, things)",A2 ph ch05
+Si può?,May I? Is it allowed?,A2 ph ch05
+Non si può.,It's not allowed.,A2 ph ch05
+Non ce la faccio!,I can't manage / take it!,A2 ph ch05
+Ce la fai?,Can you manage?,A2 ph ch05
+Non c'è bisogno.,No need.,A2 ph ch05
+Come vuoi.,As you like. (form. Come vuole.),A2 ph ch05
+Offro io.,It's on me.,A2 ph ch05
+Non si sa mai.,You never know.,B1 ph ch05
+cenare,to have dinner,A1 v ch06
+pranzare,to have lunch,A1 v ch06
+telefonare (a),to phone (someone),A1 v ch06
+girare,to turn,A2 v ch06
+attraversare,to cross,A2 v ch06
+la casa,"house, home",A1 n ch06
+la scuola,school,A1 n ch06
+il letto,bed,A1 n ch06
+la cucina,kitchen; cuisine,A1 n ch06
+il ristorante,restaurant,A1 n ch06
+il supermercato,supermarket,A1 n ch06
+l'aeroporto (m),airport,A1 n ch06
+il centro,town centre (in centro),A1 n ch06
+la via,street (in via…),A1 n ch06
+la macchina,car,A1 n ch06
+la bici(cletta),bike,A1 n ch06
+il medico / il dottore,doctor,A1 n ch06
+la sedia,chair,A1 n ch06
+il libro,book,A1 n ch06
+il minuto,minute,A1 n ch06
+il quarto,quarter,A1 n ch06
+mezzogiorno / mezzanotte,noon / midnight,A1 n ch06
+il pomeriggio,afternoon,A1 n ch06
+la notte,night,A1 n ch06
+il fine settimana,weekend,A1 n ch06
+la vacanza,"holiday, vacation (in vacanza)",A1 n ch06
+la montagna,mountains (in montagna),A2 n ch06
+il parrucchiere,hairdresser,A2 n ch06
+il teatro,theatre,A2 n ch06
+l'orario (m),timetable; opening hours,A2 n ch06
+la pausa,break,A2 n ch06
+lunedì · martedì · mercoledì,Monday · Tuesday · Wednesday (il lunedì = every Monday),A1 num ch06
+giovedì · venerdì,Thursday · Friday,A1 num ch06
+sabato · domenica,Saturday · Sunday (la domenica (f)),A1 num ch06
+gennaio · febbraio · marzo,January · February · March,A1 num ch06
+aprile · maggio · giugno,April · May · June,A1 num ch06
+luglio · agosto · settembre,July · August · September,A1 num ch06
+ottobre · novembre · dicembre,October · November · December,A1 num ch06
+primo,first (il primo maggio),A1 num ch06
+la primavera · l'estate (f),spring · summer,A2 num ch06
+l'autunno (m) · l'inverno (m),autumn · winter,A2 num ch06
+ieri,yesterday,A1 adv ch06
+dopodomani,the day after tomorrow,A1 adv ch06
+presto,early; soon,A1 adv ch06
+tardi,late,A1 adv ch06
+subito,right away,A1 adv ch06
+dopo,"after, later",A1 adv ch06
+prima,"before, first",A1 adv ch06
+poi,then,A1 adv ch06
+dritto,straight on,A1 adv ch06
+dentro / fuori,inside / outside,A1 adv ch06
+a,"to, at, in (cities)",A1 fn ch06
+in,"in, to (countries, shops…)",A1 fn ch06
+da,from; at someone's place,A1 fn ch06
+di,of; from (origin),A1 fn ch06
+su,on,A1 fn ch06
+tra / fra,between; in (+ time),A1 fn ch06
+fa,ago (due giorni fa),A1 fn ch06
+sopra / sotto,on top / under,A1 fn ch06
+davanti a / dietro,in front of / behind,A1 fn ch06
+accanto a / di fronte a,next to / opposite,A1 fn ch06
+vicino a / lontano da,near / far from,A1 fn ch06
+a destra / a sinistra,on the right / left,A1 fn ch06
+in fondo,"at the end, at the bottom",A2 fn ch06
+verso,towards; around (time),A2 fn ch06
+A che ora…?,At what time…?,A1 ph ch06
+e mezza / e un quarto,half past / quarter past,A1 ph ch06
+meno un quarto,quarter to,A1 ph ch06
+a piedi,on foot,A1 ph ch06
+A domani! / A presto! / A dopo!,See you tomorrow / soon / later!,A1 ph ch06
+Arrivo!,Coming! / I'll be right there!,A1 ph ch06
+in punto,sharp (time),A2 ph ch06
+fra poco,"soon, shortly",A2 ph ch06
+la settimana prossima,next week,A2 ph ch06
+il mese scorso,last month,A2 ph ch06
+orario continuato,open all day (no lunch break),A2 ph ch06
+piacere,to be pleasing (to like) (mi piace / mi piacciono),A1 v ch07
+viaggiare,to travel,A1 v ch07
+ballare,to dance,A1 v ch07
+vivere,to live ((ess. or avere)),A1 v ch07
+mancare,to be missing (to miss) (mi manchi = I miss you),A2 v ch07
+interessare,to interest (mi interessa),A2 v ch07
+dispiacere,to be sorry (mi dispiace),A2 v ch07
+andare (a qn),"to feel like (mi va, ti va?)",A2 v ch07
+trovarsi,to find oneself; to get on (somewhere) (mi trovo bene),A2 v ch07
+trovare (qn),to visit (someone) (venire a trovare),A2 v ch07
+raccomandarsi,to urge (Mi raccomando!),B1 v ch07
+la famiglia,family,A1 n ch07
+la madre / la mamma,mother / mum,A1 n ch07
+il padre / il papà,father / dad,A1 n ch07
+i genitori,parents,A1 n ch07
+il marito,husband,A1 n ch07
+la moglie,wife (pl. le mogli),A1 n ch07
+"il/la nonno, -a",grandfather / grandmother,A1 n ch07
+lo zio / la zia,uncle / aunt,A1 n ch07
+il cugino / la cugina,cousin,A1 n ch07
+l'amico (m) / l'amica (f),"friend (pl. amici, amiche)",A1 n ch07
+il film,film (invariable),A1 n ch07
+la musica,music,A1 n ch07
+il calcio,football (soccer),A1 n ch07
+il gelato,ice cream,A1 n ch07
+il dolce,dessert; sweet (i dolci),A1 n ch07
+la pasta,pasta; pastry,A1 n ch07
+il pomodoro,tomato,A1 n ch07
+il fiore,flower,A1 n ch07
+la città,"city, town (invariable)",A1 n ch07
+l'appartamento (m),apartment,A1 n ch07
+la testa,head,A1 n ch07
+il piede,foot,A1 n ch07
+la mano,hand (f.! pl. le mani),A1 n ch07
+la schiena,back (body),A2 n ch07
+la pancia,"belly, stomach",A2 n ch07
+il dente,tooth,A2 n ch07
+la gola,throat,A2 n ch07
+la giacca,jacket,A2 n ch07
+l'aereo (m),plane,A2 n ch07
+il fidanzato / la fidanzata,boyfriend / girlfriend (serious),A2 n ch07
+il Natale,Christmas,A2 n ch07
+doppiato,dubbed,A2 adj ch07
+mio / tuo / suo,"my / your / his, her",A1 fn ch07
+nostro / vostro / loro,our / your (pl.) / their,A1 fn ch07
+mi / ti / gli / le / ci / vi,to me / you / him / her / us / you all,A1 fn ch07
+a me / a te,to me / to you (stressed),A1 fn ch07
+Mi piace / Non mi piace,I like / I don't like (one thing),A1 ph ch07
+Anche a me. / Neanche a me.,Me too. / Me neither. (with piacere),A1 ph ch07
+Mi dispiace.,I'm sorry.,A1 ph ch07
+Mamma mia!,Wow! / Oh my!,A1 ph ch07
+a casa mia,at my place,A1 ph ch07
+Ti va (di)…?,Do you feel like…?,A2 ph ch07
+Mi fa male…,My … hurts.,A2 ph ch07
+Mi manchi.,I miss you.,A2 ph ch07
+un sacco,a lot (informal),A2 ph ch07
+Mi trovo bene.,"I like it here, I'm settling in well.",A2 ph ch07
+i miei,my parents,A2 ph ch07
+Mi raccomando!,Please make sure! Don't forget!,B1 ph ch07
+Ci mancherebbe!,Of course! Don't mention it!,B1 ph ch07
+colpa mia,my fault,B1 ph ch07
+consigliare,"to recommend, to advise",A1 v ch08
+provare,to try; to try on,A1 v ch08
+portare,to bring; to carry; to wear,A1 v ch08
+convalidare,to validate (ticket),A2 v ch08
+pesare,to weigh,A2 v ch08
+chiamare,to call,A2 v ch08
+il caffè,espresso; coffee; café,A1 n ch08
+il cappuccino,cappuccino,A1 n ch08
+il bicchiere,glass (for drinking),A1 n ch08
+la tazza,cup,A1 n ch08
+il menù,menu (invariable),A1 n ch08
+l'antipasto (m),starter,A1 n ch08
+il primo,first course (pasta etc.),A1 n ch08
+il secondo,main course (meat/fish),A1 n ch08
+il contorno,side dish,A1 n ch08
+il pane,bread,A1 n ch08
+il formaggio,cheese,A1 n ch08
+il prosciutto,"ham (crudo = cured, cotto = cooked)",A1 n ch08
+la frutta,fruit (in general),A1 n ch08
+la verdura,vegetables (in general),A1 n ch08
+il latte,milk,A1 n ch08
+lo zucchero,sugar,A1 n ch08
+il sale,salt,A1 n ch08
+la cassa,"till, checkout",A1 n ch08
+i contanti,cash,A1 n ch08
+lo scontrino,receipt,A1 n ch08
+la busta,bag; envelope,A1 n ch08
+la taglia,size (clothes),A1 n ch08
+la maglietta,T-shirt,A1 n ch08
+i pantaloni,trousers (always plural),A1 n ch08
+le scarpe,shoes,A1 n ch08
+il chilo / l'etto (m),kilo / 100 grams,A1 n ch08
+il binario,"platform, track",A1 n ch08
+l'andata (f) / il ritorno,outward / return trip,A1 n ch08
+il piano,floor (storey),A1 n ch08
+la volta,time (occasion) (la prima volta),A1 n ch08
+il coperto,cover charge,A2 n ch08
+il banco / il bancone,counter (bar),A2 n ch08
+la ricetta,prescription; recipe,A2 n ch08
+la febbre,fever,A2 n ch08
+il raffreddore,cold (illness),A2 n ch08
+la tosse,cough,A2 n ch08
+il pronto soccorso,"A&E, emergency room",A2 n ch08
+il ritardo,delay (in ritardo = late),A2 n ch08
+la tabaccheria / il tabacchi,"tobacconist (tickets, stamps)",A2 n ch08
+il resto,change (money); the rest,A2 n ch08
+la frutta secca,"nuts, dried fruit",A2 n ch08
+le vongole,clams,B1 n ch08
+frizzante / naturale,sparkling / still,A1 adj ch08
+allergico,allergic (allergica (f)),A1 adj ch08
+integrale,wholemeal,A2 adj ch08
+sottile,thin (slice),A2 adj ch08
+soppresso,cancelled (train),A2 adj ch08
+cento · duecento · mille,"100 · 200 · 1,000",A1 num ch08
+duemila · un milione,"2,000 · 1,000,000 (mila in plural)",A1 num ch08
+l'euro (m),euro (invariable),A1 num ch08
+secondo · terzo · quarto · quinto,2nd · 3rd · 4th · 5th,A1 num ch08
+sesto · settimo · ottavo · nono · decimo,6th · 7th · 8th · 9th · 10th,A2 num ch08
+Buongiorno / Buonasera,Good morning / Good evening,A1 ph ch08
+Arrivederci!,Goodbye! (form. ArrivederLa),A1 ph ch08
+Salve!,Hello (neutral),A1 ph ch08
+Buona giornata! / Buona serata!,Have a nice day / evening!,A1 ph ch08
+Ecco a lei.,Here you are.,A1 ph ch08
+"Il conto, per favore.","The bill, please.",A1 ph ch08
+Basta così.,That's all.,A1 ph ch08
+Altro?,Anything else?,A1 ph ch08
+solo andata / andata e ritorno,one way / return,A1 ph ch08
+Buon appetito!,Enjoy your meal!,A1 ph ch08
+Salute! / Cin cin!,Cheers! (Salute! also = bless you),A1 ph ch08
+Sto solo guardando.,I'm just looking.,A2 ph ch08
+Tocca a me?,Is it my turn?,A2 ph ch08
+Chi è l'ultimo?,Who's last (in the queue)?,A2 ph ch08
+Ho mal di…,I have a … ache,A2 ph ch08
+a nome…,under the name…,A2 ph ch08
+fare alla romana,to split the bill,A2 ph ch08
+Tenga il resto.,Keep the change.,A2 ph ch08
+Scende alla prossima?,Are you getting off at the next stop?,A2 ph ch08
+succedere,to happen ((ess.) successo),A2 v ch09
+nascere,to be born ((ess.) nato),A2 v ch09
+morire,to die ((ess.) morto),A2 v ch09
+diventare,to become ((ess.)),A2 v ch09
+crescere,to grow (up) ((ess.) cresciuto),A2 v ch09
+restare,"to stay, to remain ((ess.))",A2 v ch09
+cadere,to fall ((ess.)),A2 v ch09
+durare,to last ((ess.)),A2 v ch09
+vendere,to sell,A2 v ch09
+perdere,to lose; to miss (train) (perso),A2 v ch09
+vincere,to win (vinto),A2 v ch09
+spendere,to spend (money) (speso),A2 v ch09
+decidere,to decide (deciso),A2 v ch09
+correre,to run (corso),A2 v ch09
+rompere,to break (rotto),A2 v ch09
+conoscere,"to know (people, places); to meet (conosciuto)",A2 v ch09
+sbagliare,"to make a mistake, to get wrong",A2 v ch09
+dimenticare,to forget,A2 v ch09
+ricordare,to remember,A2 v ch09
+visitare,to visit (a place),A2 v ch09
+incontrare,to meet (by chance or plan),A2 v ch09
+invitare,to invite,A2 v ch09
+festeggiare,to celebrate,A2 v ch09
+soffrire,to suffer (sofferto),B1 v ch09
+sembrare,to seem ((ess.)),B1 v ch09
+il portafoglio,wallet,A2 n ch09
+la batteria,battery,A2 n ch09
+la festa,party; holiday,A2 n ch09
+la mostra,exhibition,A2 n ch09
+la gita,"trip, outing",A2 n ch09
+il viaggio,"journey, trip",A2 n ch09
+il compleanno,birthday,A2 n ch09
+l'alba (f),dawn,A2 n ch09
+il tramonto,sunset,A2 n ch09
+scorso,last (previous) (la settimana scorsa),A2 adj ch09
+stupendo,wonderful,A2 adj ch09
+fantastico,fantastic,A2 adj ch09
+divertente,"fun, funny",A2 adj ch09
+noioso,boring,A2 adj ch09
+stamattina,this morning,A2 adv ch09
+ieri sera,last night,A2 adv ch09
+l'altro ieri,the day before yesterday,A2 adv ch09
+poco fa,a moment ago,A2 adv ch09
+finalmente,"finally, at last",A2 adv ch09
+appena,just; as soon as (sono appena arrivato),A2 adv ch09
+senza,without,A2 fn ch09
+fino a,"until, up to",A2 fn ch09
+Cos'è successo?,What happened?,A2 ph ch09
+Ho capito.,Got it. / I see.,A2 ph ch09
+Com'è andata?,How did it go?,A2 ph ch09
+È andata bene.,It went well.,A2 ph ch09
+Sei mai stato a…?,Have you ever been to…?,A2 ph ch09
+Ci sono stato.,I've been there.,A2 ph ch09
+Ho sbagliato.,My mistake. / I got it wrong.,A2 ph ch09
+Ho fatto tardi.,I was late; I stayed up late.,A2 ph ch09
+fare in tempo,to make it in time,A2 ph ch09
+rimanere senza…,to run out of…,B1 ph ch09
+svegliarsi,to wake up,A2 v ch10
+alzarsi,to get up,A2 v ch10
+lavarsi,to wash (oneself) (lavarsi i denti = brush teeth),A2 v ch10
+vestirsi,to get dressed,A2 v ch10
+mettersi,to put on (clothes) (messo),A2 v ch10
+farsi la doccia,to have a shower,A2 v ch10
+addormentarsi,to fall asleep,A2 v ch10
+sentirsi,to feel,A2 v ch10
+sbrigarsi,to hurry up,A2 v ch10
+fermarsi,to stop,A2 v ch10
+ricordarsi (di),to remember,A2 v ch10
+dimenticarsi (di),to forget,A2 v ch10
+sposarsi,to get married,A2 v ch10
+trasferirsi,"to move (house, city) (mi trasferisco)",A2 v ch10
+divertirsi,to have fun,A2 v ch10
+annoiarsi,to get bored,A2 v ch10
+riposarsi,to rest,A2 v ch10
+rilassarsi,to relax,A2 v ch10
+perdersi,to get lost,A2 v ch10
+conoscersi,to meet (first time); know each other,A2 v ch10
+sentirsi (con qn),to talk/call each other,A2 v ch10
+arrabbiarsi,to get angry,B1 v ch10
+innamorarsi (di),to fall in love (with),B1 v ch10
+calmarsi,to calm down,B1 v ch10
+arrangiarsi,"to get by, to manage",B1 v ch10
+cavarsela,to get by (me la cavo),B1 v ch10
+rendersi conto,to realise (reso),B1 v ch10
+lo spazzolino,toothbrush,A2 n ch10
+il dentifricio,toothpaste,A2 n ch10
+l'asciugamano (m),towel,A2 n ch10
+il sapone,soap,A2 n ch10
+il cappotto,coat,A2 n ch10
+la camicia,shirt,A2 n ch10
+il vestito,dress; suit,A2 n ch10
+il braccio,arm (pl. le braccia (irregular!)),A2 n ch10
+la gamba,leg,A2 n ch10
+la TV / la televisione,TV,A2 n ch10
+la sveglia,alarm clock,A2 n ch10
+puntuale,"punctual, on time",A2 adj ch10
+di solito,usually,A2 adv ch10
+meglio,better,A2 adv ch10
+peggio,worse,A2 adv ch10
+un po',a bit,A2 adv ch10
+Ci sentiamo!,Talk soon!,A2 ph ch10
+Non ti preoccupare!,Don't worry! (form. Non si preoccupi!),A2 ph ch10
+Sbrigati!,Hurry up!,A2 ph ch10
+Mi sono perso/persa.,I got lost.,A2 ph ch10
+Mi annoio.,I'm bored.,A2 ph ch10
+è tutto a posto,everything's fine,A2 ph ch10
+uscire di casa,to leave the house,A2 ph ch10
+Me la cavo.,I get by.,B1 ph ch10
+Mi rendo conto.,I realise. I understand.,B1 ph ch10
+Calmati!,Calm down!,B1 ph ch10
+ringraziare,to thank,A2 v ch11
+accompagnare,"to accompany, to take (someone)",A2 v ch11
+pensare,to think,A2 v ch11
+credere,to believe,A2 v ch11
+valere,to be worth (vale la pena),B1 v ch11
+andarsene,"to go away, to leave (me ne vado)",B1 v ch11
+la mela,apple,A2 n ch11
+la torta,cake,A2 n ch11
+la sigaretta,cigarette,A2 n ch11
+la rivista,magazine,A2 n ch11
+il giornale,newspaper,A2 n ch11
+la partita,"match, game",A2 n ch11
+il messaggio,message,A2 n ch11
+la foto,"photo (f., invariable: le foto)",A2 n ch11
+la pena,"pain, trouble (vale la pena)",A2 n ch11
+amaro,bitter; (coffee) without sugar,A2 adj ch11
+apposta,on purpose,A2 adv ch11
+lo / la,"it, him / it, her",A2 fn ch11
+li / le,them (m.) / them (f.),A2 fn ch11
+mi / ti / ci / vi,me / you / us / you all,A2 fn ch11
+ne,"of it, of them, some, any",A2 fn ch11
+da nessuna parte,"nowhere, anywhere (neg.)",A2 fn ch11
+Lo so. / Non lo so.,I know. / I don't know.,A2 ph ch11
+Lo sai che…?,Do you know that…?,A2 ph ch11
+Non ne ho idea.,I have no idea.,A2 ph ch11
+Eccolo! / Eccola!,Here he/it is!,A2 ph ch11
+La ringrazio.,Thank you. (formal),A2 ph ch11
+Mi senti?,Can you hear me?,A2 ph ch11
+Ne vale la pena.,It's worth it.,B1 ph ch11
+Lo sapevo!,I knew it!,B1 ph ch11
+Ne ho abbastanza!,I've had enough!,B1 ph ch11
+Quanti ne abbiamo oggi?,What's the date today?,B1 ph ch11
+mandare,to send,A2 v ch12
+regalare,to give (as a gift),A2 v ch12
+prestare,to lend,A2 v ch12
+spiegare,to explain,A2 v ch12
+mostrare,to show,A2 v ch12
+ascoltare,to listen (to) (direct: ascolto la radio),A2 v ch12
+sorridere,to smile (sorriso),A2 v ch12
+bastare,to be enough ((ess.)),A2 v ch12
+amare,to love (romantic),A2 v ch12
+voler bene a,"to love (family, friends)",A2 v ch12
+dare del tu / del Lei,to use tu / Lei with someone,A2 v ch12
+toccare,to touch; to be someone's turn (tocca a me),A2 v ch12
+far sapere,to let know (fammi sapere),B1 v ch12
+la verità,truth,A2 n ch12
+il regalo,"present, gift",A2 n ch12
+la mail / l'email (f),email,A2 n ch12
+la penna,pen,A2 n ch12
+la cosa,thing,A2 n ch12
+il signore / la signora,"sir, gentleman / madam, lady",A2 n ch12
+il professore / la professoressa,"teacher, professor",A2 n ch12
+il ginocchio,knee (pl. le ginocchia),A2 n ch12
+la radio,"radio (f., invariable)",A2 n ch12
+strano,strange,A2 adj ch12
+ottimo,excellent,A2 adj ch12
+beato,lucky; blessed (Beato te!),B1 adj ch12
+gli,to him; to them,A2 fn ch12
+le,to her; to you (form.),A2 fn ch12
+me / te / lui / lei,me / you / him / her (after prepositions),A2 fn ch12
+noi / voi / loro,us / you all / them (after prepositions),A2 fn ch12
+Mi dica.,How can I help? (shop assistant),A2 ph ch12
+Dimmi!,Tell me! / What's up?,A2 ph ch12
+Ti dispiace se…?,Do you mind if…?,A2 ph ch12
+Non mi interessa.,I'm not interested. / I don't care.,A2 ph ch12
+Ti voglio bene.,"I love you (family, friends).",A2 ph ch12
+Tocca a te.,It's your turn.,A2 ph ch12
+Fammi sapere!,Let me know! (form. Mi faccia sapere),A2 ph ch12
+Ci diamo del tu?,Shall we use tu?,A2 ph ch12
+Mi sa che…,I reckon that…,B1 ph ch12
+Beato te!,Lucky you!,B1 ph ch12
+suonare,to ring; to play (instrument),A2 v ch13
+giocare,"to play (games, sport) (giocare a calcio)",A2 v ch13
+cominciare,"to begin, to start",A2 v ch13
+piovere,to rain (piove),A2 v ch13
+nevicare,to snow,A2 v ch13
+passare,to spend (time); to pass by,A2 v ch13
+tradurre,"to translate (traducevo, tradotto)",B1 v ch13
+il bambino / la bambina,"child, little boy / girl",A2 n ch13
+la campagna,countryside,A2 n ch13
+il panino,"sandwich, roll",A2 n ch13
+l'informazione (f),(piece of) information,A2 n ch13
+la pioggia,rain,A2 n ch13
+il sole,sun,A2 n ch13
+la neve,snow,A2 n ch13
+il vento,wind,A2 n ch13
+l'infanzia (f),childhood,A2 n ch13
+il paese,village; country,A2 n ch13
+nuvoloso,cloudy,A2 adj ch13
+soleggiato,sunny,A2 adj ch13
+così,so; like this; thus,A2 adv ch13
+quindi,"so, therefore",A2 adv ch13
+all'improvviso,suddenly,A2 adv ch13
+tutti i giorni,every day,A2 adv ch13
+mentre,while,A2 fn ch13
+da bambino / da piccolo,as a child,A2 ph ch13
+una volta,once; back then,A2 ph ch13
+Com'era?,What was it like?,A2 ph ch13
+Volevo…,I'd like… (polite),A2 ph ch13
+Non lo sapevo!,I didn't know!,A2 ph ch13
+Fa bel tempo / brutto tempo.,The weather's good / bad.,A2 ph ch13
+C'era una volta…,Once upon a time…,B1 ph ch13
+a un certo punto,at some point,B1 ph ch13
+ai miei tempi,in my day,B1 ph ch13
+imparare,to learn,A2 v ch14
+promettere,to promise (promesso),A2 v ch14
+sperare,to hope,A2 v ch14
+passare da qn,to drop by someone's place,A2 v ch14
+cambiare lavoro / casa,to change jobs / move house,A2 v ch14
+giurare,to swear,B1 v ch14
+prevedere,"to forecast, to foresee (previsto)",B1 v ch14
+il futuro,future,A2 n ch14
+il progetto,"plan, project",A2 n ch14
+il programma,"plan, programme (m.! i programmi)",A2 n ch14
+le previsioni (del tempo),weather forecast,A2 n ch14
+la lotteria,lottery,A2 n ch14
+prossimo,next (l'anno prossimo),A2 adj ch14
+sicuro,"sure, safe",A2 adj ch14
+probabile,likely,A2 adj ch14
+probabilmente,probably,A2 adv ch14
+sicuramente,"definitely, surely",A2 adv ch14
+circa,"about, approximately",A2 adv ch14
+tra poco,shortly,A2 adv ch14
+Vedremo.,We'll see.,A2 ph ch14
+Andrà tutto bene.,Everything will be fine.,A2 ph ch14
+Ci penserò.,I'll think about it.,A2 ph ch14
+Magari!,If only! I wish!,A2 ph ch14
+Promesso.,I promise. Promise.,A2 ph ch14
+Sarà!,If you say so…,B1 ph ch14
+Che sarà sarà.,"Whatever will be, will be.",B1 ph ch14
+stare + gerundio,to be doing (right now),A2 v ch15
+stare per,to be about to,A2 v ch15
+metterci,"to take (time, for a person) (ci metto 10 minuti)",A2 v ch15
+volerci,"to take (time, impersonal) (ci vuole / ci vogliono)",A2 v ch15
+pensare a,to think about; to take care of (ci penso io),A2 v ch15
+credere a,to believe (in) (non ci credo),A2 v ch15
+provare (a),to try (to) (ci provo),A2 v ch15
+entrarci,to have to do with (non c'entra),B1 v ch15
+tenerci,to care about it (ci tengo),B1 v ch15
+farcela,"to manage, to make it (ce la faccio)",B1 v ch15
+andare via,to go away; (power) to go off,B1 v ch15
+l'ombrello (m),umbrella,A2 n ch15
+la luce,light; electricity,A2 n ch15
+la storia,story; history,A2 n ch15
+la sciocchezza,"nonsense, silly thing",B1 n ch15
+stesso,same,A2 adj ch15
+tranquillo,"calm, quiet (Tranquillo! = Don't worry!)",A2 adj ch15
+ci,there; about it; us,A2 fn ch15
+ce l'ho,I have it (spoken),A2 fn ch15
+Sto arrivando!,I'm on my way!,A2 ph ch15
+Non ci credo!,I can't believe it!,A2 ph ch15
+Ci penso io.,Leave it to me.,A2 ph ch15
+Non ce l'ho.,I don't have it.,A2 ph ch15
+Quanto ci vuole?,How long does it take?,A2 ph ch15
+Ci provo.,I'll try.,A2 ph ch15
+Non c'entra.,That's irrelevant.,B1 ph ch15
+Che c'entra?,What's that got to do with it?,B1 ph ch15
+Non ci posso fare niente.,There's nothing I can do.,B1 ph ch15
+Ci sta.,Fair enough. (young people),B1 ph ch15
+Ci sei? / Ci sono!,Are you with me? / Got it!,B1 ph ch15
+Ce l'abbiamo fatta!,We did it!,B1 ph ch15
+Ci tengo.,It matters to me.,B1 ph ch15
+migliore,better (adj.) (il migliore = the best),A2 adj ch16
+peggiore,worse (adj.) (il peggiore = the worst),A2 adj ch16
+maggiore,older (sibling); bigger,A2 adj ch16
+minore,younger (sibling); smaller,A2 adj ch16
+comodo,comfortable; convenient,A2 adj ch16
+scomodo,uncomfortable; inconvenient,A2 adj ch16
+famoso,famous,A2 adj ch16
+intelligente,intelligent,A2 adj ch16
+utile,useful,A2 adj ch16
+inutile,useless,A2 adj ch16
+importante,important,A2 adj ch16
+interessante,interesting,A2 adj ch16
+pericoloso,dangerous,A2 adj ch16
+rumoroso,noisy,A2 adj ch16
+pesante,heavy; boring (person),A2 adj ch16
+leggero,light,A2 adj ch16
+moderno,modern,A2 adj ch16
+tipico,typical,A2 adj ch16
+affollato,crowded,B1 adj ch16
+davvero,really,A2 adv ch16
+proprio,"really, exactly",A2 adv ch16
+almeno,at least,A2 adv ch16
+al massimo,at most,A2 adv ch16
+di più / di meno,more / less (on its own),A2 adv ch16
+meno,less; minus,A2 fn ch16
+di / che,than,A2 fn ch16
+la gelateria,ice cream shop,A2 n ch16
+l'abitante (m/f),inhabitant,A2 n ch16
+la situazione,situation,A2 n ch16
+l'affare (m),deal; business,B1 n ch16
+Meno male!,Thank goodness!,A2 ph ch16
+Più o meno.,More or less.,A2 ph ch16
+Meglio così!,All the better!,A2 ph ch16
+È meglio…,It's better to…,A2 ph ch16
+sempre più,more and more,A2 ph ch16
+piano piano,"slowly, little by little",A2 ph ch16
+Peggio per te!,Your loss!,B1 ph ch16
+del previsto,than expected,B1 ph ch16
+di quanto pensavo,than I thought,B1 ph ch16
+guardare,"to look (at), to watch",A2 v ch17
+lasciare,to leave (something); to let,A2 v ch17
+smettere,to stop (doing) (smesso; smettila!),A2 v ch17
+accomodarsi,"to take a seat, to come in",A2 v ch17
+fare attenzione,"to pay attention, be careful",A2 v ch17
+disturbare,"to disturb, to bother",B1 v ch17
+tagliare,to cut,B1 v ch17
+aggiungere,to add (aggiunto),B1 v ch17
+mescolare,"to mix, to stir",B1 v ch17
+cuocere,to cook (heat) (cotto),B1 v ch17
+la pazienza,patience,A2 n ch17
+l'attenzione (f),attention,A2 n ch17
+il momento,moment,A2 n ch17
+dimmi / fammi / dammi,tell me / let me / give me,A2 fn ch17
+Guarda… / Senti…,Look… / Listen…,A2 ph ch17
+Aspetta!,Wait! (form. Aspetti!),A2 ph ch17
+"Prego, si accomodi.",Please come in / sit down.,A2 ph ch17
+Fai attenzione!,Be careful!,A2 ph ch17
+Lascia stare.,Forget it. Never mind.,A2 ph ch17
+Basta!,Enough!,A2 ph ch17
+Buon viaggio!,Have a good trip!,A2 ph ch17
+Tieni! / Tenga!,Here you go!,A2 ph ch17
+"Prego, dopo di lei.",After you.,A2 ph ch17
+Dammi una mano.,Give me a hand.,A2 ph ch17
+Abbi pazienza.,Be patient.,B1 ph ch17
+Stammi bene!,Take care!,B1 ph ch17
+Smettila!,Stop it!,B1 ph ch17
+Mettiti comodo.,Make yourself comfortable.,B1 ph ch17
+Lascia perdere.,Forget it. Drop it.,B1 ph ch17
+piacerebbe (a qn),(someone) would like (mi piacerebbe),B1 v ch18
+consigliare di,to advise to,B1 v ch18
+dimettersi,to resign (dimesso),B1 v ch18
+fuggire,"to flee, escape ((ess.))",B1 v ch18
+desiderare,"to wish, to desire (Desidera? = What would you like?)",B1 v ch18
+proporre,"to propose, suggest (irr.: propongo, proposto)",B1 v ch18
+suggerire,to suggest (suggerisco),B1 v ch18
+il favore,favour (per favore),B1 n ch18
+il consiglio,advice; council,B1 n ch18
+la passeggiata,"walk, stroll",B1 n ch18
+il ladro,thief,B1 n ch18
+la polizia,police,B1 n ch18
+il ministro,minister,B1 n ch18
+il governo,government,B1 n ch18
+la notizia,piece of news,B1 n ch18
+la moto,"motorbike (f., invariable)",B1 n ch18
+malato,"ill, sick",B1 adj ch18
+disponibile,available,B1 adj ch18
+lentamente,slowly,B1 adv ch18
+secondo,according to,B1 fn ch18
+Potrebbe…?,Could you…? (formal),B1 ph ch18
+Mi piacerebbe…,I'd love to…,B1 ph ch18
+Dovresti…,You should…,B1 ph ch18
+Al posto tuo…,If I were you…,B1 ph ch18
+Sarebbe bello!,It would be nice!,B1 ph ch18
+Non saprei.,I wouldn't know.,B1 ph ch18
+Che ne diresti di…?,How about…?,B1 ph ch18
+Prenderei…,I'd have… (ordering),B1 ph ch18
+Ci vorrebbe…,What we need is…,B1 ph ch18
+Sarebbe ora!,About time!,B1 ph ch18
+Io direi di…,I'd suggest we…,B1 ph ch18
+Come sarebbe?!,What do you mean?!,B1 ph ch18
+restituire,to give back (restituisco),B1 v ch19
+immaginare,to imagine,B1 v ch19
+scherzare,to joke,B1 v ch19
+accorgersi (di),to notice (accorto (ess.)),B1 v ch19
+fregarsene,not to care (slang) (me ne frego),B1 v ch19
+prendersela,"to take offence, get upset (non te la prendere)",B1 v ch19
+godersela,to enjoy oneself (goditela!),B1 v ch19
+sentirsela,to feel up to (non me la sento),B1 v ch19
+avercela con,to be angry at,B1 v ch19
+intendersene di,to be an expert on,B1 v ch19
+smetterla,to stop it (smettila!),B1 v ch19
+la regola,rule,B1 n ch19
+lo scherzo,"joke, prank",B1 n ch19
+la barzelletta,joke (told),B1 n ch19
+me lo / te lo,it to me / it to you,B1 fn ch19
+glielo / gliela,it to him / her / you (form.),B1 fn ch19
+ce ne / me ne,of it (there) / of it (to me),B1 fn ch19
+Te l'avevo detto!,I told you so!,B1 ph ch19
+Me ne vado.,I'm off.,B1 ph ch19
+Ce l'ho fatta!,I made it!,B1 ph ch19
+Ce la puoi fare!,You can do it!,B1 ph ch19
+Non te la prendere.,Don't get upset.,B1 ph ch19
+Non me la sento.,I don't feel up to it.,B1 ph ch19
+Me lo immaginavo.,I thought so.,B1 ph ch19
+Chi se ne frega?,Who cares? (casual),B1 ph ch19
+Non me ne parlare!,Don't get me started!,B1 ph ch19
+Me lo sento.,I have a feeling.,B1 ph ch19
+servire (qn),to serve (someone),B1 v ch20
+intendere,"to mean, to intend (inteso)",B1 v ch20
+dare fastidio,"to annoy, to bother",B1 v ch20
+il motivo,reason,B1 n ch20
+la lingua,language; tongue,B1 n ch20
+il collega / la collega,"colleague (pl. i colleghi, le colleghe)",B1 n ch20
+il cameriere / la cameriera,waiter / waitress,B1 n ch20
+la ditta,"company, firm",B1 n ch20
+la vetrina,shop window,B1 n ch20
+il proverbio,proverb,B1 n ch20
+il cibo,food,B1 n ch20
+il fastidio,"annoyance, bother",B1 n ch20
+minuscolo,tiny,B1 adj ch20
+unico,only; unique,B1 adj ch20
+semplice,simple,B1 adj ch20
+benvenuto,welcome,B1 adj ch20
+che,"who, which, that",B1 fn ch20
+cui,"whom, which (after a preposition)",B1 fn ch20
+il quale / la quale,"who, which (formal)",B1 fn ch20
+quello che / ciò che,what (= the thing that),B1 fn ch20
+il cui / la cui,whose,B1 fn ch20
+il che,which (whole idea),B1 fn ch20
+di sopra / di sotto,upstairs / downstairs,B1 adv ch20
+Chissà!,Who knows!,B1 ph ch20
+C'è chi…,Some people…,B1 ph ch20
+Ecco perché!,That's why!,B1 ph ch20
+È quello che è.,It is what it is.,B1 ph ch20
+Non è che…,It's not that…,B1 ph ch20
+tutto quello che,"everything that, all",B1 ph ch20
+Chi va piano va sano e va lontano.,Slow and steady wins the race.,B1 ph ch20
+Chi dorme non piglia pesci.,The early bird catches the worm.,B1 ph ch20
+camminare,to walk,B1 v ch21
+bagnarsi,to get wet,B1 v ch21
+lamentarsi,to complain,B1 v ch21
+dipendere,to depend (dipende = it depends),B1 v ch21
+essere d'accordo,to agree,B1 v ch21
+passare un esame,to pass an exam,B1 v ch21
+la parola,word,B1 n ch21
+il prezzo,price,B1 n ch21
+il piatto,dish; plate,B1 n ch21
+l'esame (m),exam,B1 n ch21
+il taxi,taxi (invariable),B1 n ch21
+il parco,park,B1 n ch21
+il peccato,sin; shame (Che peccato!),B1 n ch21
+la fortuna,luck,B1 n ch21
+preferito,favourite,B1 adj ch21
+perfetto,perfect,B1 adj ch21
+però,"but, however",B1 fn ch21
+allora,"so, then; well",B1 fn ch21
+perciò,therefore,B1 fn ch21
+invece,instead; whereas,B1 fn ch21
+siccome,"since, as",B1 fn ch21
+dato che / visto che,"given that, seeing that",B1 fn ch21
+anche se,"even though, even if",B1 fn ch21
+infatti,"indeed, sure enough",B1 fn ch21
+in realtà,"actually, in reality",B1 fn ch21
+in effetti,"actually, it's true that",B1 fn ch21
+comunque,anyway; however,B1 fn ch21
+cioè,"I mean, that is",B1 fn ch21
+insomma,in short; well,B1 fn ch21
+inoltre,moreover,B1 fn ch21
+intanto,meanwhile,B1 fn ch21
+altrimenti / sennò,otherwise,B1 fn ch21
+a parte,apart from,B1 fn ch21
+invece di,instead of,B1 fn ch21
+tipo,like (filler),B1 fn ch21
+eppure,and yet,B1 fn ch21
+tuttavia,however (formal),B1 fn ch21
+praticamente,"basically, practically",B1 adv ch21
+alla fine,in the end,B1 adv ch21
+Come si dice…?,How do you say…?,B1 ph ch21
+vabbè,"OK, fine (resigned)",B1 ph ch21
+Esatto! / Appunto!,Exactly! / My point exactly!,B1 ph ch21
+Ma va?,No way?,B1 ph ch21
+Che peccato!,What a shame!,B1 ph ch21
+Che fortuna!,How lucky!,B1 ph ch21
+Dipende.,It depends.,B1 ph ch21
+(Non) sono d'accordo.,I (don't) agree.,B1 ph ch21
+Diciamo che…,Let's say that…,B1 ph ch21
+Non mi viene la parola.,The word won't come to me.,B1 ph ch21
+per esempio,for example,B1 ph ch21
+in ogni caso,in any case,B1 ph ch21
+dubitare,to doubt,B1 v ch22
+supporre,"to suppose (suppongo, supposto)",B1 v ch22
+augurarsi,"to hope, to wish (mi auguro che)",B1 v ch22
+parere,to seem (mi pare che),B1 v ch22
+temere,to fear,B1 v ch22
+l'opinione (f),opinion,B1 n ch22
+il dubbio,doubt,B1 n ch22
+il desiderio,"wish, desire",B1 n ch22
+necessario,necessary,B1 adj ch22
+possibile / impossibile,possible / impossible,B1 adj ch22
+benché / sebbene,although (+ subj.),B1 fn ch22
+prima che,before (+ subj.) (prima di + inf.),B1 fn ch22
+purché,provided that,B1 fn ch22
+affinché,so that,B1 fn ch22
+a meno che (non),unless,B1 fn ch22
+senza che,without (+ subj.),B1 fn ch22
+secondo me,in my opinion,B1 fn ch22
+Penso che… / Credo che…,I think that… (+ subj.),B1 ph ch22
+Mi sembra che…,It seems to me that…,B1 ph ch22
+Spero che…,I hope that…,B1 ph ch22
+È meglio che…,It's better that…,B1 ph ch22
+Bisogna che…,It's necessary that…,B1 ph ch22
+Può darsi.,Maybe. Could be.,B1 ph ch22
+Speriamo bene!,Fingers crossed!,B1 ph ch22
+Che io sappia…,As far as I know…,B1 ph ch22
+Vuoi che ti aiuti?,Do you want me to help you?,B1 ph ch22
+in orario,on time,B1 ph ch22
+qualunque cosa succeda,whatever happens,B1 ph ch22
+avere da fare,"to be busy, have things to do",B1 v ch23
+rimanerci male,"to be hurt, disappointed (ci sono rimasto male)",B1 v ch23
+riferire,"to report, to pass on (riferisco)",B1 v ch23
+raccontare,to tell (a story),B1 v ch23
+rinunciare (a),to give up (on),B1 v ch23
+pentirsi,"to regret, repent (mi pento)",B1 v ch23
+il rimpianto,regret,B1 n ch23
+l'occasione (f),opportunity; occasion,B1 n ch23
+la scelta,choice,B1 n ch23
+l'errore (m),"mistake, error",B1 n ch23
+pentito,regretful,B1 adj ch23
+il giorno dopo,the next day,B1 adv ch23
+il giorno prima,the day before,B1 adv ch23
+Chi l'avrebbe mai detto!,Who would have thought!,B1 ph ch23
+Avrei dovuto…,I should have…,B1 ph ch23
+Avresti potuto…,You could have…,B1 ph ch23
+Avrei voluto…,I would have liked to…,B1 ph ch23
+Non l'avrei mai detto.,I'd never have guessed.,B1 ph ch23
+Ha detto che sarebbe…,He said he would…,B1 ph ch23
+Come avevo detto…,As I'd said…,B1 ph ch23
+Non avevo capito.,I hadn't understood.,B1 ph ch23
+affittare,to rent (out),B1 v ch24
+abituarsi (a),to get used to,B1 v ch24
+costruire,to build (costruisco),B1 v ch24
+dipingere,to paint (dipinto),B1 v ch24
+preparare,to prepare,B1 v ch24
+funzionare,to work (machines) (non funziona),B1 v ch24
+spingere,to push (spinto),B1 v ch24
+tirare,to pull,B1 v ch24
+togliere,"to take off, remove (tolgo, tolto)",B1 v ch24
+timbrare,to stamp (a ticket),B1 v ch24
+pregare,to pray; to request (si prega di…),B1 v ch24
+il bagaglio,luggage,B1 n ch24
+la chiesa,church,B1 n ch24
+il secolo,century,B1 n ch24
+le ferie,holidays (from work) (chiuso per ferie),B1 n ch24
+l'uscita (f),exit,B1 n ch24
+l'entrata (f),entrance,B1 n ch24
+la sicurezza,"safety, security",B1 n ch24
+i lavori,(building) works,B1 n ch24
+la prenotazione,"booking, reservation",B1 n ch24
+i saldi,sales,B1 n ch24
+lo sconto,discount,B1 n ch24
+la copia,copy,B1 n ch24
+lo studente / la studentessa,student,B1 n ch24
+l'opera (f),work (of art); opera,B1 n ch24
+il quadro,painting,B1 n ch24
+obbligatorio,compulsory,B1 adj ch24
+guasto,"out of order, broken",B1 adj ch24
+incustodito,unattended,B1 adj ch24
+il Trecento · il Quattrocento,the 1300s · the 1400s,B1 num ch24
+il Cinquecento · il Seicento,the 1500s · the 1600s,B1 num ch24
+si,"one, you, people (impersonal)",B1 fn ch24
+ci si,one (with reflexive verbs),B1 fn ch24
+Come si fa a…?,How do you…?,B1 ph ch24
+Si vede che…,You can tell that…,B1 ph ch24
+Si dice che…,They say that…,B1 ph ch24
+Non si fa!,You don't do that!,B1 ph ch24
+Si prega di…,Please… (signs),B1 ph ch24
+Si è fatto tardi.,It's got late.,B1 ph ch24
+Ci si abitua.,You get used to it.,B1 ph ch24
+a mano,by hand,B1 ph ch24
+lavori in corso,works in progress,B1 ph ch24
+avvisare,"to let know, to warn",B1 v ch25
+dare un passaggio,to give a lift,B1 v ch25
+sbagliarsi,to be mistaken (se non sbaglio),B1 v ch25
+il passaggio,"lift, ride; passage",B1 n ch25
+la barca,boat,B1 n ch25
+il capo,boss; head,B1 n ch25
+il frigo(rifero),fridge,B1 n ch25
+l'ipotesi (f),hypothesis (invariable),B1 n ch25
+ricco,rich (pl. ricchi),B1 adj ch25
+povero,poor,B1 adj ch25
+per sempre,forever,B1 adv ch25
+come se,as if,B1 fn ch25
+magari,if only; maybe,B1 fn ch25
+Se fossi in te…,If I were you…,B1 ph ch25
+Magari fosse vero!,If only it were true!,B1 ph ch25
+Se non sbaglio…,If I'm not mistaken…,B1 ph ch25
+Se non ti dispiace…,If you don't mind…,B1 ph ch25
+Se lo dici tu…,If you say so…,B1 ph ch25
+Se proprio vuoi…,If you really want to…,B1 ph ch25
+come se niente fosse,as if nothing had happened,B1 ph ch25
+Fai come se fossi a casa tua.,Make yourself at home.,B1 ph ch25
+unificare,to unify,B1 v ch26
+inaugurare,"to inaugurate, to open",B1 v ch26
+esiliare,to exile,B1 v ch26
+migliorare,to improve,B1 v ch26
+agitare,to shake,B1 v ch26
+calpestare,to tread on,B1 v ch26
+regnare,to reign,B1 v ch26
+il re / la regina,king / queen (il re: invariable),B1 n ch26
+la repubblica,republic,B1 n ch26
+la guerra,war,B1 n ch26
+la pace,peace,B1 n ch26
+l'impero (m),empire,B1 n ch26
+la libreria,bookshop (≠ library (biblioteca)),B1 n ch26
+la biblioteca,library,B1 n ch26
+lo straniero / la straniera,foreigner,B1 n ch26
+la fiaba / la favola,fairy tale / fable,B1 n ch26
+l'erba (f),grass,B1 n ch26
+l'uso (m),use,B1 n ch26
+straniero,foreign,B1 adj ch26
+storico,historic(al),B1 adj ch26
+felice,happy,B1 adj ch26
+pur + gerundio,although (doing),B1 fn ch26
+fu / furono,was / were (essere),B1 ph ch26
+ebbe / ebbero,had (avere),B1 ph ch26
+fece / disse / venne,did / said / came,B1 ph ch26
+nacque / morì / visse,was born / died / lived,B1 ph ch26
+Sbagliando s'impara.,You learn from your mistakes.,B1 ph ch26
+E vissero felici e contenti.,And they lived happily ever after.,B1 ph ch26
+fare due passi,to go for a short walk,B1 ph ch26
+il riso,rice,A1 n wordbank
+la pizza,pizza,A1 n wordbank
+l'insalata (f),salad,A1 n wordbank
+il pollo,chicken,A1 n wordbank
+il manzo,beef,A1 n wordbank
+il maiale,pork; pig,A1 n wordbank
+le patate,potatoes (sing. la patata),A1 n wordbank
+la cipolla,onion,A1 n wordbank
+l'aglio (m),garlic,A1 n wordbank
+l'olio (m),oil,A1 n wordbank
+il pepe,pepper (spice),A1 n wordbank
+il burro,butter,A1 n wordbank
+la marmellata,jam,A1 n wordbank
+il succo (di frutta),(fruit) juice,A1 n wordbank
+il tè,tea,A1 n wordbank
+la banana,banana,A1 n wordbank
+l'arancia (f),orange,A1 n wordbank
+il limone,lemon,A1 n wordbank
+la fragola,strawberry,A1 n wordbank
+l'uva (f),grapes (singular in Italian),A1 n wordbank
+la pera,pear,A1 n wordbank
+la pesca,peach,A1 n wordbank
+il biscotto,"biscuit, cookie",A1 n wordbank
+il cioccolato,chocolate,A1 n wordbank
+la bottiglia,bottle,A1 n wordbank
+la forchetta,fork,A1 n wordbank
+il coltello,knife,A1 n wordbank
+il cucchiaio,spoon,A1 n wordbank
+il cucchiaino,teaspoon,A1 n wordbank
+il tovagliolo,napkin,A1 n wordbank
+la carota,carrot,A2 n wordbank
+le zucchine,courgettes (sing. la zucchina),A2 n wordbank
+le melanzane,aubergines (sing. la melanzana),A2 n wordbank
+il peperone,(bell) pepper,A2 n wordbank
+i funghi,mushrooms (sing. il fungo),A2 n wordbank
+i fagioli,beans,A2 n wordbank
+i piselli,peas,A2 n wordbank
+il prezzemolo,parsley,A2 n wordbank
+il basilico,basil,A2 n wordbank
+il salame,salami,A2 n wordbank
+il tonno,tuna,A2 n wordbank
+i gamberi,prawns,A2 n wordbank
+la bistecca,steak,A2 n wordbank
+la salsiccia,sausage,A2 n wordbank
+l'aceto (m),vinegar,A2 n wordbank
+la farina,flour,A2 n wordbank
+la panna,cream,A2 n wordbank
+lo yogurt,yogurt,A2 n wordbank
+il ghiaccio,ice,A2 n wordbank
+la merenda,snack (afternoon),A2 n wordbank
+l'aperitivo (m),"aperitif, pre-dinner drink",A2 n wordbank
+lo spuntino,snack,A2 n wordbank
+il sapore,"taste, flavour",B1 n wordbank
+l'odore (m),smell,B1 n wordbank
+la cannuccia,straw,B1 n wordbank
+il cavatappi,corkscrew (invariable),B1 n wordbank
+buono / cattivo,tasty / bad-tasting,A1 adj wordbank
+dolce,sweet,A2 adj wordbank
+salato,salty; (prices) steep,A2 adj wordbank
+piccante,spicy,A2 adj wordbank
+crudo,raw,A2 adj wordbank
+cotto,cooked,A2 adj wordbank
+fresco,fresh; cool,A2 adj wordbank
+surgelato,frozen (food),A2 adj wordbank
+al dente,firm to the bite,B1 adj wordbank
+insipido,bland,B1 adj wordbank
+assaggiare,"to taste, try (food)",A2 v wordbank
+bollire,to boil,A2 v wordbank
+friggere,to fry (fritto),A2 v wordbank
+apparecchiare,to set the table,B1 v wordbank
+sparecchiare,to clear the table,B1 v wordbank
+la stanza,room,A1 n wordbank
+il soggiorno / il salotto,living room,A1 n wordbank
+la camera da letto,bedroom,A1 n wordbank
+il giardino,garden,A1 n wordbank
+il balcone,balcony,A1 n wordbank
+la terrazza,terrace,A1 n wordbank
+le scale,stairs,A1 n wordbank
+l'ascensore (m),"lift, elevator",A1 n wordbank
+il muro / la parete,wall (outside / inside),A1 n wordbank
+il pavimento,floor,A1 n wordbank
+il tetto,roof,A1 n wordbank
+il divano,sofa,A1 n wordbank
+l'armadio (m),wardrobe,A1 n wordbank
+il frigorifero,fridge,A1 n wordbank
+il forno,oven,A1 n wordbank
+la lavatrice,washing machine,A1 n wordbank
+la lampada,lamp,A1 n wordbank
+lo specchio,mirror,A1 n wordbank
+il cuscino,"pillow, cushion",A1 n wordbank
+il lenzuolo,sheet (pl. le lenzuola),A2 n wordbank
+la coperta,blanket,A2 n wordbank
+il cassetto,drawer,A2 n wordbank
+lo scaffale,shelf,A2 n wordbank
+il lavandino,"sink, washbasin",A2 n wordbank
+il rubinetto,"tap, faucet",A2 n wordbank
+il riscaldamento,heating,A2 n wordbank
+l'aria condizionata (f),air conditioning,A2 n wordbank
+il condominio,apartment block,A2 n wordbank
+il padrone di casa,landlord,A2 n wordbank
+l'affitto (m),rent,A2 n wordbank
+il contratto,contract,A2 n wordbank
+la bolletta,(utility) bill,A2 n wordbank
+il citofono,intercom,A2 n wordbank
+la spazzatura,"rubbish, trash",A2 n wordbank
+il bidone,bin,A2 n wordbank
+la raccolta differenziata,recycling,B1 n wordbank
+il trasloco,house move,B1 n wordbank
+la lavastoviglie,dishwasher (invariable),B1 n wordbank
+il ferro da stiro,iron,B1 n wordbank
+l'aspirapolvere (m),vacuum cleaner (invariable),B1 n wordbank
+stirare,to iron,A2 v wordbank
+lavare i piatti,to do the dishes,A2 v wordbank
+fare il bucato,to do the laundry,A2 v wordbank
+accendere,to turn on (acceso),A2 v wordbank
+spegnere,to turn off (spento),A2 v wordbank
+buttare (via),to throw (away),B1 v wordbank
+riparare,to repair,B1 v wordbank
+sistemare,"to tidy, to fix, to sort out",B1 v wordbank
+il corpo,body,A1 n wordbank
+la faccia / il viso,face,A1 n wordbank
+il naso,nose,A1 n wordbank
+la bocca,mouth,A1 n wordbank
+l'orecchio (m),ear (pl. le orecchie),A1 n wordbank
+il collo,neck,A1 n wordbank
+la spalla,shoulder,A1 n wordbank
+il dito,finger (pl. le dita),A1 n wordbank
+il cuore,heart,A1 n wordbank
+lo stomaco,stomach,A1 n wordbank
+la medicina,medicine,A1 n wordbank
+l'ospedale (m),hospital,A1 n wordbank
+la pelle,skin,A2 n wordbank
+il sangue,blood,A2 n wordbank
+l'osso (m),bone (pl. le ossa),A2 n wordbank
+la caviglia,ankle,A2 n wordbank
+il polso,wrist; pulse,A2 n wordbank
+la pastiglia / la compressa,"tablet, pill",A2 n wordbank
+lo sciroppo,syrup,A2 n wordbank
+il cerotto,"plaster, band-aid",A2 n wordbank
+la crema solare,sun cream,A2 n wordbank
+l'appuntamento (m),appointment; date,A2 n wordbank
+la visita,(medical) check-up; visit,A2 n wordbank
+il dolore,pain,A2 n wordbank
+la ferita,"wound, cut",A2 n wordbank
+l'influenza (f),flu,A2 n wordbank
+la tessera sanitaria,health card,A2 n wordbank
+l'allergia (f),allergy,B1 n wordbank
+l'assicurazione (f),insurance,B1 n wordbank
+la diarrea,diarrhoea,B1 n wordbank
+la nausea,nausea,B1 n wordbank
+la puntura,sting; injection,B1 n wordbank
+il dentista,dentist,B1 n wordbank
+sano,healthy,A2 adj wordbank
+incinta,pregnant,A2 adj wordbank
+grave,serious,B1 adj wordbank
+gonfio,swollen,B1 adj wordbank
+guarire,"to recover, heal (guarisco (ess.))",A2 v wordbank
+farsi male,to hurt oneself,A2 v wordbank
+vomitare,to vomit,A2 v wordbank
+respirare,to breathe,A2 v wordbank
+tossire,to cough,B1 v wordbank
+starnutire,to sneeze,B1 v wordbank
+prescrivere,to prescribe (prescritto),B1 v wordbank
+Mi gira la testa.,I feel dizzy.,A2 ph wordbank
+Mi sono fatto male.,I hurt myself.,A2 ph wordbank
+l'uomo (m),man (pl. gli uomini),A1 n wordbank
+la donna,woman,A1 n wordbank
+il bambino,child,A1 n wordbank
+"il/la ragazzo, -a",boy / girl; young person,A1 n wordbank
+il/la nipote,nephew/niece; grandchild,A1 n wordbank
+il suocero / la suocera,father-in-law / mother-in-law,A1 n wordbank
+il cognato / la cognata,brother-in-law / sister-in-law,A1 n wordbank
+il vicino / la vicina,neighbour,A1 n wordbank
+il/la partner,partner,A2 n wordbank
+il compagno / la compagna,partner; classmate,A2 n wordbank
+il matrimonio,wedding; marriage,A2 n wordbank
+il divorzio,divorce,A2 n wordbank
+il rapporto,relationship,A2 n wordbank
+l'amicizia (f),friendship,A2 n wordbank
+l'amore (m),love,A2 n wordbank
+il conoscente,acquaintance,A2 n wordbank
+il/la single,single person,B1 n wordbank
+l'anziano (m),elderly person,B1 n wordbank
+l'adolescente (m/f),teenager,B1 n wordbank
+sposato,married,A1 adj wordbank
+single,single (invariable),A2 adj wordbank
+divorziato,divorced,A2 adj wordbank
+fidanzato,engaged; in a relationship,A2 adj wordbank
+lasciarsi,to break up,A2 v wordbank
+fidanzarsi,to get engaged,A2 v wordbank
+litigare,"to argue, to fight",A2 v wordbank
+baciare,to kiss,A2 v wordbank
+abbracciare,to hug,A2 v wordbank
+andare d'accordo,to get along,B1 v wordbank
+fidarsi (di),to trust,B1 v wordbank
+frequentarsi,to be dating,B1 v wordbank
+triste,sad,A1 adj wordbank
+arrabbiato,angry,A1 adj wordbank
+nervoso,nervous; irritable,A1 adj wordbank
+preoccupato,worried,A1 adj wordbank
+bravo,"good (at something), clever",A1 adj wordbank
+sportivo,sporty,A1 adj wordbank
+timido,shy,A2 adj wordbank
+allegro,cheerful,A2 adj wordbank
+generoso,generous,A2 adj wordbank
+pigro,lazy,A2 adj wordbank
+onesto,honest,A2 adj wordbank
+serio,serious,A2 adj wordbank
+spiritoso,witty,A2 adj wordbank
+sincero,sincere,A2 adj wordbank
+sorpreso,surprised,A2 adj wordbank
+deluso,disappointed,A2 adj wordbank
+emozionato,"excited, moved",A2 adj wordbank
+annoiato,bored,A2 adj wordbank
+stressato,stressed,A2 adj wordbank
+spaventato,scared,A2 adj wordbank
+geloso,jealous,A2 adj wordbank
+orgoglioso,proud,A2 adj wordbank
+testardo,stubborn,B1 adj wordbank
+permaloso,touchy,B1 adj wordbank
+furbo,"cunning, sly, smart",B1 adj wordbank
+presuntuoso,arrogant,B1 adj wordbank
+affidabile,reliable,B1 adj wordbank
+imbarazzato,embarrassed,B1 adj wordbank
+commosso,moved (emotionally),B1 adj wordbank
+la gioia,joy,A2 n wordbank
+la rabbia,anger,A2 n wordbank
+la tristezza,sadness,A2 n wordbank
+la vergogna,"shame, embarrassment",B1 n wordbank
+l'ansia (f),anxiety,B1 n wordbank
+la nostalgia,"homesickness, nostalgia",B1 n wordbank
+Che vergogna!,How embarrassing!,B1 ph wordbank
+Mi fa piacere.,I'm pleased.,B1 ph wordbank
+i vestiti,clothes,A1 n wordbank
+la gonna,skirt,A1 n wordbank
+i jeans,jeans,A1 n wordbank
+la felpa,"sweatshirt, hoodie",A1 n wordbank
+il maglione,"jumper, sweater",A1 n wordbank
+le calze,socks,A1 n wordbank
+il cappello,hat,A1 n wordbank
+gli occhiali (da sole),(sun)glasses,A1 n wordbank
+il costume (da bagno),swimsuit,A1 n wordbank
+lo zaino,backpack,A1 n wordbank
+gli stivali,boots,A2 n wordbank
+i sandali,sandals,A2 n wordbank
+le scarpe da ginnastica,"trainers, sneakers",A2 n wordbank
+la cintura,belt,A2 n wordbank
+la sciarpa,scarf,A2 n wordbank
+i guanti,gloves,A2 n wordbank
+la cravatta,tie,A2 n wordbank
+il camerino,changing room,A2 n wordbank
+il commesso / la commessa,shop assistant,A2 n wordbank
+il numero (di scarpe),shoe size,A2 n wordbank
+la marca,brand,A2 n wordbank
+il cambio,"exchange, return",A2 n wordbank
+il reso / il rimborso,return / refund,B1 n wordbank
+la garanzia,warranty,B1 n wordbank
+stretto / largo,tight / loose,A2 adj wordbank
+elegante,"elegant, smart",A2 adj wordbank
+di cotone / di lana / di pelle,cotton / wool / leather,A2 adj wordbank
+a righe / a quadri,striped / checked,A2 adj wordbank
+indossare,to wear,A2 v wordbank
+stare bene (a qn),to suit (someone) (ti sta bene),A2 v wordbank
+cambiare / restituire,to exchange / to return,B1 v wordbank
+la posta / l'ufficio postale,post office,A1 n wordbank
+il francobollo,stamp,A1 n wordbank
+il ponte,bridge,A1 n wordbank
+il fiume,river,A1 n wordbank
+il lago,lake,A1 n wordbank
+il palazzo,building; palace,A1 n wordbank
+il comune / il municipio,town hall,A1 n wordbank
+il semaforo,traffic light,A1 n wordbank
+l'incrocio (m),crossroads,A1 n wordbank
+l'angolo (m),corner,A1 n wordbank
+il marciapiede,"pavement, sidewalk",A1 n wordbank
+il negozio di alimentari,grocery shop,A1 n wordbank
+la panetteria / il forno,bakery,A1 n wordbank
+la macelleria,butcher's,A1 n wordbank
+la pasticceria,pastry shop,A1 n wordbank
+l'edicola (f),newsstand,A1 n wordbank
+la questura,police HQ (permits),A2 n wordbank
+il carabiniere,(military) police officer,A2 n wordbank
+l'ambasciata (f),embassy,A2 n wordbank
+lo sportello,"counter, window (bank, office)",A2 n wordbank
+il modulo,form (to fill in),A2 n wordbank
+il documento,document; ID,A2 n wordbank
+la carta d'identità,ID card,A2 n wordbank
+il codice fiscale,tax code (needed for everything),A2 n wordbank
+il permesso di soggiorno,residence permit,A2 n wordbank
+la firma,signature,A2 n wordbank
+la lavanderia,"launderette, dry cleaner",A2 n wordbank
+il quartiere,neighbourhood,A2 n wordbank
+la periferia,"outskirts, suburbs",A2 n wordbank
+la ferramenta,hardware shop,B1 n wordbank
+il comune,municipality,B1 n wordbank
+compilare,to fill in (a form),A2 v wordbank
+firmare,to sign,A2 v wordbank
+rinnovare,to renew,B1 v wordbank
+fare domanda,to apply,B1 v wordbank
+fare la coda / la fila,to queue,A2 ph wordbank
+la valigia,suitcase (pl. le valigie),A1 n wordbank
+la metro(politana),"underground, metro",A1 n wordbank
+il tram,tram,A1 n wordbank
+la nave,ship,A1 n wordbank
+il traghetto,ferry,A1 n wordbank
+il porto,"port, harbour",A1 n wordbank
+l'isola (f),island,A1 n wordbank
+il turista / la turista,tourist,A1 n wordbank
+la mappa / la cartina,map,A1 n wordbank
+il volo,flight,A2 n wordbank
+il posto finestrino / corridoio,window / aisle seat,A2 n wordbank
+la partenza / l'arrivo (m),departure / arrival,A2 n wordbank
+la coincidenza,"connection (train, flight)",A2 n wordbank
+lo sciopero,strike,A2 n wordbank
+il pedaggio,toll,A2 n wordbank
+l'autostrada (f),motorway,A2 n wordbank
+la multa,"fine, ticket",A2 n wordbank
+il noleggio,rental (noleggio auto),A2 n wordbank
+la patente,driving licence,A2 n wordbank
+il parcheggio,car park; parking space,A2 n wordbank
+il distributore,petrol station,A2 n wordbank
+la gomma,tyre; rubber,A2 n wordbank
+il casco,helmet,A2 n wordbank
+l'ostello (m),hostel,A2 n wordbank
+la reception,reception,A2 n wordbank
+la colazione inclusa,breakfast included,A2 n wordbank
+la ZTL (zona a traffico limitato),restricted traffic zone (fines!),B1 n wordbank
+il biglietto giornaliero,day ticket,B1 n wordbank
+l'abbonamento (m),season ticket; subscription,B1 n wordbank
+la deviazione,detour,B1 n wordbank
+l'ingorgo (m) / il traffico,traffic jam / traffic,B1 n wordbank
+diretto,direct,A2 adj wordbank
+regionale,regional (train),A2 adj wordbank
+atterrare,to land,A2 v wordbank
+decollare,to take off,A2 v wordbank
+noleggiare,"to rent (a car, bike)",A2 v wordbank
+fare il check-in,to check in,A2 v wordbank
+perdere la coincidenza,to miss the connection,B1 v wordbank
+rimborsare,to refund,B1 v wordbank
+l'insegnante (m/f),teacher,A1 n wordbank
+il/la medico,doctor,A1 n wordbank
+l'infermiere (m) / l'infermiera (f),nurse,A1 n wordbank
+l'avvocato (m),lawyer,A1 n wordbank
+l'ingegnere (m),engineer,A1 n wordbank
+il cuoco / la cuoca,"cook, chef",A1 n wordbank
+il commesso,shop assistant,A1 n wordbank
+l'impiegato (m),"office worker, clerk",A1 n wordbank
+l'operaio (m),factory worker,A1 n wordbank
+il poliziotto,police officer,A1 n wordbank
+l'università (f),university,A1 n wordbank
+la lezione,"lesson, class",A1 n wordbank
+il corso,course,A1 n wordbank
+il colloquio (di lavoro),(job) interview,A2 n wordbank
+il curriculum,"CV, résumé",A2 n wordbank
+lo stipendio,salary,A2 n wordbank
+l'azienda (f),company,A2 n wordbank
+la riunione,meeting,A2 n wordbank
+il cliente,"client, customer",A2 n wordbank
+il turno,shift,A2 n wordbank
+il giorno libero,day off,A2 n wordbank
+la pensione,retirement; pension; guesthouse,A2 n wordbank
+il libero professionista,freelancer,A2 n wordbank
+la laurea,(university) degree,A2 n wordbank
+il compito,task; homework,A2 n wordbank
+la scadenza,deadline; expiry date,B1 n wordbank
+la carriera,career,B1 n wordbank
+il contratto a tempo determinato,fixed-term contract,B1 n wordbank
+la disoccupazione,unemployment,B1 n wordbank
+lo stage / il tirocinio,internship,B1 n wordbank
+disoccupato,unemployed,A2 adj wordbank
+impegnato,"busy, committed",A2 adj wordbank
+autonomo,self-employed,B1 adj wordbank
+assumere,to hire (assunto),A2 v wordbank
+licenziare,to fire,A2 v wordbank
+guadagnare,to earn,A2 v wordbank
+laurearsi,to graduate,A2 v wordbank
+licenziarsi,to quit (a job),B1 v wordbank
+andare in pensione,to retire,B1 v wordbank
+fare carriera,to get ahead,B1 v wordbank
+Che lavoro fai?,What do you do?,A2 ph wordbank
+Faccio il/la…,I'm a… (job) (Faccio l'insegnante),A2 ph wordbank
+lo sport,sport (invariable),A1 n wordbank
+la palestra,gym,A1 n wordbank
+la piscina,swimming pool,A1 n wordbank
+il bosco,wood(s),A1 n wordbank
+il cielo,sky,A1 n wordbank
+la luna,moon,A1 n wordbank
+la stella,star,A1 n wordbank
+l'albero (m),tree,A1 n wordbank
+l'animale (m),animal,A1 n wordbank
+l'uccello (m),bird,A1 n wordbank
+il cavallo,horse,A1 n wordbank
+la mucca,cow,A1 n wordbank
+la canzone,song,A2 n wordbank
+il cantante / la cantante,singer,A2 n wordbank
+lo spettacolo,show,A2 n wordbank
+il biglietto d'ingresso,entrance ticket,A2 n wordbank
+la collina,hill,A2 n wordbank
+il paesaggio,landscape,A2 n wordbank
+il sentiero,"path, trail",A2 n wordbank
+l'escursione (f),"hike, excursion",A2 n wordbank
+la sagra,local food festival,A2 n wordbank
+il temporale,storm,A2 n wordbank
+l'afa (f),sultry heat,A2 n wordbank
+la nebbia,fog,A2 n wordbank
+l'insetto (m),insect,B1 n wordbank
+la zanzara,mosquito,B1 n wordbank
+il terremoto,earthquake,B1 n wordbank
+l'ambiente (m),environment,B1 n wordbank
+cantare,to sing,A1 v wordbank
+fare una gita,to go on a trip,A2 v wordbank
+prendere il sole,to sunbathe,A2 v wordbank
+fare il bagno,to go for a swim; to have a bath,A2 v wordbank
+il cellulare / il telefonino,mobile phone,A1 n wordbank
+il computer,computer (invariable),A1 n wordbank
+la chiamata,call,A1 n wordbank
+la rete / il Wi-Fi,network / Wi-Fi,A2 n wordbank
+la password,password,A2 n wordbank
+il sito (internet),website,A2 n wordbank
+l'app (f),app,A2 n wordbank
+la scheda SIM,SIM card,A2 n wordbank
+la ricarica,top-up,A2 n wordbank
+il vocale,voice message,A2 n wordbank
+lo schermo,screen,B1 n wordbank
+la tastiera,keyboard,B1 n wordbank
+l'allegato (m),attachment,B1 n wordbank
+il segnale,signal,B1 n wordbank
+scaricare,to download,A2 v wordbank
+caricare,to charge; to upload,A2 v wordbank
+mandare un messaggio,to text,A2 v wordbank
+navigare,to browse; to sail,A2 v wordbank
+aggiornare,to update,B1 v wordbank
+condividere,to share (condiviso),B1 v wordbank
+Non c'è campo.,There's no signal.,A2 ph wordbank
+Mi è caduta la linea.,The call dropped.,A2 ph wordbank
+domandare,to ask,A1 v wordbank
+usare,to use,A1 v wordbank
+lavare,to wash,A1 v wordbank
+ricevere,to receive,A1 v wordbank
+cominciare / iniziare,"to begin, to start",A1 v wordbank
+continuare,to continue,A1 v wordbank
+fermare,to stop (something),A1 v wordbank
+accettare,to accept,A2 v wordbank
+rifiutare,to refuse,A2 v wordbank
+permettere,to allow (permesso),A2 v wordbank
+riuscire,to manage,A2 v wordbank
+cercare di,to try to,A2 v wordbank
+decidere di,to decide to,A2 v wordbank
+smettere di,to stop (doing),A2 v wordbank
+finire di,to finish (doing),A2 v wordbank
+controllare,to check,A2 v wordbank
+scoprire,to discover (scoperto),A2 v wordbank
+partecipare,to take part,A2 v wordbank
+raggiungere,to reach; to join (raggiunto),A2 v wordbank
+riconoscere,to recognise,A2 v wordbank
+ottenere,to obtain,A2 v wordbank
+evitare,to avoid,A2 v wordbank
+salutare,to greet; say goodbye,A2 v wordbank
+sorprendere,to surprise (sorpreso),A2 v wordbank
+risolvere,to solve (risolto),B1 v wordbank
+discutere,to discuss; to argue (discusso),B1 v wordbank
+riflettere,to think over,B1 v wordbank
+convincere,to convince (convinto),B1 v wordbank
+approfittare,to take advantage,B1 v wordbank
+rendere,to make; to give back (reso),B1 v wordbank
+insistere,to insist,B1 v wordbank
+sopportare,"to bear, to put up with",B1 v wordbank
+ammettere,to admit (ammesso),B1 v wordbank
+esprimere,to express (espresso),B1 v wordbank
+gestire,"to manage, to run (gestisco)",B1 v wordbank
+trattare,to treat; to deal with,B1 v wordbank
+sviluppare,to develop,B1 v wordbank
+ridurre,to reduce (ridotto),B1 v wordbank
+aumentare,to increase,B1 v wordbank
+diminuire,to decrease (diminuisco),B1 v wordbank
+proteggere,to protect (protetto),B1 v wordbank
+coinvolgere,to involve (coinvolto),B1 v wordbank
+mantenere,to keep; to support,B1 v wordbank
+primo / ultimo,first / last,A1 adj wordbank
+tutto,"all, whole (tutto il giorno)",A1 adj wordbank
+altro,other,A1 adj wordbank
+diverso,different; various,A1 adj wordbank
+vero / falso,true / false,A1 adj wordbank
+pieno / vuoto,full / empty,A1 adj wordbank
+possibile,possible,A2 adj wordbank
+normale,normal,A2 adj wordbank
+speciale,special,A2 adj wordbank
+gratuito,free of charge,A2 adj wordbank
+pubblico / privato,public / private,A2 adj wordbank
+intero,"whole, entire",A2 adj wordbank
+solo,alone; only,A2 adj wordbank
+raro,rare,A2 adj wordbank
+comune,common,A2 adj wordbank
+facoltativo,optional,A2 adj wordbank
+locale,local,A2 adj wordbank
+attuale,"current (false friend: not ""actual"")",B1 adj wordbank
+effettivo,"actual, real",B1 adj wordbank
+adatto,suitable,B1 adj wordbank
+complicato,complicated,B1 adj wordbank
+chiaro,clear; light (colour),B1 adj wordbank
+scuro,dark,B1 adj wordbank
+gentilissimo,very kind,B1 adj wordbank
+evidente,obvious,B1 adj wordbank
+quasi,almost,A1 adv wordbank
+solo / soltanto,only,A1 adv wordbank
+ormai,"by now, at this point",A2 adv wordbank
+ancora una volta,once again,A2 adv wordbank
+raramente,rarely,A2 adv wordbank
+a volte / qualche volta,sometimes,A2 adv wordbank
+di nuovo,again,A2 adv wordbank
+da qualche parte,somewhere,A2 adv wordbank
+dappertutto,everywhere,A2 adv wordbank
+velocemente,quickly,A2 adv wordbank
+attualmente,currently (false friend),B1 adv wordbank
+eventualmente,"possibly, if needed (false friend: not ""eventually"")",B1 adv wordbank
+infine,"finally, lastly",B1 adv wordbank
+piuttosto,rather,B1 adv wordbank
+appunto,precisely,B1 adv wordbank
+addirittura,"even, actually (surprise)",B1 adv wordbank
+ovviamente,obviously,B1 adv wordbank
+purtroppo,unfortunately,B1 adv wordbank
+per fortuna,luckily,B1 adv wordbank
+a malapena,barely,B1 adv wordbank

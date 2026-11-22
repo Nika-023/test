@@ -1,0 +1,156 @@
+TITLE: Who, Which, That (Relative Pronouns)
+LEVEL: B1
+GOAL: Join sentences with *che, cui, quello che, chi* · describe people and things in detail
+
+## *Che*: who, which, that (90% of cases)
+
+**che** links a noun to the rest of the sentence when that noun is the **subject or direct object**. It never changes form:
+
+[[La ragazza che abita qui è italiana.]] (the girl **who** lives here)
+[[Il libro che sto leggendo è bellissimo.]] (the book **that** I'm reading)
+[[Le persone che ho conosciuto ieri.]] (the people **(that)** I met yesterday)
+
+> English can drop "that" (*the book I'm reading*). Italian **never** drops *che*.
+
+## *Cui*: after a preposition
+
+After a preposition (*a, di, da, in, con, su, per, tra*), use **cui** (never *che*):
+
+| | |
+|---|---|
+| [[la città in cui vivo]] | the city I live in (in which I live) |
+| [[l'amico con cui parlo]] | the friend I'm talking to |
+| [[il motivo per cui sono qui]] | the reason why I'm here |
+| [[la persona a cui ho scritto]] | the person I wrote to |
+| [[il ragazzo di cui ti ho parlato]] | the guy I told you about |
+| [[la casa da cui vengo]] | the house I come from |
+
+- **in cui** can be replaced by **dove** for places: [[la città dove vivo]] · and by **quando** for time: [[il giorno in cui ci siamo conosciuti]].
+- **il cui / la cui** = whose: [[Il ragazzo, il cui padre è medico…]] (*article agrees with the thing owned*). Formal; in speech people rephrase.
+
+## *Il quale / la quale*: formal alternative
+
+In writing, **il quale, la quale, i quali, le quali** can replace *che* or *cui* (with merged prepositions: *al quale, della quale, nella quale*…). Recognise it, don't worry about producing it: [[La ditta per la quale lavoro.]] = la ditta per cui lavoro.
+
+## *Quello che / ciò che*: what (= the thing that)
+
+| | |
+|---|---|
+| [[Fai quello che vuoi.]] | Do what(ever) you want |
+| [[Non ho capito quello che hai detto.]] | I didn't understand what you said |
+| [[Quello che mi piace di più è il cibo.]] | What I like most is the food |
+| [[Tutto quello che ti serve.]] | Everything (that) you need |
+
+*ciò che* = the same, more formal. **Never use *che cosa* here**. *Che cosa* is only for questions.
+
+## *Chi*: whoever / those who
+
+**chi** = "the person who / anyone who". Always singular verb:
+[[Chi arriva tardi, paga.]] (Whoever arrives late pays.) · [[C'è chi dice di no.]] (Some people say no.) · [[Chi dorme non piglia pesci.]] (proverb: the early bird catches the worm.)
+
+## *Che* referring to a whole sentence: *il che*
+
+[[È arrivato in ritardo, il che mi ha dato fastidio.]] (…which annoyed me.)
+
+@@ examples
+L'uomo che parla con Giulia è suo padre. | The man talking to Giulia is her father.
+Il ristorante che mi hai consigliato era ottimo. | The restaurant you recommended was excellent.
+Questa è la casa in cui sono nato. | This is the house I was born in.
+Il motivo per cui sono in Italia è imparare la lingua. | The reason I'm in Italy is to learn the language.
+È la ragazza di cui ti ho parlato. | She's the girl I told you about.
+Non trovo la borsa in cui ho messo il passaporto. | I can't find the bag I put my passport in.
+Il paese dove abitano i miei nonni è minuscolo. | The village where my grandparents live is tiny.
+Ricordi il giorno in cui ci siamo conosciuti? | Do you remember the day we met?
+Fai quello che vuoi. | Do whatever you want.
+Non capisco quello che dice. | I don't understand what he's saying.
+Tutto quello che mi serve è un caffè. | All I need is a coffee.
+Chi vuole venire è il benvenuto. | Anyone who wants to come is welcome.
+C'è chi preferisce il mare e chi la montagna. | Some people prefer the sea and some the mountains.
+È l'unica persona con cui posso parlare. | He/She's the only person I can talk to.
+
+@@ native
+- [[È quello che è.]] = It is what it is.
+- [[Chi lo sa?]] / [[Chissà!]] = Who knows!
+- [[C'è chi…]] = Some people… (very common way to generalise).
+- [[Ecco perché!]] = That's why! · [[Ecco cosa intendevo.]] = That's what I meant.
+- [[Non è che…]] = It's not that…: [[Non è che non mi piace, è che sono stanco.]]
+- Proverbs with *chi*: [[Chi va piano va sano e va lontano.]] (Slow and steady wins the race.) · [[Chi cerca trova.]] (Seek and you shall find.) · [[Chi fa da sé fa per tre.]] (If you want something done, do it yourself.)
+- In casual speech you'll hear *che* used where *cui* is correct (*il giorno che ci siamo conosciuti*). It's accepted in speech, but write *in cui*.
+
+@@ ex Che or cui? | Fill in *che* or *cui*.
+1. Il treno ___ prendo parte alle otto. => che
+2. La ragazza con ___ esco è spagnola. => cui
+3. Il film ___ abbiamo visto era noioso. => che
+4. La città in ___ vivo è piccola. => cui
+5. Le persone ___ lavorano qui sono gentili. => che
+6. Il motivo per ___ ti chiamo è semplice. => cui
+7. L'amico a ___ ho prestato la macchina. => cui
+8. Il libro ___ mi hai regalato è stupendo. => che
+9. Il collega di ___ ti ho parlato. => cui
+10. Il cameriere ___ ci ha servito. => che
+
+@@ ex Join the sentences | Make one sentence using *che, cui, quello che* or *chi*.
+1. Ho un amico. Il mio amico vive a Roma. => Ho un amico che vive a Roma.
+2. Questo è il bar. Vengo spesso in questo bar. => Questo è il bar in cui (dove) vengo spesso.
+3. Ecco la ragazza. Ti ho parlato della ragazza. => Ecco la ragazza di cui ti ho parlato.
+4. Non ho capito. Cosa ha detto? => Non ho capito quello che ha detto.
+5. Conosco una signora. Lavoro con questa signora. => Conosco una signora con cui lavoro.
+6. Le persone arrivano tardi. Le persone non mangiano. (chi) => Chi arriva tardi non mangia.
+
+@@ ex Translate | Write in Italian.
+1. The man who lives upstairs is very kind. => L'uomo che abita al piano di sopra è molto gentile.
+2. The book I'm reading is boring. => Il libro che sto leggendo è noioso.
+3. This is the city I was born in. => Questa è la città in cui (dove) sono nato/nata.
+4. The reason why I'm here. => Il motivo per cui sono qui.
+5. The friend I went on holiday with. => L'amico con cui sono andato/andata in vacanza.
+6. The guy I told you about. (inf.) => Il ragazzo di cui ti ho parlato.
+7. Do what you want. (inf.) => Fai quello che vuoi.
+8. I didn't understand what you said. (inf.) => Non ho capito quello che hai detto.
+9. All I need is a holiday. => Tutto quello che mi serve è una vacanza.
+10. Whoever arrives first, wins. => Chi arriva primo vince.
+11. Some people say it's dangerous. => C'è chi dice che è pericoloso.
+12. Who knows! => Chissà!
+13. The day we met. => Il giorno in cui ci siamo conosciuti.
+14. That's why! => Ecco perché!
+15. It is what it is. => È quello che è.
+
+@@ mission
+- Describe 3 people you see using *che*: *La signora che porta il cane…, il ragazzo che beve il caffè…*
+- Tell someone [[Il motivo per cui sono in Italia è…]]
+- Learn one *chi* proverb and use it in a conversation (Italians love it when foreigners use proverbs).
+- Point at things in a shop or market: [[Vorrei quello che è in vetrina.]] (the one in the window)
+- Describe your Italian accommodation using *in cui / dove / che*.
+
+@@ vocab
+v B1 | servire (qn) | to serve (someone) |
+v B1 | intendere | to mean, to intend | inteso
+v B1 | dare fastidio | to annoy, to bother |
+n B1 | il motivo | reason |
+n B1 | la lingua | language; tongue |
+n B1 | il collega / la collega | colleague | pl. i colleghi, le colleghe
+n B1 | il cameriere / la cameriera | waiter / waitress |
+n B1 | la ditta | company, firm |
+n B1 | la vetrina | shop window |
+n B1 | il proverbio | proverb |
+n B1 | il cibo | food |
+n B1 | il fastidio | annoyance, bother |
+adj B1 | minuscolo | tiny |
+adj B1 | unico | only; unique |
+adj B1 | semplice | simple |
+adj B1 | benvenuto | welcome |
+fn B1 | che | who, which, that |
+fn B1 | cui | whom, which (after a preposition) |
+fn B1 | il quale / la quale | who, which (formal) |
+fn B1 | quello che / ciò che | what (= the thing that) |
+fn B1 | chi | whoever, those who |
+fn B1 | il cui / la cui | whose |
+fn B1 | il che | which (whole idea) |
+adv B1 | di sopra / di sotto | upstairs / downstairs |
+ph B1 | Chissà! | Who knows! |
+ph B1 | C'è chi… | Some people… |
+ph B1 | Ecco perché! | That's why! |
+ph B1 | È quello che è. | It is what it is. |
+ph B1 | Non è che… | It's not that… |
+ph B1 | tutto quello che | everything that, all |
+ph B1 | Chi va piano va sano e va lontano. | Slow and steady wins the race. |
+ph B1 | Chi dorme non piglia pesci. | The early bird catches the worm. |
