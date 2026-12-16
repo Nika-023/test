@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>გიორგი სააკაძე — პრეზენტაცია</title>
+<meta name="claude:search" content="ქართულენოვანი სასკოლო მასალა გიორგი სააკაძეზე (დიდი მოურავი): ბიოგრაფია, ქრონოლოგია, ბრძოლები, ისტორიული კონტექსტი, შეფასებები და მასწავლებლის შესაძლო კითხვები. გვერდის თავში ალექსანდრიის ფურცელზე გაკეთებული პოსტერის ნიმუშია, ქვემოთ კი გამოსვლის ტექსტი პირველ პირში, თითქოს თავად სააკაძე ლაპარაკობს.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;700;900&family=Noto+Sans+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100f);--ink:light-dark(#1d1615,#f1e9e6);--soft:light-dark(#5e5350,#bfb2ae);--wine:light-dark(#7d1424,#e0606f);--wineB:#7d1424;--gold:light-dark(#a77a12,#e2b84a);--line:light-dark(#e6dcda,#3a2c2a);--panel:light-dark(#f7f1ef,#221917)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans Georgian",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif Georgian",Georgia,serif;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(26px,4vw,38px);color:var(--wine)}
+h3{font-size:20px;margin-top:1.2em}
+p{margin:0 0 .9em}
+a{color:var(--wine)}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+/* hero */
+header{background:var(--wineB);color:#fff;padding:34px 0 40px}
+header h1{font-size:clamp(32px,5.4vw,52px);font-weight:900;margin:0 0 .25em}
+header p{color:#f3d9dc;max-width:70ch;margin:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}
+.cap{color:#f3d9dc;font-size:14px;margin-top:10px}
+/* poster */
+.desk{background:#8a6a4a;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 38px);padding:clamp(10px,2.5vw,28px);border-radius:10px}
+.poster{position:relative;aspect-ratio:84/60;background:#fdfdfb;color:#222;border-radius:2px;box-shadow:0 10px 30px rgba(0,0,0,.4);container-type:inline-size;font-family:"Noto Sans Georgian",sans-serif;overflow:hidden}
+.poster>*{position:absolute}
+.ttl{left:0;right:0;top:2.2cqw;text-align:center;font-family:"Noto Serif Georgian",serif;font-weight:900;font-size:4.6cqw;color:#a3121f;letter-spacing:.02em;text-shadow:.15cqw .15cqw 0 #f2c94c}
+.sub{left:0;right:0;top:8.4cqw;text-align:center;font-size:1.65cqw;color:#1f3d7a;font-weight:700}
+.frame{inset:1.2cqw;border:.35cqw dashed #1f7a4c;border-radius:1cqw}
+.tape{width:6cqw;height:1.8cqw;background:rgba(242,201,76,.75);transform:rotate(-8deg)}
+.card{background:#fff;border:.18cqw solid #333;border-radius:.6cqw;padding:.9cqw 1.1cqw;font-size:1.12cqw;line-height:1.35;box-shadow:.4cqw .4cqw 0 rgba(0,0,0,.12)}
+.card b{display:block;font-size:1.35cqw;margin-bottom:.3cqw}
+.portrait{left:3.5cqw;top:12.5cqw;width:20cqw;height:25cqw;background:#efe6d8;border:.5cqw solid #fff;box-shadow:0 .5cqw 1.2cqw rgba(0,0,0,.25);transform:rotate(-2deg);display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.2cqw;color:#6b5a45}
+.portrait svg{width:70%;height:auto;display:block;margin:0 auto 1cqw}
+.pcap{left:3.5cqw;top:39cqw;width:20cqw;text-align:center;font-size:1.25cqw;font-weight:700;color:#a3121f}
+.tl{left:27cqw;right:5cqw;top:14.5cqw}
+.tl .bar{height:.5cqw;background:#a3121f;border-radius:1cqw;margin-top:3.6cqw;position:relative}
+.tl .pt{position:absolute;top:-1cqw;width:2.4cqw;height:2.4cqw;border-radius:50%;background:#f2c94c;border:.3cqw solid #a3121f;transform:translateX(-50%)}
+.tl .lb{position:absolute;transform:translateX(-50%);font-size:1.05cqw;text-align:center;width:9cqw;line-height:1.2}
+.tl .lb.up{bottom:2.2cqw}.tl .lb.dn{top:2.2cqw}
+.tl .lb i{display:block;font-style:normal;font-weight:700;color:#1f3d7a;font-size:1.3cqw}
+.map{left:26cqw;top:26cqw;width:27cqw;height:20cqw;background:#eef6f0;border:.2cqw solid #1f7a4c;border-radius:.8cqw}
+.map svg{width:100%;height:100%}
+.qt{left:55cqw;top:26cqw;width:41cqw;background:#fff6d6;border:.2cqw solid #d9a40b;border-radius:.8cqw;padding:1cqw 1.4cqw;font-family:"Noto Serif Georgian",serif;font-size:1.35cqw;line-height:1.4;transform:rotate(1deg)}
+.c1{left:55cqw;top:37cqw;width:20cqw}
+.c2{left:76.5cqw;top:37cqw;width:19.5cqw}
+.c3{left:3.5cqw;top:44cqw;width:20cqw}
+.c4{left:26cqw;top:48.5cqw;width:27cqw}
+.c5{left:55cqw;top:49.5cqw;width:41cqw}
+.foot{right:3cqw;bottom:2cqw;font-size:.95cqw;color:#555}
+.who{left:3.5cqw;bottom:2cqw;font-size:.95cqw;color:#555}
+/* nav */
+nav{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+@media(min-width:900px){nav{position:sticky;top:0}}
+nav .scroll{display:flex;gap:6px;padding:10px 18px;max-width:1240px;margin:0 auto;white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--panel);outline:2px solid var(--wine)}
+section{padding:46px 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--panel)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
+.txt{max-width:75ch}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px;margin:18px 0 26px}
+.big div{border-top:4px solid var(--wine);padding-top:8px}
+.big strong{display:block;font-family:"Noto Serif Georgian",serif;font-size:30px;color:var(--wine);line-height:1.1}
+.big span{font-size:14.5px;color:var(--soft)}
+.chron{list-style:none;margin:0;padding:0}
+.chron li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.chron b{font-family:"Noto Serif Georgian",serif;color:var(--wine);font-size:18px}
+.chron .hot{background:light-dark(#fbeef0,#2c1a1c);margin:0 -10px;padding:12px 10px;border-radius:8px}
+@media(max-width:520px){.chron li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.battles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.bt{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+section:nth-of-type(odd) .bt{background:var(--panel)}
+.bt h3{margin:0 0 .2em}
+.res{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.win{background:#1f7a4c;color:#fff}.loss{background:#5e5350;color:#fff}
+.speech{font-family:"Noto Serif Georgian",serif;font-size:18px;line-height:1.75;max-width:72ch;border-left:5px solid var(--gold);padding-left:22px}
+.speech p.st{font-family:"Noto Sans Georgian",sans-serif;font-size:14px;color:var(--soft);margin:1.4em 0 .3em}
+details{border:1px solid var(--line);border-radius:10px;padding:0 16px;margin-bottom:10px;background:var(--bg)}
+summary{cursor:pointer;padding:14px 0;font-weight:600;min-height:44px}
+details p{margin-top:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.two>div{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.two h3{margin-top:0}
+ul.t{padding-left:1.2em}ul.t li{margin-bottom:.45em}
+.warn{border:2px solid var(--gold);border-radius:12px;padding:16px 18px;background:light-dark(#fff8e4,#2a2210)}
+.small{font-size:14px;color:var(--soft)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft)}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:2px solid var(--wine);background:var(--bg);color:var(--wine);cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<h1>გიორგი სააკაძე — დიდი მოურავი</h1>
+<p>სარდალი, პოლიტიკოსი და XVII საუკუნის საქართველოს ერთ-ერთი ყველაზე სადავო გმირი (დაახ. 1570–1629). ქვემოთ არის: ალექსანდრიის ფურცლის ნიმუში, სრული ბიოგრაფია, ქრონოლოგია, ბრძოლები, შეფასებები, პირველ პირში დაწერილი გამოსვლა და მასწავლებლის შესაძლო კითხვები პასუხებით.</p>
+<div class="hero">
+<div class="desk">
+<div class="poster" role="img" aria-label="ალექსანდრიის ფურცელზე გაკეთებული პოსტერის ნიმუში გიორგი სააკაძეზე">
+  <div class="frame"></div>
+  <div class="tape" style="left:2cqw;top:2cqw"></div>
+  <div class="tape" style="right:2cqw;top:2cqw;transform:rotate(8deg)"></div>
+  <div class="ttl">გიორგი სააკაძე</div>
+  <div class="sub">„დიდი მოურავი“ · დაახ. 1570 – 1629</div>
+  <div class="portrait">
+    <div>
+    <svg viewBox="0 0 100 110" aria-hidden="true"><circle cx="50" cy="32" r="17" fill="#b89a74"/><path d="M33 26q17-22 34 0l-2-8q-15-14-30 0z" fill="#5b4632"/><path d="M38 40q12 16 24 0l2 10q-14 10-28 0z" fill="#3b2c1e"/><path d="M18 108q0-46 32-46t32 46z" fill="#7d1424"/><path d="M40 62h20l-10 22z" fill="#f2c94c"/></svg>
+    აქ ჩააკარი სააკაძის<br>ამობეჭდილი პორტრეტი
+    </div>
+  </div>
+  <div class="pcap">„მე, მოურავი, სამშობლოს ვემსახურე!“</div>
+  <div class="tl">
+    <div class="bar">
+      <span class="pt" style="left:4%"></span><span class="lb up" style="left:4%"><i>1570</i>დაიბადა ნოსტეში</span>
+      <span class="pt" style="left:20%"></span><span class="lb dn" style="left:20%"><i>1608</i>მოურავი</span>
+      <span class="pt" style="left:34%"></span><span class="lb up" style="left:34%"><i>1609</i>ტაშისკარი</span>
+      <span class="pt" style="left:48%"></span><span class="lb dn" style="left:48%"><i>1612</i>ირანში გაიქცა</span>
+      <span class="pt" style="left:62%"></span><span class="lb up" style="left:62%"><i>1625</i>მარტყოფი</span>
+      <span class="pt" style="left:74%"></span><span class="lb dn" style="left:74%"><i>1625</i>მარაბდა</span>
+      <span class="pt" style="left:86%"></span><span class="lb up" style="left:86%"><i>1626</i>ბაზალეთი</span>
+      <span class="pt" style="left:96%"></span><span class="lb dn" style="left:96%"><i>1629</i>სიკვდილი</span>
+    </div>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 270 200" aria-hidden="true">
+      <path d="M10 70 Q70 40 120 70 T200 120 T262 150" fill="none" stroke="#3b7fc4" stroke-width="3"/>
+      <text x="200" y="112" font-size="10" fill="#3b7fc4">მტკვარი</text>
+      <g font-size="11" fill="#222">
+      <circle cx="40" cy="58" r="5" fill="#a3121f"/><text x="20" y="48">ტაშისკარი</text>
+      <circle cx="120" cy="72" r="5" fill="#1f3d7a"/><text x="96" y="92">ნოსტე</text>
+      <circle cx="150" cy="30" r="5" fill="#5e5350"/><text x="132" y="20">ბაზალეთი</text>
+      <circle cx="170" cy="100" r="6" fill="#222"/><text x="142" y="122">თბილისი</text>
+      <circle cx="215" cy="80" r="5" fill="#1f7a4c"/><text x="198" y="70">მარტყოფი</text>
+      <circle cx="160" cy="165" r="5" fill="#5e5350"/><text x="140" y="185">მარაბდა</text>
+      </g>
+      <text x="8" y="194" font-size="9" fill="#555">ბრძოლების რუკა (სქემა)</text>
+    </svg>
+  </div>
+  <div class="qt">„დიდი მოურავი“ — ასე უწოდებდნენ მას, რადგან 1608 წელს ლუარსაბ II-მ თბილისის, ცხინვალისა და დვალეთის მოურავად დანიშნა.</div>
+  <div class="card c1"><b style="color:#1f7a4c">გამარჯვებები</b>ტაშისკარი (1609) — ოსმალთა წინააღმდეგ<br>მარტყოფი (1625) — ყარჩიღა-ხანის ლაშქრის განადგურება</div>
+  <div class="card c2"><b style="color:#5e5350">მარცხი</b>მარაბდა (1625) — ირანელთა ლაშქარი<br>ბაზალეთი (1626) — თეიმურაზ I</div>
+  <div class="card c3"><b style="color:#a3121f">ვინ იყო?</b>მეფის აზნაურის შვილი, რომელმაც ორ იმპერიას — ირანსა და ოსმალეთს — შორის ლავირებით სცადა ქვეყნის გადარჩენა.</div>
+  <div class="card c4"><b style="color:#1f3d7a">ხსოვნა</b>იოსებ თბილელის „დიდმოურავიანი“, ა. ანტონოვსკაიას რომანი „დიდი მოურავი“, მ. ჭიაურელის ფილმი „გიორგი სააკაძე“ (1942–43)</div>
+  <div class="card c5"><b style="color:#a3121f">ჩემი დასკვნა</b>სააკაძე წინააღმდეგობრივი პიროვნებაა: ჯერ შაჰ-აბასს ემსახურებოდა, მერე კი მის წინააღმდეგ აჯანყებას ჩაუდგა სათავეში. ის გვახსოვს როგორც ნიჭიერი სარდალი, რომელმაც ძლიერი სამეფო ხელისუფლება და გაერთიანებული საქართველო მიზნად დაისახა.</div>
+  <div class="who">მოამზადა: ______ კლასი ___</div>
+  <div class="foot">წყაროები: ქართული საბჭოთა ენციკლოპედია, Wikipedia, პ. იოსელიანი</div>
+</div>
+</div>
+<div class="cap">ასე გამოიყურება ტიპური ქართული სასკოლო პრეზენტაცია ალექსანდრიის ფურცელზე (თეთრი ფურცელი, დაახ. 60 × 84 სმ): ფერადი მარკერით დაწერილი სათაური, ცენტრში დროის ხაზი, ჩაკრული სურათები და რუკა, ბარათები ბრძოლებზე, ციტატა, დასკვნა და წყაროები კუთხეში. ზუსტი განლაგება ქვემოთ, „როგორ გააკეთო“ ნაწილშია.</div>
+</div>
+</div>
+</header>
+
+<nav aria-label="ნაწილები"><div class="scroll">
+<a href="#context">კონტექსტი</a><a href="#bio">ბიოგრაფია</a><a href="#chron">ქრონოლოგია</a><a href="#battles">ბრძოლები</a><a href="#people">პირები</a><a href="#legacy">ხსოვნა</a><a href="#debate">შეფასებები</a><a href="#speech">გამოსვლა</a><a href="#qa">კითხვები</a><a href="#poster">ფურცელი</a><a href="#sources">წყაროები</a>
+</div></nav>
+
+<section id="context"><div class="wrap">
+<h2>ისტორიული კონტექსტი: საქართველო ორ იმპერიას შორის</h2>
+<div class="big">
+<div><strong>1555</strong><span>ამასიის ზავი: ირანმა და ოსმალეთმა საქართველო გაიყვეს</span></div>
+<div><strong>3 სამეფო</strong><span>ქართლი, კახეთი, იმერეთი</span></div>
+<div><strong>3 სამთავრო</strong><span>სამეგრელო, გურია, სამცხე-საათაბაგო</span></div>
+<div><strong>1587–1629</strong><span>ირანის შაჰის, აბას I-ის მეფობა</span></div>
+</div>
+<div class="cols">
+<div class="txt"><p>XV საუკუნის ბოლოს ერთიანი საქართველოს სამეფო დაიშალა. XVI–XVII საუკუნეებში ქართული სამეფო-სამთავროები ორი ძლიერი მეზობლის, <b>სეფიანთა ირანისა</b> და <b>ოსმალეთის იმპერიის</b>, ბრძოლის ასპარეზად იქცა. 1555 წლის <b>ამასიის ზავით</b> აღმოსავლეთ საქართველო (ქართლი, კახეთი) ირანის, დასავლეთი კი (იმერეთი, სამეგრელო, გურია) ოსმალეთის გავლენის სფეროდ გამოცხადდა.</p>
+<p>ქართლის მეფე <b>სიმონ I</b> (სვიმონი) ორივე იმპერიას ებრძოდა. 1599 წელს ოსმალებმა ის ტყვედ წაიყვანეს და სტამბოლის იედიყულეს ციხეში მოკვდა. სწორედ მის ლაშქარში დაიწყო სამსახური ახალგაზრდა გიორგი სააკაძემ.</p></div>
+<div class="txt"><p><b>შაჰ-აბას I</b> (1587–1629) სეფიანთა ყველაზე ძლიერი მმართველი იყო. მისი მიზანი იყო აღმოსავლეთ საქართველოს სრული დამორჩილება: ადგილობრივი მოსახლეობის აყრა და მის ადგილას მომთაბარე თურქმანული ტომების ჩასახლება. 1614–1617 წლების ლაშქრობებში კახეთი საშინლად აოხრდა, ათიათასობით ადამიანი დაიღუპა ან ირანში გადაასახლეს (მათი შთამომავლები დღესაც ცხოვრობენ ირანის <b>ფერეიდანში</b>).</p>
+<p>ქვეყნის შიგნით ძლიერ <b>თავადებს</b> (დიდებულებს) და <b>აზნაურებს</b> (წვრილ და საშუალო ფეოდალებს) შორის მეტოქეობა იყო. სააკაძე, აზნაურის შვილი, თავადებისთვის „ახალი კაცი“ იყო, რომლის ძალაუფლებაც მათ აშინებდა. ეს მისი ცხოვრების მთავარი კონფლიქტია.</p></div>
+</div>
+</div></section>
+
+<section id="bio"><div class="wrap">
+<h2>ბიოგრაფია</h2>
+<div class="cols">
+<div class="txt">
+<h3>წარმომავლობა და ახალგაზრდობა</h3>
+<p>გიორგი სააკაძე დაიბადა დაახლოებით <b>1570 წელს</b> ქართლში, <b>სოფელ ნოსტეში</b> (კასპის მახლობლად; ზოგი წყაროს მიხედვით, სოფელ ფელში). მამამისი, <b>სიაუშ სააკაძე</b>, მეფის აზნაური (ე.წ. სამეფო აზნაური) იყო და მეფე სიმონ I-ს ერთგულად ემსახურებოდა. გიორგიც ახალგაზრდა ასაკში ჩაეწერა სიმონ I-ის ლაშქარში.</p>
+<h3>„მოურავი“</h3>
+<p><b>1608 წელს</b> ახალგაზრდა მეფე <b>ლუარსაბ II</b>-მ სააკაძე <b>თბილისის, ცხინვალისა და დვალეთის მოურავად</b> დანიშნა. მოურავი მეფის მიერ დანიშნული მმართველი იყო, რომელიც ქალაქს ან მხარეს განაგებდა. აქედან მიიღო სახელი <b>„დიდი მოურავი“</b>. ირანელები მას <b>„მოურავ-ბეგს“</b> ეძახდნენ.</p>
+<h3>ტაშისკარის გამარჯვება (1609)</h3>
+<p>1609 წლის ივნისში ქართლში ოსმალთა ლაშქარი შემოიჭრა. სააკაძის მეთაურობით ქართველებმა ის <b>ტაშისკართან</b> (სურამის მახლობლად) გაანადგურეს. ამ გამარჯვებამ ლუარსაბ II-ს ტახტი შეუნარჩუნა, სააკაძე კი ქვეყნის ერთ-ერთ ყველაზე გავლენიან კაცად აქცია.</p>
+<h3>შური და გაქცევა ირანში (1612)</h3>
+<p>ლუარსაბ II-მ ცოლად შეირთო სააკაძის და, <b>მაკრინე</b>. ეს ქორწინება აზნაურის ოჯახს მეფის ოჯახთან აკავშირებდა და თავადებს ძალიან არ მოეწონათ. მეფის აღმზრდელისა და დიდებულის, <b>შადიმან ბარათაშვილის</b>, მეთაურობით მათ ლუარსაბი სააკაძეს გადაამტერეს: ეჭვი შეაპარეს, რომ სააკაძე ირანის აგენტი იყო. მეფე მაკრინეს გაეყარა, სააკაძის მოკვლა კი გადაწყვიტეს. დროულად გაფრთხილებული სააკაძე <b>1612 წელს</b> ოჯახთან ერთად <b>შაჰ-აბასთან, ირანში</b> გაიქცა.</p>
+</div>
+<div class="txt">
+<h3>შაჰ-აბასის სამსახურში</h3>
+<p>ირანში სააკაძემ (ფორმალურად) <b>ისლამი მიიღო</b> და შაჰის სარდალი გახდა. ის შაჰ-აბასს თან ახლდა <b>1614–1617 წლების</b> საქართველოს ლაშქრობებში. შაჰს სააკაძის ბოლომდე არ სჯეროდა, ამიტომ მისი შვილი, <b>პაატა</b>, მძევლად დაიტოვა. ამ ლაშქრობებს ლუარსაბ II-ისთვისაც ტრაგიკული შედეგი მოჰყვა: ის ირანელებმა შეიპყრეს და <b>1622 წელს</b> შირაზის მახლობლად, <b>გულაბის ციხეში</b>, დაახრჩვეს (ეკლესიამ წმინდანად შერაცხა). 1624 წელს შირაზში წამებით მოკლეს კახეთის დედოფალი <b>ქეთევანი</b>, მეფე თეიმურაზ I-ის დედა.</p>
+<h3>გარდატეხა: მარტყოფის აჯანყება (1625)</h3>
+<p>1625 წლის გაზაფხულზე შაჰ-აბასმა საქართველოში დიდი ლაშქარი გაგზავნა <b>ყარჩიღა-ხანის</b> მეთაურობით. მიზანი იყო ქართლ-კახეთის საბოლოო დამორჩილება და მოსახლეობის აყრა. ლაშქარში სააკაძეც იყო. სწორედ აქ მან გეზი შეიცვალა: <b>1625 წლის 25 მარტს</b>, <b>მარტყოფთან</b>, ქართველებმა სააკაძის მეთაურობით ირანელთა ბანაკს მოულოდნელად დაესხნენ თავს, ლაშქარი გაანადგურეს და ყარჩიღა-ხანი მოკლეს. შურისძიების ნიშნად შაჰმა სააკაძის შვილი პაატა სიკვდილით დასაჯა და მისი მოკვეთილი თავი ქართველებს გაუგზავნა.</p>
+<h3>მარაბდა და ბაზალეთი</h3>
+<p>აჯანყების შემდეგ ქართლი და კახეთი გაერთიანდა, მეფედ თეიმურაზ I დაბრუნდა. <b>1625 წლის 1 ივლისს</b> (ზოგი წყაროთი 30 ივნისს) <b>მარაბდის ველზე</b> ქართველები ირანელთა დამსჯელ ლაშქარს შეებრძოლნენ. ირანელებმა გაიმარჯვეს, მაგრამ ეს გამარჯვება მათ ძვირად დაუჯდათ და ქვეყნის აყრის გეგმა ვეღარ განახორციელეს. შემდეგ თეიმურაზ I-სა და სააკაძეს შორის ხელისუფლებისთვის ბრძოლა დაიწყო. <b>1626 წელს</b>, <b>ბაზალეთის ტბასთან</b>, მეფის ლაშქარმა სააკაძე და მისი მომხრეები დაამარცხა.</p>
+<h3>ოსმალეთში და სიკვდილი (1629)</h3>
+<p>ბაზალეთის შემდეგ სააკაძე <b>სტამბოლში</b>, ოსმალეთის სულთან <b>მურად IV-სთან</b> წავიდა და ოსმალეთის ლაშქრის სარდალი გახდა (ის იმედოვნებდა, რომ ოსმალთა დახმარებით ირანს ებრძოლებოდა). მაგრამ დიდმა ვეზირმა <b>ხოსროვ-ფაშამ</b> ღალატში დასდო ბრალი და <b>1629 წლის 3 ოქტომბერს</b> (ისტორიკოს ჯ. როტას აზრით, 29 სექტემბერს), <b>ალეპოში</b> (სირია), სიკვდილით დასაჯა. მასთან ერთად მოკლეს მისი ვაჟი <b>ავთანდილი</b>, მუხრანბატონი <b>ქაიხოსრო</b> და სხვა ქართველები.</p>
+</div>
+</div>
+</div></section>
+
+<section id="chron"><div class="wrap">
+<h2>ქრონოლოგია</h2>
+<ul class="chron" id="chronList"></ul>
+<p class="small">წითლად მონიშნულია თარიღები, რომლებიც აუცილებლად უნდა იცოდე ზეპირად.</p>
+</div></section>
+
+<section id="battles"><div class="wrap">
+<h2>ოთხი მთავარი ბრძოლა</h2>
+<div class="battles" id="battleList"></div>
+</div></section>
+
+<section id="people"><div class="wrap">
+<h2>ვინ ვინ არის: მთავარი პირები</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>პირი</th><th>ვინ იყო</th><th>კავშირი სააკაძესთან</th></tr></thead>
+<tbody id="peopleBody"></tbody>
+</table></div>
+</div></section>
+
+<section id="legacy"><div class="wrap">
+<h2>ხსოვნა ლიტერატურაში, ხელოვნებასა და კინოში</h2>
+<div class="cols">
+<div class="txt">
+<h3>„დიდმოურავიანი“</h3>
+<p>XVII საუკუნის პოემა, რომლის ავტორია <b>იოსებ თბილელი</b> (თბილელი მიტროპოლიტი). ის სააკაძის თანამედროვე იყო და მის საგმირო საქმეებს აღწერს. ეს სააკაძის შესახებ ერთ-ერთი უძველესი ქართული წყაროა.</p>
+<h3>ისტორიული წყაროები</h3>
+<p>სააკაძეზე წერდნენ ქართველი ისტორიკოსები (<b>ფარსადან გორგიჯანიძე</b>, <b>ვახუშტი ბაგრატიონი</b> „აღწერა სამეფოსა საქართველოსა“), ირანელი მემატიანე <b>ისქანდერ მუნში</b> (შაჰ-აბასის კარის ისტორიკოსი) და ოსმალო ისტორიკოსი <b>ქათიბ ჩელები</b>. XIX საუკუნეში ბიოგრაფია დაწერა <b>პლატონ იოსელიანმა</b> („ცხოვრება გიორგი სააკაძისა“).</p>
+</div>
+<div class="txt">
+<h3>რომანი „დიდი მოურავი“</h3>
+<p>რუსი მწერლის, <b>ანა ანტონოვსკაიას</b>, მრავალტომიანი ისტორიული რომანი („Великий Моурави“), რომელიც თბილისში ცხოვრობდა. რომანი ძალიან პოპულარული იყო საბჭოთა კავშირში.</p>
+<h3>ფილმი „გიორგი სააკაძე“ (1942–1943)</h3>
+<p>რეჟისორი <b>მიხეილ ჭიაურელი</b>, სააკაძის როლში <b>აკაკი ხორავა</b>. ფილმს სტალინური პრემია მიენიჭა. <b>მნიშვნელოვანია:</b> სცენარში თავად სტალინი ერეოდა, ამიტომ ფილმი ისტორიულ წყაროდ არ გამოდგება. ის სააკაძეს ერთიანი, ძლიერი სახელმწიფოს მებრძოლად ხატავს, დიდებულებს კი მოღალატეებად, რაც საბჭოთა პროპაგანდისთვის მოსახერხებელი იყო.</p>
+<h3>დღეს</h3>
+<p>სააკაძის სახელს ატარებს ქუჩები საქართველოს ქალაქებში. მის შესახებ უამრავი ხალხური გადმოცემა და ლექსი არსებობს.</p>
+</div>
+</div>
+</div></section>
+
+<section id="debate"><div class="wrap">
+<h2>გმირი თუ მოღალატე? ორი შეფასება</h2>
+<p class="txt">მასწავლებელს ძალიან მოეწონება, თუ აჩვენებ, რომ ისტორიკოსები სააკაძეს ერთნაირად არ აფასებენ. ექსპერტი ორივე მხარეს ხედავს.</p>
+<div class="two">
+<div><h3 style="color:#1f7a4c">„პატრიოტი და დიდი სარდალი“</h3><ul class="t">
+<li>ტაშისკარსა და მარტყოფთან ქვეყანა უცხო დამპყრობლებისგან იხსნა.</li>
+<li>მარტყოფის აჯანყებამ ჩაშალა შაჰ-აბასის გეგმა: ქართლ-კახეთის მოსახლეობის აყრა.</li>
+<li>აზნაურებსა და გლეხებზე დაყრდნობით ცდილობდა ძლიერი სამეფო ხელისუფლების შექმნას თავადების თვითნებობის წინააღმდეგ.</li>
+<li>შვილი, პაატა, სამშობლოს მსხვერპლად გაიღო.</li>
+</ul></div>
+<div><h3 style="color:#5e5350">„ავანტიურისტი და პირადი ინტერესის კაცი“</h3><ul class="t">
+<li>შაჰ-აბასს ემსახურებოდა, როცა ის საქართველოს აოხრებდა (1614–1617).</li>
+<li>ისლამი მიიღო და ჯერ ირანს, მერე ოსმალეთს ემსახურა.</li>
+<li>თეიმურაზ I-თან ბრძოლით ქართველები ერთმანეთს დაუპირისპირა (ბაზალეთი).</li>
+<li>ზოგი ისტორიკოსი ფიქრობს, რომ მთავარი მისთვის საკუთარი ძალაუფლება იყო.</li>
+</ul></div>
+</div>
+<p class="txt" style="margin-top:18px"><b>დაბალანსებული დასკვნა:</b> სააკაძე თავისი ეპოქის შვილი იყო. პატარა, დანაწევრებული ქვეყნის გადარჩენა ორ იმპერიას შორის ხშირად ლავირებას, დროებით კავშირებსა და მკაცრ გადაწყვეტილებებს მოითხოვდა. მისი ცხოვრება ამ ეპოქის ტრაგედიას ასახავს.</p>
+</div></section>
+
+<section id="speech"><div class="wrap">
+<h2>გამოსვლა პირველ პირში: „მე, გიორგი სააკაძე…“</h2>
+<p class="small">დაახლოებით 4–5 წუთი. ფრჩხილებში მოცემულია მითითებები: სად გაიშვირო ხელი ფურცლისკენ.</p>
+<div class="speech" id="speechText">
+<p>გამარჯობათ! მე ვარ გიორგი სააკაძე, ხალხი „დიდ მოურავს“ მეძახის. დღეს გიამბობთ ჩემს ცხოვრებაზე, რომელშიც იყო დიდი გამარჯვებები, ღალატი, უცხო ქვეყნები და ძალიან მძიმე დანაკარგები.</p>
+<p class="st">(მიუთითე პორტრეტზე)</p>
+<p>დავიბადე დაახლოებით 1570 წელს, ქართლში, სოფელ ნოსტეში. მამაჩემი, სიაუში, მეფის აზნაური იყო. ახალგაზრდობიდანვე მეფე სიმონ I-ის ლაშქარში ვიბრძოდი. იმ დროს ჩვენი ქვეყანა დანაწევრებული იყო, ირგვლივ კი ორი ძლიერი იმპერია იყო: ირანი და ოსმალეთი.</p>
+<p class="st">(მიუთითე დროის ხაზზე: 1608, 1609)</p>
+<p>1608 წელს მეფე ლუარსაბ II-მ თბილისის, ცხინვალისა და დვალეთის მოურავად დამნიშნა. მომდევნო წელს, 1609-ში, ოსმალები შემოგვესივნენ. ტაშისკართან შევხვდით და დავამარცხეთ. ლუარსაბმა ტახტი შეინარჩუნა, მე კი ჩემი და, მაკრინე, მას მივათხოვე.</p>
+<p>მაგრამ ზოგიერთ თავადს, განსაკუთრებით შადიმან ბარათაშვილს, არ მოეწონა, რომ აზნაურის შვილი ასე დაწინაურდა. მეფეს ჩემზე ცილი დაწამეს, ჩემი მოკვლა გადაწყვიტეს. 1612 წელს იძულებული გავხდი, ოჯახთან ერთად ირანში, შაჰ-აბასთან, გავქცეულიყავი.</p>
+<p class="st">(მიუთითე რუკაზე: მარტყოფი)</p>
+<p>შაჰ-აბასს ვემსახურებოდი, მაგრამ მან ჩემი შვილი, პაატა, მძევლად დაიტოვა. 1625 წელს შაჰმა ყარჩიღა-ხანი დიდი ლაშქრით გამოგზავნა ჩემი სამშობლოს გასანადგურებლად. მეც მათთან ერთად ვიყავი. მაგრამ 25 მარტს, მარტყოფთან, ხმალი ირანელების წინააღმდეგ შევაბრუნე. ჩვენ მათი ლაშქარი გავანადგურეთ და ყარჩიღა-ხანი მოვკალით. ამის საფასური ძალიან მძიმე იყო: შაჰმა ჩემი პაატა სიკვდილით დასაჯა.</p>
+<p class="st">(მიუთითე: მარაბდა, ბაზალეთი)</p>
+<p>იმავე წლის 1 ივლისს მარაბდის ველზე ირანელების დამსჯელ ლაშქარს შევებრძოლეთ. დავმარცხდით, უამრავი გმირი დაიღუპა, მათ შორის ხერხეულიძეების ცხრა ძმა. მაგრამ შაჰმა ჩვენი ქვეყნის დაცლა ვეღარ შეძლო. ამის შემდეგ მე და მეფე თეიმურაზ I ერთმანეთს გადავემტერეთ და 1626 წელს, ბაზალეთთან, დავმარცხდი.</p>
+<p class="st">(მიუთითე: 1629)</p>
+<p>სამშობლოდან წასულმა ოსმალეთის სულთანს შევაფარე თავი და მისი ლაშქრის სარდალი გავხდი. 1629 წელს დიდმა ვეზირმა ხოსროვ-ფაშამ ღალატში დამდო ბრალი და ალეპოში ჩემს შვილ ავთანდილთან ერთად სიკვდილით დამსაჯა.</p>
+<p class="st">(მიუთითე ორ შეფასებაზე და დასკვნაზე)</p>
+<p>ზოგი მეძახის გმირს, ზოგი კი მოღალატეს, რადგან ირანსაც ვემსახურე და ოსმალეთსაც. მე კი გეტყვით: ჩემს დროში პატარა ქვეყნის გადარჩენა ორ იმპერიას შორის ადვილი არ იყო. ჩემი ოცნება ძლიერი მეფე და გაერთიანებული საქართველო იყო. თქვენ გადაწყვიტეთ, ვინ ვიყავი. გმადლობთ ყურადღებისთვის!</p>
+</div>
+<p style="margin-top:16px"><button id="copySpeech" type="button">გამოსვლის ტექსტის დაკოპირება</button> <span id="copyMsg" class="small" aria-live="polite"></span></p>
+</div></section>
+
+<section id="qa"><div class="wrap">
+<h2>მასწავლებლის შესაძლო კითხვები და პასუხები</h2>
+<div id="qaList"></div>
+<div class="warn" style="margin-top:20px"><b>ფრთხილად, ხაფანგები!</b>
+<ul class="t" style="margin:.5em 0 0">
+<li><b>მარაბდა არ არის კრწანისი.</b> „300 არაგველი“ კრწანისის ბრძოლაა (1795, ერეკლე II). მარაბდაში ხერხეულიძეების ცხრა ძმა დაიღუპა.</li>
+<li><b>სააკაძე მეფე არ ყოფილა.</b> ის მოურავი და სარდალი იყო.</li>
+<li><b>ლუარსაბ II სააკაძემ არ მოკლა.</b> ის ირანელებმა მოკლეს გულაბის ციხეში (1622).</li>
+<li>დაბადების წელი <b>„დაახლოებით 1570“</b> უნდა თქვა: ზუსტი თარიღი უცნობია.</li>
+<li>სიკვდილის ადგილად ზოგ ძველ წიგნში სტამბოლი წერია. უფრო გავრცელებული ვერსიაა <b>ალეპო</b>.</li>
+</ul></div>
+</div></section>
+
+<section id="poster"><div class="wrap">
+<h2>როგორ გააკეთო ალექსანდრიის ფურცელი</h2>
+<div class="cols">
+<div class="txt">
+<h3>რა დაგჭირდება</h3>
+<ul class="t">
+<li>ალექსანდრიის ქაღალდი (თეთრი, დაახ. 60 × 84 სმ, საკანცელარიოში იყიდება)</li>
+<li>ფერადი მარკერები (წითელი, ლურჯი, მწვანე, შავი) და ფანქარი</li>
+<li>ამობეჭდილი სურათები: სააკაძის პორტრეტი, ჭიაურელის ფილმის კადრი, საქართველოს რუკა XVII საუკუნეში, შაჰ-აბასის პორტრეტი</li>
+<li>წებო-ფანქარი, სახაზავი, ფერადი ქაღალდი ბარათებისთვის</li>
+</ul>
+<h3>ნაბიჯები</h3>
+<ol class="t">
+<li>ჯერ ფანქრით მონიშნე ბლოკები (გამოიყენე ზედა ნიმუში).</li>
+<li>სათაური დიდი ასოებით, წითლად, ზემოთ, ცენტრში.</li>
+<li>მარცხნივ პორტრეტი წარწერით, შუაში დროის ხაზი (8 თარიღი).</li>
+<li>ქვემოთ რუკა ბრძოლების ადგილებით და ბარათები: გამარჯვებები მწვანედ, მარცხები ნაცრისფრად.</li>
+<li>ციტატა ყვითელ ფონზე, დასკვნა ქვედა მარჯვენა კუთხეში.</li>
+<li>ბოლოს: შენი სახელი, კლასი და წყაროები.</li>
+</ol>
+</div>
+<div class="txt">
+<h3>რჩევები მკაცრი მასწავლებლისთვის</h3>
+<ul class="t">
+<li><b>ცოტა ტექსტი ფურცელზე, ბევრი ცოდნა თავში.</b> ფურცელზე მხოლოდ თარიღები და საკვანძო სიტყვებია, დანარჩენს ზეპირად ჰყვები.</li>
+<li><b>ყველა თარიღი ზეპირად.</b> განსაკუთრებით 1609, 1612, 1625 (25 მარტი, 1 ივლისი), 1626, 1629.</li>
+<li><b>წყაროები აუცილებლად მიუთითე</b> ფურცლის კუთხეში: ბევრი მასწავლებელი ქულას მის გამო აკლებს.</li>
+<li><b>მართლწერა შეამოწმე:</b> „მარტყოფი“, „ყარჩიღა-ხანი“, „ტაშისკარი“, „ბაზალეთი“.</li>
+<li><b>ბოლოს კითხვა დაუსვი კლასს:</b> „თქვენი აზრით, სააკაძე გმირი იყო თუ მოღალატე?“ ეს ექსპერტულ შთაბეჭდილებას ტოვებს.</li>
+<li><b>ერთი „ვაუ“ ფაქტი:</b> შაჰ-აბასის მიერ გადასახლებული ქართველების შთამომავლები დღესაც ცხოვრობენ ირანის ფერეიდანში და ქართულად ლაპარაკობენ.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="sources"><div class="wrap">
+<h2>წყაროები</h2>
+<ul class="t txt">
+<li>ქართული საბჭოთა ენციკლოპედია, სტატია „სააკაძე გიორგი“ — <a href="https://georgianencyclopedia.ge/en/form_eng/164">georgianencyclopedia.ge</a></li>
+<li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Giorgi_Saakadze">Giorgi Saakadze</a>, <a href="https://en.wikipedia.org/wiki/Battle_of_Martkopi">Battle of Martkopi</a>, <a href="https://en.wikipedia.org/wiki/Battle_of_Marabda">Battle of Marabda</a>, <a href="https://en.wikipedia.org/wiki/Battle_of_Bazaleti">Battle of Bazaleti</a>, <a href="https://en.wikipedia.org/wiki/Shadiman_Baratashvili">Shadiman Baratashvili</a>, <a href="https://en.wikipedia.org/wiki/Giorgi_Saakadze_(film)">Giorgi Saakadze (film)</a></li>
+<li>პლატონ იოსელიანი, „დიდი მოურავი გიორგი სააკაძის ცხოვრება“ — <a href="https://dspace.nplg.gov.ge/handle/1234/67708">საქართველოს ეროვნული ბიბლიოთეკა</a></li>
+<li>იოსებ თბილელი, „დიდმოურავიანი“ (XVII ს.)</li>
+<li>ვახუშტი ბაგრატიონი, „აღწერა სამეფოსა საქართველოსა“</li>
+</ul>
+<p class="small txt">შენიშვნა: ზოგიერთ თარიღზე წყაროები ერთმანეთს არ ემთხვევა (მარაბდა: 30 ივნისი ან 1 ივლისი; სიკვდილი: 29 სექტემბერი ან 3 ოქტომბერი; დაბადების ადგილი: ნოსტე ან ფელი). გვერდზე მითითებულია ყველაზე გავრცელებული ვერსია. სასკოლო სახელმძღვანელოს თარიღებს უპირატესობა მიანიჭე.</p>
+</div></section>
+
+<script>
+{
+const esc=s=>s;
+const chron=[
+["დაახ. 1570","დაიბადა ქართლში, სოფელ ნოსტეში (ან ფელში), მეფის აზნაურის, სიაუშ სააკაძის, ოჯახში.",1],
+["1555","(კონტექსტი) ამასიის ზავი: ირანმა და ოსმალეთმა საქართველო გავლენის სფეროებად გაიყვეს.",0],
+["1599","(კონტექსტი) ოსმალებმა სიმონ I ტყვედ წაიყვანეს. სააკაძე მის ლაშქარში მსახურობდა.",0],
+["1608","ლუარსაბ II-მ თბილისის, ცხინვალისა და დვალეთის მოურავად დანიშნა: „დიდი მოურავი“.",1],
+["1609, ივნისი","ტაშისკარის ბრძოლა: ოსმალთა ლაშქრის განადგურება.",1],
+["დაახ. 1610","მისი და, მაკრინე, ლუარსაბ II-ის ცოლი გახდა.",0],
+["1612","შადიმან ბარათაშვილისა და თავადების ინტრიგების გამო ირანში, შაჰ-აბას I-თან, გაიქცა.",1],
+["1614–1617","შაჰ-აბასის ლაშქრობები ქართლსა და კახეთში. სააკაძე შაჰის ლაშქარშია.",0],
+["1622","ლუარსაბ II ირანელებმა გულაბის ციხეში მოკლეს.",0],
+["1624","ქეთევან დედოფალი შირაზში წამებით მოკლეს.",0],
+["1625, 25 მარტი","მარტყოფის ბრძოლა: ყარჩიღა-ხანის ლაშქარი განადგურდა, ხანი მოკლეს.",1],
+["1625","შაჰ-აბასმა სააკაძის შვილი, პაატა, სიკვდილით დასაჯა.",0],
+["1625, 1 ივლისი","მარაბდის ბრძოლა: ირანელთა ძვირად ნაყიდი გამარჯვება.",1],
+["1626","ბაზალეთის ბრძოლა: თეიმურაზ I-მა სააკაძე დაამარცხა. სააკაძე ოსმალეთში წავიდა.",1],
+["1629, 3 ოქტომბერი","ალეპოში დიდი ვეზირის, ხოსროვ-ფაშას, ბრძანებით სიკვდილით დასაჯეს ვაჟ ავთანდილთან ერთად.",1]
+].sort((a,b)=>parseInt(a[0].replace(/\D/g,'').slice(0,4))-parseInt(b[0].replace(/\D/g,'').slice(0,4)));
+document.getElementById('chronList').innerHTML=chron.map(([d,t,h])=>`<li${h?' class="hot"':''}><b>${d}</b><span>${t}</span></li>`).join('');
+
+const battles=[
+["ტაშისკარი","1609 წ., ივნისი","win","გამარჯვება","ოსმალთა ლაშქარი","სურამის მახლობლად. ქართველებმა სააკაძის მეთაურობით ოსმალები დაამარცხეს. ამან ახალგაზრდა ლუარსაბ II-ს ტახტი შეუნარჩუნა და სააკაძე ქვეყნის მთავარ სარდლად აქცია."],
+["მარტყოფი","1625 წ., 25 მარტი","win","გამარჯვება","ყარჩიღა-ხანის ირანული ლაშქარი","კახეთში, მარტყოფის მახლობლად. ქართველებმა ირანელთა ბანაკს მოულოდნელად დაარტყეს. ყარჩიღა-ხანი მოკლეს. ეს იყო შაჰ-აბასის წინააღმდეგ დიდი აჯანყების დასაწყისი."],
+["მარაბდა","1625 წ., 1 ივლისი (ან 30 ივნისი)","loss","მარცხი","ირანის დამსჯელი ლაშქარი","ალგეთის ხეობაში. ქართლ-კახეთის გაერთიანებული ლაშქარი დამარცხდა. დაიღუპნენ ხერხეულიძეების ცხრა ძმა და მუხრანბატონი თეიმურაზი. ირანელებს ბრძოლა ძვირად დაუჯდათ: შაჰის გეგმა, მოსახლეობის აყრა, ჩაიშალა."],
+["ბაზალეთი","1626 წ.","loss","მარცხი","მეფე თეიმურაზ I-ის ლაშქარი","ბაზალეთის ტბასთან (დუშეთის მხარე). ძმათა შორის ბრძოლა: სააკაძე და მისი მომხრეები (მათ შორის იმერეთიდან) მეფემ დაამარცხა. ამის შემდეგ სააკაძე სამუდამოდ წავიდა საქართველოდან."]
+];
+document.getElementById('battleList').innerHTML=battles.map(([n,d,c,r,e,t])=>`<div class="bt"><h3>${n}</h3><div class="small">${d} · მოწინააღმდეგე: ${e}</div><span class="res ${c}">${r}</span><p>${t}</p></div>`).join('');
+
+const people=[
+["სიაუშ სააკაძე","სამეფო აზნაური","მამა"],
+["მაკრინე სააკაძე","ლუარსაბ II-ის მეუღლე","და"],
+["პაატა","შაჰის მძევალი, 1625 წ. მოკლეს","ვაჟი"],
+["ავთანდილი","ოსმალეთში თან ახლდა","ვაჟი, 1629 წ. მამასთან ერთად დასაჯეს"],
+["სიმონ I","ქართლის მეფე, ირანისა და ოსმალეთის წინააღმდეგ მებრძოლი","სააკაძემ სამსახური მის ლაშქარში დაიწყო"],
+["ლუარსაბ II","ქართლის მეფე (1606–1615)","დანიშნა მოურავად, მერე მოწინააღმდეგე გახდა; სიძე"],
+["შადიმან ბარათაშვილი","დიდებული, ლუარსაბის აღმზრდელი","მთავარი მტერი, ინტრიგების ინიციატორი"],
+["შაჰ-აბას I","ირანის შაჰი (1587–1629)","ჯერ მისი მფარველი, მერე მთავარი მტერი"],
+["ყარჩიღა-ხანი","ირანელი სარდალი","მარტყოფთან მოკლეს (1625)"],
+["თეიმურაზ I","კახეთის (შემდეგ ქართლის) მეფე, პოეტი","ჯერ მოკავშირე, მერე მეტოქე; ბაზალეთთან დაამარცხა"],
+["ქეთევან დედოფალი","თეიმურაზ I-ის დედა, წმინდანი","შირაზში წამებით მოკლეს (1624)"],
+["მურად IV","ოსმალეთის სულთანი","სააკაძე ბოლო წლებში მის სამსახურში იყო"],
+["ხოსროვ-ფაშა","ოსმალეთის დიდი ვეზირი","სიკვდილით დასაჯა (1629)"]
+];
+document.getElementById('peopleBody').innerHTML=people.map(r=>`<tr>${r.map((c,i)=>`<td>${i?c:'<b>'+c+'</b>'}</td>`).join('')}</tr>`).join('');
+
+const qa=[
+["რატომ ეძახიან „დიდ მოურავს“?","1608 წელს ლუარსაბ II-მ თბილისის, ცხინვალისა და დვალეთის მოურავად დანიშნა. მოურავი მეფის მიერ დანიშნული მმართველია. „დიდი“ მისი დამსახურებისა და გავლენის გამო შეემატა."],
+["რატომ გაიქცა ირანში, თუ პატრიოტი იყო?","ქართლის თავადებმა (შადიმან ბარათაშვილის მეთაურობით) მეფე მას გადაამტერეს და მისი მოკვლა გადაწყვიტეს. ირანში გაქცევა სიცოცხლის გადარჩენის საშუალება იყო."],
+["რა მნიშვნელობა ჰქონდა მარტყოფის ბრძოლას?","ჩაშალა შაჰ-აბასის გეგმა: აღმოსავლეთ საქართველოს მოსახლეობის აყრა და თურქმანი მომთაბარეების ჩასახლება. ამით დაიწყო ქართლ-კახეთის საერთო აჯანყება."],
+["თუ მარაბდაში წააგეს, მაინც რატომ ითვლება მნიშვნელოვნად?","ირანელებმა ძვირად გაიმარჯვეს, მაგრამ ქართველების წინააღმდეგობა ვერ გატეხეს. საქართველოში ქრისტიანი მეფეები დარჩნენ და ქვეყნის დაცლა ვერ მოხერხდა."],
+["რატომ დაუპირისპირდნენ ერთმანეთს სააკაძე და თეიმურაზ I?","ორივეს ქვეყნის მართვა სურდა: სააკაძეს აზნაურებზე დაყრდნობით, თეიმურაზს დიდებულებზე დაყრდნობით. პოლიტიკური გეზიც განსხვავდებოდა, ასევე პირადი უნდობლობაც იყო. საბოლოოდ ბაზალეთთან ომით გადაწყდა (1626)."],
+["როგორ და სად დაიღუპა?","ოსმალეთის სამსახურში იყო. დიდმა ვეზირმა ხოსროვ-ფაშამ ღალატში დასდო ბრალი და 1629 წელს ალეპოში სიკვდილით დასაჯა, ვაჟ ავთანდილთან ერთად."],
+["რა დაემართა პაატას?","შაჰ-აბასის კარზე მძევლად იყო. მარტყოფის აჯანყების შემდეგ შაჰმა სიკვდილით დასაჯა და თავი ქართველებს გაუგზავნა."],
+["რომელი ნაწარმოებები და ფილმი შეიქმნა მასზე?","იოსებ თბილელის პოემა „დიდმოურავიანი“ (XVII ს.), ანა ანტონოვსკაიას რომანი „დიდი მოურავი“, მიხეილ ჭიაურელის ფილმი „გიორგი სააკაძე“ (1942–43, აკაკი ხორავა)."],
+["შენი აზრით, გმირი იყო თუ მოღალატე?","ორივე მხარე უნდა აჩვენო (იხ. „შეფასებები“), შემდეგ კი საკუთარი, დასაბუთებული აზრი თქვა. მაგალითად: „ის ნიჭიერი სარდალი იყო, რომელმაც ორ იმპერიას შორის ლავირებით სცადა ქვეყნის გადარჩენა, თუმცა მისმა დაპირისპირებამ მეფესთან ქვეყანა დაასუსტა.“"]
+];
+document.getElementById('qaList').innerHTML=qa.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const btn=document.getElementById('copySpeech'),msg=document.getElementById('copyMsg');
+btn.addEventListener('click',async()=>{
+ const t=[...document.querySelectorAll('#speechText p')].map(p=>p.textContent).join('\n\n');
+ try{await navigator.clipboard.writeText(t);msg.textContent='დაკოპირდა!'}catch(e){msg.textContent='ვერ დაკოპირდა: მონიშნე ტექსტი ხელით.'}
+});
+}
+</script>
+</body>
+</html>
